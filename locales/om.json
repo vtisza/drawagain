@@ -1,0 +1,62 @@
+{
+  "nav": [
+    "Jalqaba",
+    "Kitaaba qopheessi",
+    "Shaakala",
+    "Waa’ee keenya",
+    "Hirmaadhu"
+  ],
+  "title": [
+    "Tarkaanfii xixiqqoo.",
+    "Walitti dhufeenya haaraa.",
+    "Ammas kaasi."
+  ],
+  "intro": "Shaakala fakkii kaasuu bilisaan maxxanfamu, istirookii booda ykn sochii quboota leenjisuuf. Harka lamaan suuta akka siif mijatutti fayyadami.",
+  "explore": "Shaakala ilaali",
+  "all": "Shaakala hunda",
+  "language": "Afaan",
+  "menu": "Baafata",
+  "skip": "Gara qabiyyeetti",
+  "names": {
+    "waves": "Dambalii",
+    "spirals": "Sarara maramaa",
+    "peaks": "Fiixee gaarotaa",
+    "hearts": "Onnee lama",
+    "circles": "Geengoo",
+    "dots": "Tuqaalee walitti hidhi"
+  },
+  "tips": {
+    "waves": "Dambalii lamaan yeroo tokkotti qarqara irraa gara gidduutti hordofi.",
+    "spirals": "Sarara maramaa lamaan gidduu irraa gara alaatti hordofi.",
+    "peaks": "Tarree gaarotaa lamaan qarqara irraa gara gidduutti hordofi.",
+    "hearts": "Onnee lamaan boolla gubbaa irraa jalqabii hordofi.",
+    "circles": "Gubbaa irraa gara keessaatti jalqabii geengoo lamaan xumuri.",
+    "dots": "Harka lamaan tuqaalee walitti aanan qarqara irraa gara gidduutti walitti hidhi."
+  },
+  "level": "Sadarkaa",
+  "levels": ["Salphaa", "Giddugaleessa", "Ulfaataa"],
+  "categories": "Gosa shaakalaa",
+  "count": "Baay’ina fuulaa",
+  "paper": "Hamma waraqaa",
+  "large": "Qubee guddaa",
+  "bold": "Sarara furdaa",
+  "seed": "Koodii fakkii",
+  "preview": "Dursii ilaali",
+  "next": "Itti aanu",
+  "prev": "Kan duraa",
+  "download": "PDF buufadhu",
+  "working": "PDF qophaa’aa jira…",
+  "error": "Irra deebi’ii yaali.",
+  "help": "Akkaataa shaakalaa",
+  "guide": "Haala mijatuun taa’i. Waraqaa minjaalatti maxxansi. Harka tokkoon tokkoon keetiin irsaasii tokko qabadhu. Bitaan bitaa, mirgaan mirga yeroo tokkotti tarree tokko tokkoon kaasi. Yeroo barbaachisutti boqodhu.",
+  "medical": "Shaakalli kun dabalata qofa. Tajaajila ogeessa deebisanii dhaabuu hin bakka bu’u. Shaakalaa fi sadarkaa siif malu ogeessa kee mariisisi.",
+  "about": "Draw Again pirojektii bilisaa qindoomina harkaa shaakaluuf gargaarudha. Maatii fi ogeeyyiin akka barbaadanitti maxxansuu danda’u. Galmeen hin barbaachisu. Odeeffannoon biraawzara keessa tura.",
+  "rights": "Meeshaaleen hayyama CC BY-NC-SA 4.0 qabu. Ogeeyyiin fayyaa yeroo yaala kaffaltii qabu dhukkubsattoota waliin fayyadamuu danda’u. Daldalaaf irra deebi’anii gurguruun ykn bu’aaf raabsuun hayyama addaa barbaada. Hayyamni sooftiweerii PolyForm Noncommercial 1.0.0 dha.",
+  "contrib": "GitHub irratti waraabbii uumi. geometry.ts keessatti shaakala dabali ykn waraabbii locales/en.json hiiki. npm test fi npm run build hojjechiisiitii pull request bani.",
+  "repo": "Pirojektii GitHub",
+  "license": "Hayyama meeshaalee",
+  "code": "Hayyama sooftiweerii",
+  "single": "Fuula ilaaluuf fi buufachuuf shaakala filadhu.",
+  "choose": "Yoo xiqqaate gosa tokko filadhu.",
+  "close": "Gara shaakalaatti"
+}

@@ -5,6 +5,8 @@ export type Script = { lang: string; family: string };
 export function shapedText(pdf: jsPDF, script: Script) {
   const canvas = document.createElement("canvas");
   canvas.lang = script.lang;
+  const rtl = script.lang === "ar";
+  canvas.dir = rtl ? "rtl" : "ltr";
   const ctx = canvas.getContext("2d")!;
   const scale = 12; // pixels per mm
   const width = Math.floor((pdf.internal.pageSize.width - 32) * scale);
@@ -61,7 +63,11 @@ export function shapedText(pdf: jsPDF, script: Script) {
     ctx.fillRect(0, 0, width, canvas.height);
     ctx.font = style;
     ctx.fillStyle = "black";
-    lines.forEach((l, i) => ctx.fillText(l, 6, above + i * step));
+    ctx.direction = rtl ? "rtl" : "ltr";
+    ctx.textAlign = "start";
+    lines.forEach((l, i) =>
+      ctx.fillText(l, rtl ? width - 6 : 6, above + i * step),
+    );
     const data = canvas.toDataURL("image/jpeg", 0.97);
     cache.set(key, { data, above, height: canvas.height });
     pdf.addImage(

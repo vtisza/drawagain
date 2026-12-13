@@ -27,6 +27,35 @@ const languages = Object.keys(dictionaries).map((k) =>
   k.slice("./locales/".length, -5),
 );
 const localNames: Record<string, string> = {
+  ts: "Xitsonga",
+  ar: "العربية",
+  am: "አማርኛ",
+  ti: "ትግርኛ",
+  zgh: "ⵜⴰⵎⴰⵣⵉⵖⵜ",
+  ha: "Hausa",
+  sw: "Kiswahili",
+  ff: "Fulfulde",
+  wo: "Wolof",
+  yo: "Yorùbá",
+  ig: "Igbo",
+  ak: "Akan (Twi)",
+  pcm: "Naijá",
+  om: "Afaan Oromoo",
+  so: "Soomaali",
+  rw: "Ikinyarwanda",
+  rn: "Ikirundi",
+  lg: "Luganda",
+  ln: "Lingála",
+  ny: "Chichewa",
+  sn: "ChiShona",
+  zu: "isiZulu",
+  xh: "isiXhosa",
+  st: "Sesotho",
+  tn: "Setswana",
+  nso: "Sepedi",
+  mg: "Malagasy",
+  bm: "Bamanankan",
+  ee: "Eʋegbe",
   mi: "Te reo Māori",
   haw: "ʻŌlelo Hawaiʻi",
   ty: "Reo Tahiti",
@@ -63,6 +92,7 @@ function initialLanguage() {
   const requested = new URLSearchParams(location.search).get("lang");
   const normalize = (tag: string) => {
     const code = tag.toLowerCase().split("-")[0];
+    if (code === "tw") return "ak";
     return code === "no" ? "nb" : code === "tl" ? "fil" : code;
   };
   if (requested && languages.includes(normalize(requested)))
@@ -170,6 +200,7 @@ function App() {
   }, []);
   useEffect(() => {
     document.documentElement.lang = lang;
+    document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
     document.title = t.nav[page] + " · Draw Again";
   }, [lang, page]);
   const pages = single
@@ -231,7 +262,7 @@ function App() {
       }}
     >
       {languages.map((l) => (
-        <option key={l} lang={l} value={l}>
+        <option key={l} dir="auto" lang={l} value={l}>
           {languageName(l)}
         </option>
       ))}

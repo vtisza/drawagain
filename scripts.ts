@@ -6,7 +6,17 @@ import "@fontsource/noto-sans-tamil/400.css";
 import "@fontsource/noto-sans-devanagari/400.css";
 import "@fontsource/noto-sans-sc/400.css";
 
+import "@fontsource/noto-sans-arabic/400.css";
+import "@fontsource/noto-sans-ethiopic/400.css";
+import "@fontsource/noto-sans-tifinagh/400.css";
+import "@fontsource/noto-sans/400.css";
 const fonts: Record<string, string> = {
+  ar: "Arabic",
+  am: "Ethiopic",
+  ti: "Ethiopic",
+  zgh: "Tifinagh",
+  yo: "",
+  ig: "",
   my: "Myanmar",
   km: "Khmer",
   lo: "Lao",
@@ -17,7 +27,9 @@ const fonts: Record<string, string> = {
 };
 export async function printScript(lang: string, t: object) {
   if (!Object.hasOwn(fonts, lang)) return;
-  const family = '"Noto Sans ' + fonts[lang] + '"';
+  const family = fonts[lang]
+    ? '"Noto Sans ' + fonts[lang] + '"'
+    : '"Noto Sans"';
   const loaded = await document.fonts.load("20px " + family, JSON.stringify(t));
   if (!loaded.length) throw Error("Font unavailable");
   return { family, lang };

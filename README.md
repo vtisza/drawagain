@@ -1,6 +1,6 @@
 # Draw Again
 
-Free printable bilateral drawing practice in 60 languages. The site uses the first supported browser language and falls back to English. Choose a language in the header or workbook form to share a localized URL such as `?lang=fr#create`. No registration, analytics, backend or external runtime dependencies. The materials supplement professional rehabilitation. Ask a rehabilitation specialist about suitability and difficulty.
+Free printable bilateral drawing practice in 90 languages. The site uses the first supported browser language and falls back to English. Choose a language in the header or workbook form to share a localized URL such as `?lang=fr#create`. No registration, analytics, backend or external runtime dependencies. The materials supplement professional rehabilitation. Ask a rehabilitation specialist about suitability and difficulty.
 
 ## Local development
 
@@ -10,9 +10,9 @@ Optional browser smoke test on Linux with Chromium installed at /usr/bin/chromiu
 
 ## Regional language checks
 
-Start the production build with `npx vite preview --host 127.0.0.1 --port 4176` after building, then run `node regional-check.mjs` with Chromium installed. This checks localized mobile downloads for the 25 Southeast Asian and Pacific additions. Sample PDFs are saved under the system temporary directory.
+Start the production build with `npx vite preview --host 127.0.0.1 --port 4176` after building, then run `node regional-check.mjs` with Chromium installed. This checks localized mobile downloads for the 30 African and 25 Southeast Asian and Pacific additions. Sample PDFs are saved under the system temporary directory.
 
-For Thai, Lao, Burmese, Khmer, Tamil, Hindi and Simplified Chinese, the browser shapes the text with bundled Noto fonts and prints the localized blocks as high-resolution images. These blocks cannot be selected as PDF text. The same instructions are available as accessible HTML on the website. The exercises remain vector drawings. Use a current browser with Intl.Segmenter support. Translations are drafts pending review by fluent speakers.
+Arabic uses right-to-left navigation while the exercise paths keep their original orientation. For Arabic, Amharic, Tigrinya, Standard Moroccan Tamazight, Yoruba, Igbo, Thai, Lao, Burmese, Khmer, Tamil, Hindi and Simplified Chinese, the browser shapes the text with bundled Noto fonts and prints the localized blocks as high-resolution images. These blocks cannot be selected as PDF text. The same instructions are available as accessible HTML on the website. The exercises remain vector drawings. Use a current browser with Intl.Segmenter support. Translations are drafts pending review by fluent speakers.
 
 ## GitHub Pages
 
