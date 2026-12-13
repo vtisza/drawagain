@@ -1,0 +1,62 @@
+{
+  "nav": [
+    "Qallta",
+    "Qillqañ panka luraña",
+    "Yatiqañanaka",
+    "Jiwasanakatxa",
+    "Yanapt’aña"
+  ],
+  "title": [
+    "Jisk’a chillqtanaka.",
+    "Machaq mayacht’äwinaka.",
+    "Mayampi jamuqma."
+  ],
+  "intro": "Derrame cerebral ukat qhiparuxa jan ukax luk’ananak unxtayañ yatiqañataki inaki imprimiñ jamuqanaka. Pä amparampi juk’at juk’at jamuqma.",
+  "explore": "Lurañanak uñjaña",
+  "all": "Taqi lurañanaka",
+  "language": "Aru",
+  "menu": "Ajlliñataki",
+  "skip": "Utjirinakar saraña",
+  "names": {
+    "waves": "Uma qutunaka",
+    "spirals": "Muyuntat siqinaka",
+    "peaks": "Qullu patanaka",
+    "hearts": "Pä chuyma",
+    "circles": "Muyunaka",
+    "dots": "Ch’aqanaka mayachma"
+  },
+  "tips": {
+    "waves": "Panpachani siqinak thiyat taypir mä pachan arkma.",
+    "spirals": "Pä muyuntat siqinaka taypit anqar arkma.",
+    "peaks": "Pä amparampi qullu patanak thiyat taypir arkma.",
+    "hearts": "Alay p’iyat qalltasaxa pä chuyma muyuntma.",
+    "circles": "Alayat manqhar qalltasaxa pä muyu tukuyma.",
+    "dots": "Pä amparampi jak’ankir ch’aqanaka thiyat taypir mayachma."
+  },
+  "level": "Ch’ama",
+  "levels": ["Jasa", "Taypi", "Ch’ama"],
+  "categories": "Lurañ kasta",
+  "count": "Laphi jakhu",
+  "paper": "Laphi tupu",
+  "large": "Jach’a qillqanaka",
+  "bold": "Thuru siqinaka",
+  "seed": "Jamuqa jakhu",
+  "preview": "Nayraqat uñjaña",
+  "next": "Jutiri",
+  "prev": "Nayrïri",
+  "download": "PDF apaqaña",
+  "working": "PDF wakichaski…",
+  "error": "Mayampi yant’ma.",
+  "help": "Kunjams luraña",
+  "guide": "Sum qunt’asma. Laphi mesar lip’katayma. Sapa amparampi mä lapis katxarma. Ch’iqa amparampi ch’iqaru, kupi amparampi kupiru mä pachan sapa siqi jamuqma. Munasaxa samart’ma.",
+  "medical": "Aka lurañanakaxa yanapt’akiwa, janiwa yatxatat jaqina rehabilitación lurawip lantïkiti. Kawkïr lurañasa, qhawqha ch’amasa walïspa uk yatxatatar jiskt’ma.",
+  "about": "Draw Again pä ampara mayacht’añataki inaki luräwiwa. Familianakasa qullirinakasa munapki ukham imprimiñataki. Janiw qillqayasiñax wakiskiti. Yatiyäwinaka navegador ukan qhipari.",
+  "rights": "Laphinakaxa CC BY-NC-SA 4.0 ukankiwa. Qullirinakaxa qullqit qullkasasa usutanakampi apnaqapxaspawa. Aljañataki mayampi aljañasa qullqi katuqañataki jaljañasa yaqha iyawsäwi muni. Programa PolyForm Noncommercial 1.0.0 ukankiwa.",
+  "contrib": "GitHub ukan copia lurma. geometry.ts ukar lurañ yapxatma jan ukax locales/en.json copiap yaqha arur jaqukipma. npm test ukat npm run build apnaqma, pull request apayma.",
+  "repo": "GitHub luräwi",
+  "license": "Laphinakan iyawsäwipa",
+  "code": "Programa iyawsäwi",
+  "single": "Laphi uñjañataki ukat apaqañataki lurañ ajllma.",
+  "choose": "Mä kastsa ajllma.",
+  "close": "Lurañanakar kutt’aña"
+}

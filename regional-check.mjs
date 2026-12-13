@@ -9,7 +9,7 @@ const browser = await chromium.launch({
 });
 try {
   const p = await browser.newPage({ viewport: { width: 375, height: 800 } });
-  p.setDefaultTimeout(15000);
+  p.setDefaultTimeout(30000);
   p.on("pageerror", console.error);
   p.on("response", (r) => {
     if (r.status() >= 400) console.error(r.status(), r.url());
@@ -21,14 +21,14 @@ try {
   assert.equal(await p.locator("html").getAttribute("lang"), "fil");
   await p.check("form>label input[type=checkbox]");
   await p.selectOption("form select >> nth=2", "1");
-  for (const lang of "fa he ku ckb az hy ka ur ps prs af ak am ar bm ee ff ha ig lg ln mg nso ny om pcm rn rw sn so st sw ti tn ts wo xh yo zgh zu my ta hi th lo km zh vi fil mi tpi sm to haw id ms jv su ceb tet fj bi ty ilo hil".split(
+  for (const lang of "bn ja pa mr te ko gu kn bho ml or uz sd ne si kk as ug tg mn zh-Hant yue bo eu cy gl lb cnr gd ht qu gn ay nah ky tk tt fa he ku ckb az hy ka ur ps prs af ak am ar bm ee ff ha ig lg ln mg nso ny om pcm rn rw sn so st sw ti tn ts wo xh yo zgh zu my ta hi th lo km zh vi fil mi tpi sm to haw id ms jv su ceb tet fj bi ty ilo hil".split(
     " ",
   )) {
     await p.selectOption(".language select", lang);
     assert.equal(await p.locator("html").getAttribute("lang"), lang);
     assert.equal(
       await p.locator("html").getAttribute("dir"),
-      ["ar", "he", "fa", "ckb", "ps", "prs", "ur"].includes(lang)
+      ["ug", "sd", "ar", "he", "fa", "ckb", "ps", "prs", "ur"].includes(lang)
         ? "rtl"
         : "ltr",
     );

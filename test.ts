@@ -44,7 +44,7 @@ test("localized PDFs include cover, page count, font, correct size and individua
       }
 });
 const dictionaries: (typeof en)[] = readdirSync("locales")
-  .filter((f) => /^[a-z]{2,3}\.json$/.test(f))
+  .filter((f) => f.endsWith(".json"))
   .map((f) => JSON.parse(readFileSync("locales/" + f, "utf8")));
 test("all translation files have complete text and matching keys", () => {
   function verify(value: unknown, template: unknown) {
@@ -65,6 +65,12 @@ test("all translation files have complete text and matching keys", () => {
 import { normalize, direction } from "./language.ts";
 test("language variants select the matching script and direction", () => {
   for (const [tag, lang, dir] of [
+    ["zh-TW", "zh-Hant", "ltr"],
+    ["zh-Hant-HK", "zh-Hant", "ltr"],
+    ["zh-Hans-HK", "zh", "ltr"],
+    ["zh-yue", "yue", "ltr"],
+    ["ug-CN", "ug", "rtl"],
+    ["sd-PK", "sd", "rtl"],
     ["ku-Arab-IQ", "ckb", "rtl"],
     ["kmr-TR", "ku", "ltr"],
     ["ku-Latn", "ku", "ltr"],

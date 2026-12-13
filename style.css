@@ -563,7 +563,11 @@ nav a {
     "Noto Sans Hebrew", "Noto Sans Armenian", "Noto Sans Georgian",
     "Noto Sans Arabic", "Noto Sans Ethiopic", "Noto Sans Tifinagh", "Noto Sans",
     "Noto Sans Thai", "Noto Sans Lao", "Noto Sans Myanmar", "Noto Sans Khmer",
-    "Noto Sans Tamil", "Noto Sans Devanagari", "Noto Sans SC";
+    "Noto Sans Tamil", "Noto Sans Devanagari", "Noto Sans Bengali",
+    "Noto Sans Gurmukhi", "Noto Sans Gujarati", "Noto Sans Kannada",
+    "Noto Sans Malayalam", "Noto Sans Oriya", "Noto Sans Telugu",
+    "Noto Sans Sinhala", "Noto Serif Tibetan", var(--cjk, "Noto Sans SC"),
+    "Noto Sans JP", "Noto Sans KR", "Noto Sans TC", "Noto Sans HK";
   font-family: "DM Sans", var(--regional), sans-serif;
 }
 h1,
@@ -630,4 +634,40 @@ html[dir="rtl"] {
 }
 html[dir="rtl"] h1 {
   letter-spacing: normal;
+}
+html:lang(ja) {
+  --cjk: "Noto Sans JP";
+}
+html:lang(ko) {
+  --cjk: "Noto Sans KR";
+}
+html:lang(zh-Hant) {
+  --cjk: "Noto Sans TC";
+}
+html:lang(yue) {
+  --cjk: "Noto Sans HK";
+}
+html:is(
+    :lang(bo),
+    :lang(bn),
+    :lang(pa),
+    :lang(mr),
+    :lang(te),
+    :lang(gu),
+    :lang(kn),
+    :lang(bho),
+    :lang(ml),
+    :lang(or),
+    :lang(ne),
+    :lang(si),
+    :lang(as),
+    :lang(ug),
+    :lang(sd)
+  )
+  :is(h1, h2, nav a, select, article p) {
+  line-height: 1.75;
+  letter-spacing: normal;
+}
+html:lang(bo) {
+  line-height: 2;
 }

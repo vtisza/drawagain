@@ -1,6 +1,6 @@
 # Draw Again
 
-Free printable bilateral drawing practice in 100 language options. The site uses the first supported browser language and falls back to English. Choose a language in the header or workbook form to share a localized URL such as `?lang=fr#create`. No registration, analytics, backend or external runtime dependencies. The materials supplement professional rehabilitation. Ask a rehabilitation specialist about suitability and difficulty.
+Free printable bilateral drawing practice in 137 language options. The site uses the first supported browser language and falls back to English. Choose a language in the header or workbook form to share a localized URL such as `?lang=fr#create`. No registration, analytics, backend or external runtime dependencies. The materials supplement professional rehabilitation. Ask a rehabilitation specialist about suitability and difficulty.
 
 ## Local development
 
@@ -10,9 +10,11 @@ Optional browser smoke test on Linux with Chromium installed at /usr/bin/chromiu
 
 ## Regional language checks
 
-Start the production build with `npx vite preview --host 127.0.0.1 --port 4176` after building, then run `node regional-check.mjs` with Chromium installed. This checks localized mobile downloads for the 10 Middle Eastern and regional additions, 30 African and 25 Southeast Asian and Pacific additions. Sample PDFs are saved under the system temporary directory.
+Start the production build with `npx vite preview --host 127.0.0.1 --port 4176` after building, then run `node regional-check.mjs` with Chromium installed. This checks localized mobile downloads for the 37 latest additions and the existing regional test set. Sample PDFs are saved under the system temporary directory.
 
-Arabic, Persian, Dari, Hebrew, Sorani Kurdish, Pashto and Urdu use right-to-left navigation while the exercise paths keep their original orientation. For these right-to-left languages, Armenian, Georgian, Amharic, Tigrinya, Standard Moroccan Tamazight, Yoruba, Igbo, Thai, Lao, Burmese, Khmer, Tamil, Hindi and Simplified Chinese, the browser shapes the text with bundled Noto fonts and prints the localized blocks as high-resolution images. These blocks cannot be selected as PDF text. The same instructions are available as accessible HTML on the website. The exercises remain vector drawings. Use a current browser with Intl.Segmenter support. Translations are drafts pending review by fluent speakers.
+Arabic, Persian, Dari, Hebrew, Sorani Kurdish, Pashto, Urdu, Sindhi and Uyghur use right-to-left navigation while the exercise paths keep their original orientation. For the languages mapped in `scripts.ts`, the browser shapes text with bundled Noto fonts and prints the localized blocks as high-resolution images. These blocks cannot be selected as PDF text. The same instructions are available as accessible HTML on the website. The exercises remain vector drawings. Use a current browser with Intl.Segmenter support. Translations are drafts pending review by fluent speakers.
+
+Use `?lang=zh-Hant` for Traditional Chinese or `?lang=yue` for Cantonese. Chinese locales for Taiwan, Hong Kong and Macau default to Traditional Chinese unless Simplified is requested explicitly. Punjabi uses Gurmukhi, Mongolian uses Cyrillic, and Uzbek and Montenegrin use Latin script. The Quechua, Aymara, Guaraní and Nahuatl translations are starting points for local review. They do not cover every regional variety.
 
 ## GitHub Pages
 
@@ -22,8 +24,8 @@ Put the contents of this folder at the root of a public GitHub repository. Selec
 
 Fork the repository, use a topic branch and submit a pull request with your test results. Read [the design decision](ARCHITECTURE.md). Add exercise keys and generators in geometry.ts, card illustrations in main.tsx, names and short tips in each dictionary, and coverage in test.ts. Keep drawings inside the 100 by 120 coordinate area. Reproduce a workbook with the same seed, ordered categories, difficulty and page count. The generator cycles through categories, starting with the first selected. Check both paper formats with enlarged text.
 
-Copy `locales/en.json` to a new file in the same folder using a two- or three-letter ISO language code, such as `locales/cy.json`. Translate all values, preserving keys and array order. Vite discovers these files automatically. Check that the local fonts support the script, verify PDF layout and test keyboard navigation. New writing systems may require additional fonts or text shaping.
+Copy `locales/en.json` to a new file in the same folder using a BCP 47 language tag, such as `locales/cy.json`. Translate all values, preserving keys and array order. Vite discovers these files automatically. Check that the local fonts support the script, verify PDF layout and test keyboard navigation. New writing systems may require additional fonts or text shaping.
 
 ## Rights
 
-Software uses [PolyForm Noncommercial 1.0.0](LICENSE). See [materials licensing and the paid healthcare session exception](LICENSE-CONTENT.md) for CC BY-NC-SA 4.0. Font notices for DejaVu Sans, Lora, DM Sans and Noto Sans are in public. The homepage illustration was generated for this project. The reference workbook is not distributed.
+Software uses [PolyForm Noncommercial 1.0.0](LICENSE). See [materials licensing and the paid healthcare session exception](LICENSE-CONTENT.md) for CC BY-NC-SA 4.0. Font notices for DejaVu Sans, Lora, DM Sans, Noto Serif Tibetan and Noto Sans are in public. The homepage illustration was generated for this project. The reference workbook is not distributed.
