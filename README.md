@@ -22,7 +22,7 @@ Put the contents of this folder at the root of a public GitHub repository. Selec
 
 Fork the repository, use a topic branch and submit a pull request with your test results. Read [the design decision](ARCHITECTURE.md). Add exercise keys and generators in geometry.ts, card illustrations in main.tsx, names and short tips in each dictionary, and coverage in test.ts. Keep drawings inside the 100 by 120 coordinate area. Reproduce a workbook with the same seed, ordered categories, difficulty and page count. The generator cycles through categories, starting with the first selected. Check both paper formats with enlarged text.
 
-Copy en.json to a two- or three-letter ISO language filename such as cy.json. Translate all values, preserving keys and array order. Vite discovers these files automatically. Check that the local fonts support the script, verify PDF layout and test keyboard navigation. New writing systems may require additional fonts or text shaping.
+Copy `locales/en.json` to a new file in the same folder using a two- or three-letter ISO language code, such as `locales/cy.json`. Translate all values, preserving keys and array order. Vite discovers these files automatically. Check that the local fonts support the script, verify PDF layout and test keyboard navigation. New writing systems may require additional fonts or text shaping.
 
 ## Rights
 

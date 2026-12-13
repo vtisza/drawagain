@@ -1,7 +1,7 @@
 import { shapedText, type Script } from "./shaped.ts";
 import { jsPDF } from "jspdf";
 import { generate, type Family } from "./geometry.ts";
-import type en from "./en.json";
+import type en from "./locales/en.json";
 export function workbook(
   t: typeof en,
   pages: Family[],

@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
 import { generate, families } from "./geometry.ts";
 import { workbook } from "./pdf.ts";
-import en from "./en.json" with { type: "json" };
+import en from "./locales/en.json" with { type: "json" };
 test("patterns are reproducible, mirrored and within margins", () => {
   for (const k of families)
     for (const l of [0, 1, 2])
@@ -43,9 +43,9 @@ test("localized PDFs include cover, page count, font, correct size and individua
         assert.match(pdf.output(), /FontFile2/);
       }
 });
-const dictionaries: (typeof en)[] = readdirSync(".")
+const dictionaries: (typeof en)[] = readdirSync("locales")
   .filter((f) => /^[a-z]{2,3}\.json$/.test(f))
-  .map((f) => JSON.parse(readFileSync(f, "utf8")));
+  .map((f) => JSON.parse(readFileSync("locales/" + f, "utf8")));
 test("all translation files have complete text and matching keys", () => {
   function verify(value: unknown, template: unknown) {
     if (typeof template === "string") {

@@ -12,18 +12,20 @@ import {
   ChevronRight,
 } from "lucide-react";
 import { families, generate, type Family } from "./geometry.ts";
-import type en from "./en.json";
+import type en from "./locales/en.json";
 import "@fontsource/dm-sans/400.css";
 import "@fontsource/dm-sans/600.css";
 import "@fontsource/dm-sans/700.css";
 import "@fontsource/lora/600.css";
 import { printScript } from "./scripts";
 import "./style.css";
-const dictionaries = import.meta.glob<typeof en>(["./??.json", "./???.json"], {
+const dictionaries = import.meta.glob<typeof en>("./locales/*.json", {
   eager: true,
   import: "default",
 });
-const languages = Object.keys(dictionaries).map((k) => k.slice(2, -5));
+const languages = Object.keys(dictionaries).map((k) =>
+  k.slice("./locales/".length, -5),
+);
 const localNames: Record<string, string> = {
   mi: "Te reo Māori",
   haw: "ʻŌlelo Hawaiʻi",
@@ -142,7 +144,7 @@ function App() {
   const [lang, setLang] = useState(initialLanguage),
     [hash, route] = useState(location.hash),
     [open, toggle] = useState(false);
-  const t = dictionaries["./" + lang + ".json"];
+  const t = dictionaries["./locales/" + lang + ".json"];
   const [path, id] = hash.slice(1).split("/");
   const page = Math.max(0, routes.indexOf(path)),
     single = page === 2 && families.includes(id as Family);
