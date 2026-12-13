@@ -1,0 +1,30 @@
+{
+  "name": "draw-again",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test test.ts",
+    "build": "tsc && vite build --base=./",
+    "dev": "vite"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "type": "module",
+  "dependencies": {
+    "@fontsource/dm-sans": "^5.3.1",
+    "@fontsource/lora": "^5.3.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "jspdf": "^4.2.1",
+    "lucide-react": "^1.91.0",
+    "playwright": "^1.66.0",
+    "prettier": "^3.10.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
+  }
+}

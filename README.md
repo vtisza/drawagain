@@ -1,1 +1,23 @@
-# drawagain
+# Draw Again
+
+Free printable bilateral drawing practice in English and Hungarian. No registration, analytics, backend or external runtime dependencies. The materials supplement professional rehabilitation. Ask a rehabilitation specialist about suitability and difficulty.
+
+## Local development
+
+Use Node.js 24 and npm. Run `npm ci`, then `npm run dev` and open the local address it prints. Run `npm test` for generator and PDF checks. Run `npm run build` for type checking and static output in dist. Use `npx vite preview` to serve the build over HTTP.
+
+Optional browser smoke test on Linux with Chromium installed at /usr/bin/chromium and Vite running on localhost port 5173: run `node check.mjs`. It writes a screenshot and sample PDFs to the system temporary directory.
+
+## GitHub Pages
+
+Put the contents of this folder at the root of a public GitHub repository. Select GitHub Actions under Settings → Pages → Build and deployment. Push to main or run the workflow manually on main. Pull requests build and test without deploying. The workflow supplies VITE_REPO for the contribution link. Set this variable to your repository URL when building elsewhere. The link is omitted when unset. All paths are relative and routes use URL fragments.
+
+## Contributing
+
+Fork the repository, use a topic branch and submit a pull request with your test results. Read [the design decision](ARCHITECTURE.md). Add exercise keys and generators in geometry.ts, card illustrations in main.tsx, names and short tips in each dictionary, and coverage in test.ts. Keep drawings inside the 100 by 120 coordinate area. Reproduce a workbook with the same seed, ordered categories, difficulty and page count. The generator cycles through categories, starting with the first selected. Check both paper formats with enlarged text.
+
+Copy en.json to a two-letter ISO language filename such as fr.json. Translate all values, preserving keys and array order. Vite discovers these files automatically. Check that the local fonts support the script, verify PDF layout and test keyboard navigation. New writing systems may require additional fonts or text shaping.
+
+## Rights
+
+Software uses [PolyForm Noncommercial 1.0.0](LICENSE). See [materials licensing and the paid healthcare session exception](LICENSE-CONTENT.md) for CC BY-NC-SA 4.0. Font notices for DejaVu Sans, Lora and DM Sans are in public. The homepage illustration was generated for this project. The reference workbook is not distributed.
