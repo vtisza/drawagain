@@ -1,3 +1,4 @@
+import { direction } from "./language.ts";
 import type { jsPDF } from "jspdf";
 export type Script = { lang: string; family: string };
 // Let the browser shape combining marks and conjuncts before adding each text
@@ -5,7 +6,7 @@ export type Script = { lang: string; family: string };
 export function shapedText(pdf: jsPDF, script: Script) {
   const canvas = document.createElement("canvas");
   canvas.lang = script.lang;
-  const rtl = script.lang === "ar";
+  const rtl = direction(script.lang) === "rtl";
   canvas.dir = rtl ? "rtl" : "ltr";
   const ctx = canvas.getContext("2d")!;
   const scale = 12; // pixels per mm

@@ -1,3 +1,4 @@
+import { direction, normalize } from "./language.ts";
 import React, { useState, useEffect } from "react";
 import { createRoot } from "react-dom/client";
 import {
@@ -29,6 +30,16 @@ const languages = Object.keys(dictionaries).map((k) =>
 const localNames: Record<string, string> = {
   ts: "Xitsonga",
   ar: "العربية",
+  fa: "فارسی",
+  he: "עברית",
+  ku: "Kurdî (Kurmancî)",
+  ckb: "کوردی (سۆرانی)",
+  az: "Azərbaycan dili",
+  hy: "Հայերեն",
+  ka: "ქართული",
+  ur: "اردو",
+  ps: "پښتو",
+  prs: "دری",
   am: "አማርኛ",
   ti: "ትግርኛ",
   zgh: "ⵜⴰⵎⴰⵣⵉⵖⵜ",
@@ -90,11 +101,6 @@ const languageName = (code: string) =>
 languages.sort((a, b) => languageName(a).localeCompare(languageName(b), "en"));
 function initialLanguage() {
   const requested = new URLSearchParams(location.search).get("lang");
-  const normalize = (tag: string) => {
-    const code = tag.toLowerCase().split("-")[0];
-    if (code === "tw") return "ak";
-    return code === "no" ? "nb" : code === "tl" ? "fil" : code;
-  };
   if (requested && languages.includes(normalize(requested)))
     return normalize(requested);
   return (
@@ -200,7 +206,7 @@ function App() {
   }, []);
   useEffect(() => {
     document.documentElement.lang = lang;
-    document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+    document.documentElement.dir = direction(lang);
     document.title = t.nav[page] + " · Draw Again";
   }, [lang, page]);
   const pages = single

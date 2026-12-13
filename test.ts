@@ -62,3 +62,21 @@ test("all translation files have complete text and matching keys", () => {
   }
   for (const t of dictionaries) verify(t, en);
 });
+import { normalize, direction } from "./language.ts";
+test("language variants select the matching script and direction", () => {
+  for (const [tag, lang, dir] of [
+    ["ku-Arab-IQ", "ckb", "rtl"],
+    ["kmr-TR", "ku", "ltr"],
+    ["ku-Latn", "ku", "ltr"],
+    ["fa-AF", "prs", "rtl"],
+    ["fa-IR", "fa", "rtl"],
+    ["iw-IL", "he", "rtl"],
+    ["ar", "ar", "rtl"],
+    ["ps-AF", "ps", "rtl"],
+    ["ur-PK", "ur", "rtl"],
+    ["az-Latn", "az", "ltr"],
+  ]) {
+    assert.equal(normalize(tag), lang);
+    assert.equal(direction(normalize(tag)), dir);
+  }
+});

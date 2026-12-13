@@ -1,3 +1,6 @@
+import "@fontsource/noto-sans-hebrew/400.css";
+import "@fontsource/noto-sans-armenian/400.css";
+import "@fontsource/noto-sans-georgian/400.css";
 import "@fontsource/noto-sans-myanmar/400.css";
 import "@fontsource/noto-sans-khmer/400.css";
 import "@fontsource/noto-sans-lao/400.css";
@@ -12,6 +15,14 @@ import "@fontsource/noto-sans-tifinagh/400.css";
 import "@fontsource/noto-sans/400.css";
 const fonts: Record<string, string> = {
   ar: "Arabic",
+  fa: "Arabic",
+  ckb: "Arabic",
+  prs: "Arabic",
+  ps: "Arabic",
+  ur: "Arabic",
+  he: "Hebrew",
+  hy: "Armenian",
+  ka: "Georgian",
   am: "Ethiopic",
   ti: "Ethiopic",
   zgh: "Tifinagh",

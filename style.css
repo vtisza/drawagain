@@ -560,6 +560,7 @@ nav a {
 }
 :root {
   --regional:
+    "Noto Sans Hebrew", "Noto Sans Armenian", "Noto Sans Georgian",
     "Noto Sans Arabic", "Noto Sans Ethiopic", "Noto Sans Tifinagh", "Noto Sans",
     "Noto Sans Thai", "Noto Sans Lao", "Noto Sans Myanmar", "Noto Sans Khmer",
     "Noto Sans Tamil", "Noto Sans Devanagari", "Noto Sans SC";
@@ -607,7 +608,7 @@ article h2 {
     max-width: 70vw;
   }
 }
-html:is(:lang(ar), :lang(am), :lang(ti), :lang(zgh))
+html:is([dir="rtl"], :lang(hy), :lang(ka), :lang(am), :lang(ti), :lang(zgh))
   :is(h1, h2, nav a, select) {
   line-height: 1.55;
 }
