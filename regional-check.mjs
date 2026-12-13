@@ -25,7 +25,7 @@ try {
     " ",
   )) {
     await p.selectOption(".language select", lang);
-    assert.equal(await p.locator("html").getAttribute("lang"), lang);
+    await p.locator(`html[lang="${lang}"]`).waitFor();
     assert.equal(
       await p.locator("html").getAttribute("dir"),
       ["ug", "sd", "ar", "he", "fa", "ckb", "ps", "prs", "ur"].includes(lang)

@@ -2,6 +2,8 @@
 
 Free printable bilateral drawing practice in 137 language options. The site uses the first supported browser language and falls back to English. Choose a language in the header or workbook form to share a localized URL such as `?lang=fr#create`. No registration, analytics, backend or external runtime dependencies. The materials supplement professional rehabilitation. Ask a rehabilitation specialist about suitability and difficulty.
 
+Only the selected translation is fetched at startup. The browser keeps loaded dictionaries in memory for the lifetime of the page, including across workbook and library navigation. If a translation request fails, Draw Again tries English. If both requests fail, retrying preserves the workbook settings.
+
 ## Local development
 
 Use Node.js 24 and npm. Run `npm ci`, then `npm run dev` and open the local address it prints. Run `npm test` for generator and PDF checks. Run `npm run build` for type checking and static output in dist. Use `npx vite preview` to serve the build over HTTP.
@@ -10,7 +12,7 @@ Optional browser smoke test on Linux with Chromium installed at /usr/bin/chromiu
 
 ## Regional language checks
 
-Start the production build with `npx vite preview --host 127.0.0.1 --port 4176` after building, then run `node regional-check.mjs` with Chromium installed. This checks localized mobile downloads for the 37 latest additions and the existing regional test set. Sample PDFs are saved under the system temporary directory.
+Start the production build with `npx vite preview --host 127.0.0.1 --port 4176` after building, then run `node regional-check.mjs` with Chromium installed. This checks localized mobile downloads for the 37 latest additions and the existing regional test set. Sample PDFs are saved under the system temporary directory. With the same preview running, use `node translation-check.mjs` to verify initial requests, caching, fallback, retry and PDF export with the HTTP cache disabled.
 
 Arabic, Persian, Dari, Hebrew, Sorani Kurdish, Pashto, Urdu, Sindhi and Uyghur use right-to-left navigation while the exercise paths keep their original orientation. For the languages mapped in `scripts.ts`, the browser shapes text with bundled Noto fonts and prints the localized blocks as high-resolution images. These blocks cannot be selected as PDF text. The same instructions are available as accessible HTML on the website. The exercises remain vector drawings. Use a current browser with Intl.Segmenter support. Translations are drafts pending review by fluent speakers.
 

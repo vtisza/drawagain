@@ -13,20 +13,13 @@ import {
   ChevronRight,
 } from "lucide-react";
 import { families, generate, type Family } from "./geometry.ts";
-import type en from "./locales/en.json";
+import { languages, translation } from "./translations";
 import "@fontsource/dm-sans/400.css";
 import "@fontsource/dm-sans/600.css";
 import "@fontsource/dm-sans/700.css";
 import "@fontsource/lora/600.css";
 import { printScript } from "./scripts";
 import "./style.css";
-const dictionaries = import.meta.glob<typeof en>("./locales/*.json", {
-  eager: true,
-  import: "default",
-});
-const languages = Object.keys(dictionaries).map((k) =>
-  k.slice("./locales/".length, -5),
-);
 const localNames: Record<string, string> = {
   ts: "Xitsonga",
   bn: "বাংলা",
@@ -136,6 +129,11 @@ const languageName = (code: string) =>
     ?.replace(/^./, (c) => c.toLocaleUpperCase(code)) ??
   code;
 languages.sort((a, b) => languageName(a).localeCompare(languageName(b), "en"));
+function replaceLanguage(lang: string) {
+  const url = new URL(location.href);
+  url.searchParams.set("lang", lang);
+  history.replaceState(null, "", url);
+}
 function initialLanguage() {
   const requested = new URLSearchParams(location.search).get("lang");
   if (requested && languages.includes(normalize(requested)))
@@ -214,10 +212,31 @@ function Tile({ kind, title }: { kind: Family; title: string }) {
   );
 }
 function App() {
-  const [lang, setLang] = useState(initialLanguage),
+  const [requested, setLang] = useState(initialLanguage),
+    [current, setCurrent] = useState<Awaited<ReturnType<typeof translation>>>(),
+    [failed, setFailed] = useState(false),
+    [attempt, retry] = useState(0),
     [hash, route] = useState(location.hash),
     [open, toggle] = useState(false);
-  const t = dictionaries["./locales/" + lang + ".json"];
+  useEffect(() => {
+    let active = true;
+    setFailed(false);
+    translation(requested)
+      .then((result) => {
+        if (!active) return;
+        if (result.lang !== requested) {
+          replaceLanguage(result.lang);
+          setLang(result.lang);
+        }
+        setCurrent(result);
+      })
+      .catch(() => {
+        if (active) setFailed(true);
+      });
+    return () => {
+      active = false;
+    };
+  }, [requested, attempt]);
   const [path, id] = hash.slice(1).split("/");
   const page = Math.max(0, routes.indexOf(path)),
     single = page === 2 && families.includes(id as Family);
@@ -242,10 +261,27 @@ function App() {
     };
   }, []);
   useEffect(() => {
+    if (!current) return;
+    const { lang, t } = current;
     document.documentElement.lang = lang;
     document.documentElement.dir = direction(lang);
     document.title = t.nav[page] + " · Draw Again";
-  }, [lang, page]);
+  }, [current, page]);
+  if (failed)
+    return (
+      <main className="wrap" lang="en" dir="ltr">
+        <p role="alert">Unable to load translations.</p>
+        <button onClick={() => retry((n) => n + 1)}>Retry</button>
+      </main>
+    );
+  if (!current)
+    return (
+      <main className="wrap" role="status">
+        Draw Again…
+      </main>
+    );
+  const { lang, t } = current;
+  const loading = lang !== requested;
   const pages = single
     ? [id as Family]
     : selected.length
@@ -256,7 +292,7 @@ function App() {
       : [];
   const kind = pages[i];
   async function save() {
-    if (!kind) return;
+    if (!kind || loading || busy) return;
     D(true);
     E(false);
     try {
@@ -296,11 +332,10 @@ function App() {
   const langControl = (
     <select
       aria-label={t.language}
-      value={lang}
+      value={requested}
+      aria-busy={loading}
       onChange={(e) => {
-        const url = new URL(location.href);
-        url.searchParams.set("lang", e.target.value);
-        history.replaceState(null, "", url);
+        replaceLanguage(e.target.value);
         setLang(e.target.value);
       }}
     >
@@ -507,7 +542,10 @@ function App() {
                     />
                     {t.bold}
                   </label>
-                  <button className="primary" disabled={!kind || busy}>
+                  <button
+                    className="primary"
+                    disabled={!kind || busy || loading}
+                  >
                     <Download />
                     {busy ? t.working : t.download}
                   </button>
