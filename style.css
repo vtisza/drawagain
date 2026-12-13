@@ -558,3 +558,51 @@ nav a {
     max-width: 225px;
   }
 }
+:root {
+  --regional:
+    "Noto Sans Thai", "Noto Sans Lao", "Noto Sans Myanmar", "Noto Sans Khmer",
+    "Noto Sans Tamil", "Noto Sans Devanagari", "Noto Sans SC";
+  font-family: "DM Sans", var(--regional), sans-serif;
+}
+h1,
+h2 {
+  font-family: Lora, var(--regional), serif;
+}
+html:is(:lang(my), :lang(th), :lang(lo), :lang(km), :lang(ta), :lang(hi))
+  :is(h1, h2, nav a, article p, select) {
+  line-height: 1.75;
+}
+html:is(:lang(my), :lang(km), :lang(lo), :lang(ta)) {
+  line-height: 1.9;
+}
+html:is(
+    :lang(my),
+    :lang(km),
+    :lang(lo),
+    :lang(th),
+    :lang(ta),
+    :lang(hi),
+    :lang(zh)
+  )
+  .hero
+  h1 {
+  font-size: clamp(30px, 3.8vw, 52px);
+}
+article h2 {
+  font-family: "DM Sans", var(--regional), sans-serif;
+}
+.language select {
+  max-width: min(210px, 48vw);
+}
+@media (max-width: 580px) {
+  .bar .logo {
+    width: 100%;
+    justify-content: center;
+  }
+  .language {
+    margin: 0;
+  }
+  .language select {
+    max-width: 70vw;
+  }
+}

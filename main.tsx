@@ -17,24 +17,57 @@ import "@fontsource/dm-sans/400.css";
 import "@fontsource/dm-sans/600.css";
 import "@fontsource/dm-sans/700.css";
 import "@fontsource/lora/600.css";
+import { printScript } from "./scripts";
 import "./style.css";
-const dictionaries = import.meta.glob<typeof en>("./??.json", {
+const dictionaries = import.meta.glob<typeof en>(["./??.json", "./???.json"], {
   eager: true,
   import: "default",
 });
-const languages = Object.keys(dictionaries).map((k) => k.slice(2, 4));
+const languages = Object.keys(dictionaries).map((k) => k.slice(2, -5));
+const localNames: Record<string, string> = {
+  mi: "Te reo Māori",
+  haw: "ʻŌlelo Hawaiʻi",
+  ty: "Reo Tahiti",
+  sm: "Gagana Samoa",
+  to: "Lea faka-Tonga",
+  fj: "Vosa Vakaviti",
+  bi: "Bislama",
+  tpi: "Tok Pisin",
+  ceb: "Cebuano",
+  ilo: "Ilokano",
+  hil: "Hiligaynon",
+  tet: "Tetun",
+  jv: "Basa Jawa",
+  su: "Basa Sunda",
+  zh: "简体中文",
+  fil: "Filipino",
+  ms: "Bahasa Melayu",
+  id: "Bahasa Indonesia",
+  my: "မြန်မာဘာသာ",
+  lo: "ລາວ",
+  km: "ខ្មែរ",
+  th: "ไทย",
+  hi: "हिन्दी",
+  ta: "தமிழ்",
+};
 const languageName = (code: string) =>
+  localNames[code] ??
   new Intl.DisplayNames(code, { type: "language" })
     .of(code)
-    ?.replace(/^./, (c) => c.toLocaleUpperCase(code)) ?? code;
+    ?.replace(/^./, (c) => c.toLocaleUpperCase(code)) ??
+  code;
 languages.sort((a, b) => languageName(a).localeCompare(languageName(b), "en"));
 function initialLanguage() {
   const requested = new URLSearchParams(location.search).get("lang");
-  if (requested && languages.includes(requested)) return requested;
+  const normalize = (tag: string) => {
+    const code = tag.toLowerCase().split("-")[0];
+    return code === "no" ? "nb" : code === "tl" ? "fil" : code;
+  };
+  if (requested && languages.includes(normalize(requested)))
+    return normalize(requested);
   return (
     navigator.languages
-      .map((tag) => tag.split("-")[0])
-      .map((code) => (code === "no" ? "nb" : code))
+      .map(normalize)
       .find((code) => languages.includes(code)) ?? "en"
   );
 }
@@ -168,6 +201,7 @@ function App() {
         bold,
         single,
         btoa(binary),
+        await printScript(lang, t),
       ).save("Draw-Again-" + lang + "-" + seed + ".pdf");
     } catch (e) {
       console.error(e);

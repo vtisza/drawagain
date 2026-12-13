@@ -44,7 +44,7 @@ test("localized PDFs include cover, page count, font, correct size and individua
       }
 });
 const dictionaries: (typeof en)[] = readdirSync(".")
-  .filter((f) => /^[a-z]{2}\.json$/.test(f))
+  .filter((f) => /^[a-z]{2,3}\.json$/.test(f))
   .map((f) => JSON.parse(readFileSync(f, "utf8")));
 test("all translation files have complete text and matching keys", () => {
   function verify(value: unknown, template: unknown) {

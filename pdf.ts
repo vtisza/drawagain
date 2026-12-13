@@ -1,3 +1,4 @@
+import { shapedText, type Script } from "./shaped.ts";
 import { jsPDF } from "jspdf";
 import { generate, type Family } from "./geometry.ts";
 import type en from "./en.json";
@@ -11,6 +12,7 @@ export function workbook(
   bold: boolean,
   single: boolean,
   font: string,
+  script?: Script,
 ) {
   const pdf = new jsPDF({ format: letter ? "letter" : "a4", compress: true });
   pdf.addFileToVFS("Sans.ttf", font);
@@ -18,7 +20,9 @@ export function workbook(
   pdf.setFont("Sans");
   const w = pdf.internal.pageSize.width,
     h = pdf.internal.pageSize.height;
+  const draw = script && shapedText(pdf, script);
   function block(str: string, y: number, size: number) {
+    if (draw && /[^\x00-\x7F]/.test(str)) return draw(str, y, size);
     pdf.setFontSize(size);
     const lines = pdf.splitTextToSize(str, w - 32);
     pdf.text(lines, 16, y, { lineHeightFactor: 1.28 });
@@ -28,7 +32,10 @@ export function workbook(
     pdf
       .setFontSize(10)
       .text(
-        "Draw Again   •   CC BY-NC-SA 4.0   •   " + t.seed + " " + seed,
+        "Draw Again   •   CC BY-NC-SA 4.0   •   " +
+          (draw ? "#" : t.seed) +
+          " " +
+          seed,
         16,
         h - 12,
       );
@@ -39,7 +46,7 @@ export function workbook(
   if (!single) {
     block("Draw Again", 34, 35);
     block(t.levels[level] + "   /   " + t.count + " " + pages.length, 49, 15);
-    let y = block(t.help, 76, 21);
+    let y = block(t.help, draw ? 68 : 76, 21);
     y = block(t.guide, y, large ? 18 : 14);
     y = block(t.medical, y, large ? 17 : 13);
     block(t.rights, y, 11);
@@ -47,9 +54,13 @@ export function workbook(
   }
   pages.forEach((kind, i) => {
     if (i || !single) pdf.addPage();
-    block(t.names[kind], 22, 23);
-    const end = block(t.tips[kind], 35, large ? 19 : 15);
-    const bottom = h - (single ? 43 : 21);
+    const start = block(t.names[kind], 22, 23);
+    const end = block(
+      t.tips[kind],
+      draw ? start : Math.max(35, start - 4),
+      large ? 19 : 15,
+    );
+    const bottom = h - (single ? (draw ? 62 : 43) : 21);
     const s = Math.min((w - 30) / 100, (bottom - end) / 120);
     const ox = (w - 100 * s) / 2;
     pdf
@@ -72,7 +83,7 @@ export function workbook(
       for (const [a, b] of kind === "dots" ? line : [line[0]])
         pdf.circle(ox + a * s, end + b * s, bold ? 2.3 : 1.7, "F");
     }
-    if (single) block(t.medical, h - 37, 11);
+    if (single) block(t.medical, h - (draw ? 54 : 37), 11);
     footer();
   });
   return pdf;

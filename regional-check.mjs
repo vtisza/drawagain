@@ -1,0 +1,39 @@
+import { chromium } from "playwright";
+import { mkdtempSync } from "node:fs";
+import { tmpdir } from "node:os";
+import assert from "node:assert/strict";
+const dir = mkdtempSync(tmpdir() + "/drawagain-");
+console.log(dir);
+const browser = await chromium.launch({
+  executablePath: process.env.CHROMIUM || "/usr/bin/chromium",
+});
+try {
+  const p = await browser.newPage({ viewport: { width: 375, height: 800 } });
+  p.setDefaultTimeout(15000);
+  p.on("pageerror", console.error);
+  p.on("response", (r) => {
+    if (r.status() >= 400) console.error(r.status(), r.url());
+  });
+  await p.goto(
+    process.env.URL_BASE || "http://127.0.0.1:4176/?lang=fil#create",
+  );
+  await p.waitForSelector("article");
+  assert.equal(await p.locator("html").getAttribute("lang"), "fil");
+  await p.check("form>label input[type=checkbox]");
+  await p.selectOption("form select >> nth=2", "1");
+  for (const lang of "my ta hi th lo km zh vi fil mi tpi sm to haw id ms jv su ceb tet fj bi ty ilo hil".split(
+    " ",
+  )) {
+    await p.selectOption(".language select", lang);
+    assert.equal(await p.locator("html").getAttribute("lang"), lang);
+    const [file] = await Promise.all([
+      p.waitForEvent("download"),
+      p.click("form button"),
+    ]);
+    await file.saveAs(dir + "/" + lang + ".pdf");
+    console.log(lang, await p.locator("article h2").innerText());
+    assert(await p.evaluate(() => document.body.scrollWidth <= innerWidth));
+  }
+} finally {
+  await browser.close();
+}

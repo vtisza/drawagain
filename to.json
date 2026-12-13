@@ -1,0 +1,62 @@
+{
+  "nav": [
+    "Kamata",
+    "Faʻu ha tohi",
+    "Ngaahi akoako",
+    "Fekauʻaki mo kimautolu",
+    "Tokoni"
+  ],
+  "title": [
+    "Ngaahi sitepu iiki.",
+    "Ngaahi fehokotaki foʻou.",
+    "Toe tā fakatātā."
+  ],
+  "intro": "Ngaahi akoako tā fakatātā taʻetotongi ke paaki hili ha pā kālava pe ke akoako ʻa e ngaue iiki ʻa e nima. Fakaʻaongaʻi ʻa e nima fakatouʻosi ʻi ho vave pē ʻoʻou.",
+  "explore": "Vakai ki he akoako",
+  "all": "Kotoa",
+  "language": "Lea",
+  "menu": "Menu",
+  "skip": "Ki he kakano",
+  "names": {
+    "waves": "Ngaahi peau",
+    "spirals": "Ngaahi laine takatakai",
+    "peaks": "Ngaahi tumuʻaki moʻunga",
+    "hearts": "Ongo foʻi mafu",
+    "circles": "Ngaahi siakale",
+    "dots": "Fakahoko ʻa e ngaahi toti"
+  },
+  "tips": {
+    "waves": "Muimui fakataha ʻi he ongo peau mei he tafaʻaki ki loto.",
+    "spirals": "Muimui ʻi he ongo laine takatakai mei loto ki tuʻa.",
+    "peaks": "Muimui ʻi he ongo ʻotu moʻunga mei he tafaʻaki ki loto.",
+    "hearts": "Muimui ʻi he ongo foʻi mafu mei he kiʻi luo ʻi ʻolunga.",
+    "circles": "Kamata mei ʻolunga ki loto pea fakaʻosi ʻa e ongo siakale.",
+    "dots": "Fakahoko ʻa e ngaahi toti vāofi mei he tafaʻaki ki loto ʻaki ʻa e nima fakatouʻosi."
+  },
+  "level": "Tuʻunga",
+  "levels": ["Faingofua", "Lotoloto", "Faingataʻa"],
+  "categories": "Faʻahinga akoako",
+  "count": "Lahi ʻo e ngaahi peesi",
+  "paper": "Lahi ʻo e pepa",
+  "large": "Mataʻitohi lalahi",
+  "bold": "Laine matolu",
+  "seed": "Kouti ʻo e sīpinga",
+  "preview": "Vakai ki muʻa",
+  "next": "Hoko",
+  "prev": "Foki",
+  "download": "Hiki mai ʻa e PDF",
+  "working": "Teuteuʻi ʻa e PDF…",
+  "error": "Toe ʻahiʻahi.",
+  "help": "Founga akoako",
+  "guide": "Tangutu fiemālie. Fakapipiki ʻa e pepa ki he tēpile. Puke ha penivahevahe ʻi he nima takitaha. Tā fakataha ʻaki ʻa e nima toʻohema ʻi he toʻohema mo e nima toʻomataʻu ʻi he toʻomataʻu, laine taha ʻi he taimi. Mālōlō ʻo ka fiemaʻu.",
+  "medical": "Ko e tokoni pē ʻa e akoako ni, ʻoku ʻikai fetongi ai ʻa e faitoʻo fakaakeake fakapalofesinale. Fehuʻi ki hoʻo mataotao fakaakeake ʻa e akoako mo e tuʻunga ʻoku feʻunga.",
+  "about": "Ko e Draw Again ko ha ngāue taʻetotongi ke akoako e fengāueʻaki ʻa e nima. ʻE lava e fāmili mo e kau ngāue moʻui ʻo paaki ʻo ka fiemaʻu. ʻIkai ha lesisita. ʻOku nofo pē ʻa e fakamatala ʻi he browser.",
+  "rights": "Ngaahi nāunau ʻi he CC BY-NC-SA 4.0. ʻE lava e kau ngāue moʻui ʻo fakaʻaongaʻi mo e kau mahaki ʻi he faitoʻo totongi. ʻOku fiemaʻu ha ngofua makehe ke toe fakatau atu pe tufaki ke maʻu paʻanga. Polokalama ʻi he PolyForm Noncommercial 1.0.0.",
+  "contrib": "Faʻu ha tatau ʻi GitHub. Tānaki ha akoako ʻi geometry.ts pe liliu ha tatau ʻo en.json. Fakalele npm test mo npm run build pea fakaava ha pull request.",
+  "repo": "Ngāue ʻi GitHub",
+  "license": "Laiseni nāunau",
+  "code": "Laiseni polokalama",
+  "single": "Fili ha akoako ke vakai mo hiki mai ʻa e peesi.",
+  "choose": "Fili ha faʻahinga akoako ʻe taha pe lahi ange.",
+  "close": "Foki ki he akoako"
+}
