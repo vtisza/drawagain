@@ -1,10 +1,9 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
 import { generate, families } from "./geometry.ts";
 import { workbook } from "./pdf.ts";
 import en from "./en.json" with { type: "json" };
-import hu from "./hu.json" with { type: "json" };
 test("patterns are reproducible, mirrored and within margins", () => {
   for (const k of families)
     for (const l of [0, 1, 2])
@@ -22,7 +21,7 @@ test("patterns are reproducible, mirrored and within margins", () => {
 });
 test("localized PDFs include cover, page count, font, correct size and individual mode", () => {
   const font = readFileSync("public/DejaVuSans.ttf", "base64");
-  for (const t of [en, hu])
+  for (const t of dictionaries)
     for (const letter of [false, true])
       for (const single of [true, false]) {
         const pdf = workbook(
@@ -43,4 +42,23 @@ test("localized PDFs include cover, page count, font, correct size and individua
         );
         assert.match(pdf.output(), /FontFile2/);
       }
+});
+const dictionaries: (typeof en)[] = readdirSync(".")
+  .filter((f) => /^[a-z]{2}\.json$/.test(f))
+  .map((f) => JSON.parse(readFileSync(f, "utf8")));
+test("all translation files have complete text and matching keys", () => {
+  function verify(value: unknown, template: unknown) {
+    if (typeof template === "string") {
+      assert(typeof value === "string" && value.trim());
+      return;
+    }
+    assert(value && typeof value === "object");
+    assert.deepEqual(
+      Object.keys(value).sort(),
+      Object.keys(template as object).sort(),
+    );
+    for (const [key, item] of Object.entries(template as object))
+      verify((value as Record<string, unknown>)[key], item);
+  }
+  for (const t of dictionaries) verify(t, en);
 });

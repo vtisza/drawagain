@@ -1,6 +1,6 @@
 # Draw Again
 
-Free printable bilateral drawing practice in English and Hungarian. No registration, analytics, backend or external runtime dependencies. The materials supplement professional rehabilitation. Ask a rehabilitation specialist about suitability and difficulty.
+Free printable bilateral drawing practice in 35 languages. The site uses the first supported browser language and falls back to English. Choose a language in the header or workbook form to share a localized URL such as `?lang=fr#create`. No registration, analytics, backend or external runtime dependencies. The materials supplement professional rehabilitation. Ask a rehabilitation specialist about suitability and difficulty.
 
 ## Local development
 
@@ -16,7 +16,7 @@ Put the contents of this folder at the root of a public GitHub repository. Selec
 
 Fork the repository, use a topic branch and submit a pull request with your test results. Read [the design decision](ARCHITECTURE.md). Add exercise keys and generators in geometry.ts, card illustrations in main.tsx, names and short tips in each dictionary, and coverage in test.ts. Keep drawings inside the 100 by 120 coordinate area. Reproduce a workbook with the same seed, ordered categories, difficulty and page count. The generator cycles through categories, starting with the first selected. Check both paper formats with enlarged text.
 
-Copy en.json to a two-letter ISO language filename such as fr.json. Translate all values, preserving keys and array order. Vite discovers these files automatically. Check that the local fonts support the script, verify PDF layout and test keyboard navigation. New writing systems may require additional fonts or text shaping.
+Copy en.json to a two-letter ISO language filename such as cy.json. Translate all values, preserving keys and array order. Vite discovers these files automatically. Check that the local fonts support the script, verify PDF layout and test keyboard navigation. New writing systems may require additional fonts or text shaping.
 
 ## Rights
 

@@ -484,3 +484,77 @@ article svg {
     font-size: 32px;
   }
 }
+/* Allow translated labels and headings to wrap at narrow widths. */
+h1,
+h2,
+.tile span,
+label,
+legend,
+.primary,
+.secondary,
+.copy,
+.row {
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+.hero > div,
+.builder > * {
+  min-width: 0;
+}
+.hero h1 {
+  hyphens: auto;
+}
+em {
+  white-space: normal;
+}
+.language select {
+  field-sizing: content;
+  max-width: 190px;
+}
+nav a {
+  text-align: center;
+  line-height: 1.2;
+}
+.bar {
+  min-height: 92px;
+  height: auto;
+}
+.preview .row {
+  flex-wrap: wrap;
+}
+@media (max-width: 850px) {
+  .bar {
+    min-height: 74px;
+  }
+}
+@media (max-width: 580px) {
+  .bar {
+    flex-wrap: wrap;
+    padding: 10px 0;
+  }
+  .language select {
+    max-width: 145px;
+  }
+  label:has(select),
+  label:has(input[type="number"]) {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+  label select,
+  label input[type="number"] {
+    width: 100%;
+  }
+}
+@media (max-width: 390px) {
+  .bar .logo {
+    width: 100%;
+    justify-content: center;
+  }
+  .language {
+    margin: 0;
+  }
+  .language select {
+    max-width: 225px;
+  }
+}

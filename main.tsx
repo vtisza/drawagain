@@ -23,6 +23,21 @@ const dictionaries = import.meta.glob<typeof en>("./??.json", {
   import: "default",
 });
 const languages = Object.keys(dictionaries).map((k) => k.slice(2, 4));
+const languageName = (code: string) =>
+  new Intl.DisplayNames(code, { type: "language" })
+    .of(code)
+    ?.replace(/^./, (c) => c.toLocaleUpperCase(code)) ?? code;
+languages.sort((a, b) => languageName(a).localeCompare(languageName(b), "en"));
+function initialLanguage() {
+  const requested = new URLSearchParams(location.search).get("lang");
+  if (requested && languages.includes(requested)) return requested;
+  return (
+    navigator.languages
+      .map((tag) => tag.split("-")[0])
+      .map((code) => (code === "no" ? "nb" : code))
+      .find((code) => languages.includes(code)) ?? "en"
+  );
+}
 const routes = ["home", "create", "library", "about", "contribute"];
 function Logo() {
   return (
@@ -91,7 +106,7 @@ function Tile({ kind, title }: { kind: Family; title: string }) {
   );
 }
 function App() {
-  const [lang, setLang] = useState("en"),
+  const [lang, setLang] = useState(initialLanguage),
     [hash, route] = useState(location.hash),
     [open, toggle] = useState(false);
   const t = dictionaries["./" + lang + ".json"];
@@ -109,6 +124,7 @@ function App() {
     [busy, D] = useState(false),
     [error, E] = useState(false);
   useEffect(() => {
+    window.onpopstate = () => setLang(initialLanguage());
     window.onhashchange = () => {
       route(location.hash);
       toggle(false);
@@ -171,13 +187,16 @@ function App() {
     <select
       aria-label={t.language}
       value={lang}
-      onChange={(e) => setLang(e.target.value)}
+      onChange={(e) => {
+        const url = new URL(location.href);
+        url.searchParams.set("lang", e.target.value);
+        history.replaceState(null, "", url);
+        setLang(e.target.value);
+      }}
     >
       {languages.map((l) => (
-        <option key={l} value={l}>
-          {new Intl.DisplayNames(l, { type: "language" })
-            .of(l)
-            ?.replace(/^./, (x) => x.toUpperCase())}
+        <option key={l} lang={l} value={l}>
+          {languageName(l)}
         </option>
       ))}
     </select>
