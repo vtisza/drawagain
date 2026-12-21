@@ -6,7 +6,7 @@ Seeded geometry provides many variations with adjustable strokes and a small dow
 
 Draw Again will combine curated patterns inspired by the sample (waves, peaks and circles) with bounded procedural variation. Each family has a stable key for labels and instructions. Pure TypeScript produces paired point lists from difficulty, seed and page index. React renders SVG previews and a lazy PDF module draws the same points as vectors with embedded Unicode text. New hand-authored point lists can use both renderers.
 
-Vite will build relative assets for GitHub Pages. Hash navigation keeps deep links static. Settings stay in memory. Translation dictionaries supply web and print copy. No patient data, network PDF service or analytics are needed.
+Vite will build relative assets for GitHub Pages. Hash navigation keeps deep links static. Settings stay in memory. Translation dictionaries supply web and print copy. No patient data or network PDF service is needed. Analytics is optional and runs only with consent.
 
 ## Groups, pictures and shapes
 

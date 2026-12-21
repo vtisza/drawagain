@@ -57,5 +57,10 @@
   "single": "Wybierz ćwiczenie, aby zobaczyć i pobrać kartę.",
   "choose": "Wybierz co najmniej jeden rodzaj ćwiczeń.",
   "close": "Wróć do ćwiczeń",
-  "hands": "Lewa ręka po lewej stronie, prawa ręka po prawej stronie."
+  "hands": "Lewa ręka po lewej stronie, prawa ręka po prawej stronie.",
+  "consentTitle": "Pomóż nam ulepszyć Draw Again",
+  "consentText": "Czy możemy używać plików cookie Google Analytics, aby widzieć, z jakich języków i ćwiczeń korzystają ludzie?",
+  "accept": "Zezwól",
+  "decline": "Nie, dziękuję",
+  "cookies": "Ustawienia plików cookie"
 }

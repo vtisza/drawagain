@@ -57,5 +57,10 @@
   "single": "Yan ìdárayá láti wo àti gba ojú ìwé.",
   "choose": "Yan ó kéré tán irú ìdárayá kan.",
   "close": "Padà sí ìdárayá",
-  "hands": "Ọwọ́ òsì ní ẹ̀gbẹ́ òsì, ọwọ́ ọ̀tún ní ẹ̀gbẹ́ ọ̀tún."
+  "hands": "Ọwọ́ òsì ní ẹ̀gbẹ́ òsì, ọwọ́ ọ̀tún ní ẹ̀gbẹ́ ọ̀tún.",
+  "consentTitle": "Ràn wá lọ́wọ́ láti mú Draw Again dára sí i",
+  "consentText": "Ṣé a lè lo kúkì Google Analytics láti rí àwọn èdè àti ìdárayá tí àwọn ènìyàn ń lò?",
+  "accept": "Gbà á láàyè",
+  "decline": "Rárá, ẹ ṣé",
+  "cookies": "Ètò kúkì"
 }

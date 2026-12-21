@@ -57,5 +57,10 @@
   "single": "Veldu æfingu til að skoða og sækja blaðið.",
   "choose": "Veldu að minnsta kosti eina tegund æfinga.",
   "close": "Til baka í æfingar",
-  "hands": "Vinstri hönd vinstra megin, hægri hönd hægra megin."
+  "hands": "Vinstri hönd vinstra megin, hægri hönd hægra megin.",
+  "consentTitle": "Hjálpaðu okkur að bæta Draw Again",
+  "consentText": "Megum við nota vafrakökur Google Analytics til að sjá hvaða tungumál og æfingar fólk notar?",
+  "accept": "Leyfa",
+  "decline": "Nei takk",
+  "cookies": "Stillingar vafrakaka"
 }

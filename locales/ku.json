@@ -57,5 +57,10 @@
   "single": "Ji bo dîtin û daxistina rûpelekê rahênanekê hilbijêre.",
   "choose": "Herî kêm cureyekî rahênanê hilbijêre.",
   "close": "Vegere rahênanan",
-  "hands": "Destê çepê li aliyê çepê, destê rastê li aliyê rastê."
+  "hands": "Destê çepê li aliyê çepê, destê rastê li aliyê rastê.",
+  "consentTitle": "Alîkariya me bike ku Draw Again baştir bikin",
+  "consentText": "Em dikarin cookieyên Google Analytics bi kar bînin da ku bibînin mirov kîjan ziman û rahênanan bi kar tînin?",
+  "accept": "Destûr bide",
+  "decline": "Na, spas",
+  "cookies": "Mîhengên cookie"
 }

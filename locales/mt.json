@@ -57,5 +57,10 @@
   "single": "Agħżel eżerċizzju biex tara u tniżżel il-folja.",
   "choose": "Agħżel mill-inqas tip wieħed ta’ eżerċizzju.",
   "close": "Lura għall-eżerċizzji",
-  "hands": "Id xellugija fuq in-naħa tax-xellug, id leminija fuq in-naħa tal-lemin."
+  "hands": "Id xellugija fuq in-naħa tax-xellug, id leminija fuq in-naħa tal-lemin.",
+  "consentTitle": "Għinna ntejbu Draw Again",
+  "consentText": "Nistgħu nużaw il-cookies ta’ Google Analytics biex naraw liema lingwi u eżerċizzji jużaw in-nies?",
+  "accept": "Ippermetti",
+  "decline": "Le, grazzi",
+  "cookies": "Settings tal-cookies"
 }

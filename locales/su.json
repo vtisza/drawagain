@@ -57,5 +57,10 @@
   "single": "Pilih latihan pikeun ningali jeung ngunduh lambaran.",
   "choose": "Pilih sahanteuna sarupa latihan.",
   "close": "Balik ka latihan",
-  "hands": "Leungeun kénca di sisi kénca, leungeun katuhu di sisi katuhu."
+  "hands": "Leungeun kénca di sisi kénca, leungeun katuhu di sisi katuhu.",
+  "consentTitle": "Bantosan kami ngaronjatkeun Draw Again",
+  "consentText": "Naha kami tiasa nganggo cookie Google Analytics pikeun ningali basa sareng latihan anu dianggo ku jalma?",
+  "accept": "Idinan",
+  "decline": "Henteu, hatur nuhun",
+  "cookies": "Setélan cookie"
 }

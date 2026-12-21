@@ -34,6 +34,14 @@ import "@fontsource/dm-sans/600.css";
 import "@fontsource/dm-sans/700.css";
 import "@fontsource/lora/600.css";
 import { printScript } from "./scripts";
+import {
+  enabled as analytics,
+  setConsent,
+  setLanguage as analyticsLanguage,
+  start as startAnalytics,
+  storedConsent,
+  track,
+} from "./analytics.ts";
 import "./style.css";
 const localNames: Record<string, string> = {
   ts: "Xitsonga",
@@ -241,7 +249,9 @@ function App() {
     [failed, setFailed] = useState(false),
     [attempt, retry] = useState(0),
     [hash, route] = useState(location.hash),
-    [open, toggle] = useState(false);
+    [open, toggle] = useState(false),
+    [consent, decide] = useState(storedConsent),
+    [asking, ask] = useState(analytics && !storedConsent());
   useEffect(() => {
     let active = true;
     setFailed(false);
@@ -249,12 +259,14 @@ function App() {
       .then((result) => {
         if (!active) return;
         if (result.lang !== requested) {
+          track("translation_failed", { requested_language: requested });
           replaceLanguage(result.lang);
           setLang(result.lang);
         }
         setCurrent(result);
       })
       .catch(() => {
+        track("translation_failed", { requested_language: requested });
         if (active) setFailed(true);
       });
     return () => {
@@ -275,6 +287,18 @@ function App() {
     [i, I] = useState(0),
     [busy, D] = useState(false),
     [error, E] = useState(false);
+  const loaded = current?.lang;
+  useEffect(() => {
+    if (consent !== "granted" || !loaded) return;
+    startAnalytics(loaded);
+    analyticsLanguage(loaded);
+  }, [consent, loaded]);
+  useEffect(() => {
+    track("section_view", {
+      section: routes[page],
+      item: single ? id : undefined,
+    });
+  }, [page, single ? id : ""]);
   useEffect(() => {
     window.onpopstate = () => setLang(initialLanguage());
     window.onhashchange = () => {
@@ -318,6 +342,16 @@ function App() {
     if (!kind || loading || busy) return;
     D(true);
     E(false);
+    const details = {
+      kind: single ? "single" : "workbook",
+      item: single ? sheet.item : undefined,
+      groups: single ? undefined : selected.join(","),
+      level: ["beginner", "intermediate", "advanced"][level],
+      pages: single ? 1 : pages.length,
+      paper: letter ? "letter" : "a4",
+      large: String(large),
+      bold: String(bold),
+    };
     try {
       const { workbook } = await import("./pdf.ts");
       const bytes = new Uint8Array(
@@ -340,8 +374,10 @@ function App() {
       ).save(
         "Draw-Again-" + lang + "-" + (single ? sheet.item : seed) + ".pdf",
       );
+      track("workbook_download", details);
     } catch (e) {
       console.error(e);
+      track("download_failed", details);
       E(true);
     } finally {
       D(false);
@@ -382,8 +418,11 @@ function App() {
       value={requested}
       aria-busy={loading}
       onChange={(e) => {
-        replaceLanguage(e.target.value);
-        setLang(e.target.value);
+        const value = e.target.value;
+        analyticsLanguage(value);
+        track("select_language", { site_language: value });
+        replaceLanguage(value);
+        setLang(value);
       }}
     >
       {languages.map((l) => (
@@ -654,9 +693,7 @@ function App() {
                                   strokeLinecap="round"
                                 />
                                 <polygon
-                                  points={arrow(line, bold ? 3 : 2.4).join(
-                                    " ",
-                                  )}
+                                  points={arrow(line, bold ? 3 : 2.4).join(" ")}
                                 />
                               </>
                             )}
@@ -710,8 +747,82 @@ function App() {
         <Logo />
         <p>{t.medical}</p>
         <a href="#about">CC BY-NC-SA 4.0</a>
+        {analytics && (
+          <button className="link" onClick={() => ask(true)}>
+            {t.cookies}
+          </button>
+        )}
       </footer>
+      {asking && (
+        <ConsentBanner
+          t={t}
+          choice={consent}
+          onChoose={(value) => {
+            setConsent(value);
+            decide(value);
+            ask(false);
+          }}
+        />
+      )}
     </>
+  );
+}
+function ConsentBanner({
+  t,
+  choice,
+  onChoose,
+}: {
+  t: Awaited<ReturnType<typeof translation>>["t"];
+  choice: "granted" | "denied" | undefined;
+  onChoose: (value: "granted" | "denied") => void;
+}) {
+  return (
+    <div
+      className="consent"
+      role="dialog"
+      aria-modal="false"
+      aria-labelledby="consent-title"
+      aria-describedby="consent-text"
+    >
+      <svg
+        className="consent-art"
+        viewBox="-4 -4 60 54"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="3"
+        strokeLinecap="round"
+        aria-hidden="true"
+      >
+        {[1, -1].map((s) => (
+          <path
+            key={s}
+            pathLength={1}
+            transform={"translate(26 0) scale(" + s + " 1)"}
+            d="M0 25 C7 -2 29 1 21 18 Q18 24 11 25 C32 38 6 48 0 25 Q1 13 6 4"
+          />
+        ))}
+      </svg>
+      <div className="consent-body">
+        <h2 id="consent-title">{t.consentTitle}</h2>
+        <p id="consent-text">{t.consentText}</p>
+        <div className="consent-actions">
+          <button
+            className="primary"
+            aria-pressed={choice === "granted" || undefined}
+            onClick={() => onChoose("granted")}
+          >
+            {t.accept}
+          </button>
+          <button
+            className="secondary"
+            aria-pressed={choice === "denied" || undefined}
+            onClick={() => onChoose("denied")}
+          >
+            {t.decline}
+          </button>
+        </div>
+      </div>
+    </div>
   );
 }
 createRoot(document.getElementById("root")!).render(<App />);

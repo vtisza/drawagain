@@ -57,5 +57,10 @@
   "single": "Dooro layli si aad u aragto una soo dejiso bogga.",
   "choose": "Dooro ugu yaraan hal nooc oo layli ah.",
   "close": "Ku noqo layliyada",
-  "hands": "Gacanta bidix dhinaca bidix, gacanta midig dhinaca midig."
+  "hands": "Gacanta bidix dhinaca bidix, gacanta midig dhinaca midig.",
+  "consentTitle": "Naga caawi inaan horumarino Draw Again",
+  "consentText": "Ma isticmaali karnaa cookies-ka Google Analytics si aan u aragno luqadaha iyo layliyada dadku isticmaalaan?",
+  "accept": "Oggolow",
+  "decline": "Maya, mahadsanid",
+  "cookies": "Dejinta cookies"
 }

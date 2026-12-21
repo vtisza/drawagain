@@ -57,5 +57,10 @@
   "single": "Roghnaigh cleachtadh chun an bhileog a fheiceáil agus a íoslódáil.",
   "choose": "Roghnaigh cineál cleachtaidh amháin ar a laghad.",
   "close": "Ar ais chuig na cleachtaí",
-  "hands": "Lámh chlé ar an taobh clé, lámh dheas ar an taobh deas."
+  "hands": "Lámh chlé ar an taobh clé, lámh dheas ar an taobh deas.",
+  "consentTitle": "Cabhraigh linn Draw Again a fheabhsú",
+  "consentText": "An bhfuil cead againn fianáin Google Analytics a úsáid le feiceáil cé na teangacha agus na cleachtaí a úsáideann daoine?",
+  "accept": "Ceadaigh",
+  "decline": "Ní raibh maith agat",
+  "cookies": "Socruithe fianán"
 }

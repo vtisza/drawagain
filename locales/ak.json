@@ -57,5 +57,10 @@
   "single": "Paw nteɛso na hwɛ krataa no na twe.",
   "choose": "Paw nteɛso biako anaa nea ɛboro saa.",
   "close": "San kɔ nteɛso no so",
-  "hands": "Benkum nsa wɔ benkum so, nifa nsa wɔ nifa so."
+  "hands": "Benkum nsa wɔ benkum so, nifa nsa wɔ nifa so.",
+  "consentTitle": "Boa yɛn na yɛmma Draw Again nyɛ yiye",
+  "consentText": "Yebetumi de Google Analytics cookies adi dwuma ahu kasa ne nteɛso a nnipa de di dwuma anaa?",
+  "accept": "Ma kwan",
+  "decline": "Dabi, meda wo ase",
+  "cookies": "Cookie nhyehyɛe"
 }

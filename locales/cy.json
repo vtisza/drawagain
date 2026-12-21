@@ -57,5 +57,10 @@
   "single": "Dewiswch ymarfer i weld a lawrlwytho’r daflen.",
   "choose": "Dewiswch o leiaf un math o ymarfer.",
   "close": "Yn ôl at yr ymarferion",
-  "hands": "Llaw chwith ar yr ochr chwith, llaw dde ar yr ochr dde."
+  "hands": "Llaw chwith ar yr ochr chwith, llaw dde ar yr ochr dde.",
+  "consentTitle": "Helpwch ni i wella Draw Again",
+  "consentText": "Gawn ni ddefnyddio cwcis Google Analytics i weld pa ieithoedd ac ymarferion mae pobl yn eu defnyddio?",
+  "accept": "Caniatáu",
+  "decline": "Dim diolch",
+  "cookies": "Gosodiadau cwcis"
 }

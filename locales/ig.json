@@ -63,5 +63,10 @@
   "single": "Họrọ mmega ka ị hụ ma budata peeji.",
   "choose": "Họrọ opekata mpe otu ụdị mmega.",
   "close": "Laghachi na mmega",
-  "hands": "Aka ekpe n'akụkụ ekpe, aka nri n'akụkụ nri."
+  "hands": "Aka ekpe n'akụkụ ekpe, aka nri n'akụkụ nri.",
+  "consentTitle": "Nyere anyị ime ka Draw Again ka mma",
+  "consentText": "Ànyị nwere ike iji kuki Google Analytics hụ asụsụ na mmega ndị mmadụ na-eji?",
+  "accept": "Kwere",
+  "decline": "Mba, daalụ",
+  "cookies": "Ntọala kuki"
 }

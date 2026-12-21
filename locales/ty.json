@@ -67,5 +67,10 @@
   "single": "Māʼiti i te hōʼē faʼaineineraʼa nō te hiʼo e te faʼauta mai.",
   "choose": "Māʼiti hōʼē huru faʼaineineraʼa aore rā hau atu.",
   "close": "Hoʼi i te mau faʼaineineraʼa",
-  "hands": "Te rima 'aui i te pae 'aui, te rima 'atau i te pae 'atau."
+  "hands": "Te rima 'aui i te pae 'aui, te rima 'atau i te pae 'atau.",
+  "consentTitle": "Tauturu mai ia matou ia haamaitai i te Draw Again",
+  "consentText": "E nehenehe anei ta matou e faaohipa i te mau cookies a Google Analytics no te ite i te mau reo e te mau faʼaineineraʼa ta te taata e faaohipa ra?",
+  "accept": "Fāriʼi",
+  "decline": "Aita, māuruuru",
+  "cookies": "Faanahoraa cookies"
 }

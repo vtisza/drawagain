@@ -63,5 +63,10 @@
   "single": "Filifili se galuega e vaai ma laʻu mai ai le itulau.",
   "choose": "Filifili ia lē itiiti ifo ma le tasi se ituaiga galuega.",
   "close": "Toe foʻi i galuega",
-  "hands": "Lima tauagavale i le itu tauagavale, lima taumatau i le itu taumatau."
+  "hands": "Lima tauagavale i le itu tauagavale, lima taumatau i le itu taumatau.",
+  "consentTitle": "Fesoasoani mai ia i matou e faaleleia Draw Again",
+  "consentText": "E mafai ona matou faaaogāina kuki a Google Analytics e vaai ai po o ā gagana ma galuega o loo faaaogā e tagata?",
+  "accept": "Faatagaina",
+  "decline": "Leai, faafetai",
+  "cookies": "Faatulagaga o kuki"
 }

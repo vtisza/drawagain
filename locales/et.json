@@ -57,5 +57,10 @@
   "single": "Vali harjutus lehe vaatamiseks ja allalaadimiseks.",
   "choose": "Vali vähemalt üks harjutuse liik.",
   "close": "Tagasi harjutuste juurde",
-  "hands": "Vasak käsi vasakul, parem käsi paremal."
+  "hands": "Vasak käsi vasakul, parem käsi paremal.",
+  "consentTitle": "Aita meil Draw Againi paremaks teha",
+  "consentText": "Kas tohime kasutada Google Analyticsi küpsiseid, et näha, milliseid keeli ja harjutusi kasutatakse?",
+  "accept": "Luba",
+  "decline": "Ei, aitäh",
+  "cookies": "Küpsiste seaded"
 }

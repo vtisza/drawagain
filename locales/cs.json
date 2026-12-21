@@ -57,5 +57,10 @@
   "single": "Výběrem cvičení zobrazíte a stáhnete list.",
   "choose": "Vyberte alespoň jeden druh cvičení.",
   "close": "Zpět na cvičení",
-  "hands": "Levá ruka na levé straně, pravá ruka na pravé straně."
+  "hands": "Levá ruka na levé straně, pravá ruka na pravé straně.",
+  "consentTitle": "Pomozte nám vylepšit Draw Again",
+  "consentText": "Smíme používat soubory cookie Google Analytics, abychom viděli, které jazyky a cvičení lidé používají?",
+  "accept": "Povolit",
+  "decline": "Ne, děkuji",
+  "cookies": "Nastavení cookies"
 }

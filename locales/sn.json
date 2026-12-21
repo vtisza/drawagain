@@ -57,5 +57,10 @@
   "single": "Sarudza chiitwa kuti uone uye utore peji.",
   "choose": "Sarudza rudzi rumwe chete kana kupfuura.",
   "close": "Dzokera kuzviitwa",
-  "hands": "Ruoko rweruboshwe kurutivi rweruboshwe, rwerudyi kurutivi rwerudyi."
+  "hands": "Ruoko rweruboshwe kurutivi rweruboshwe, rwerudyi kurutivi rwerudyi.",
+  "consentTitle": "Tibatsirei kuvandudza Draw Again",
+  "consentText": "Tingashandisa makuki eGoogle Analytics kuti tione mitauro nezviitwa zvinoshandiswa nevanhu here?",
+  "accept": "Bvumira",
+  "decline": "Kwete, ndatenda",
+  "cookies": "Marongero emakuki"
 }

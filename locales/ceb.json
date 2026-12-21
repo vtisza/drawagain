@@ -63,5 +63,10 @@
   "single": "Pagpili og ehersisyo aron makita ug ma-download ang panid.",
   "choose": "Pagpili og labing menos usa ka matang sa ehersisyo.",
   "close": "Balik sa mga ehersisyo",
-  "hands": "Wala nga kamot sa wala nga kilid, tuo nga kamot sa tuo nga kilid."
+  "hands": "Wala nga kamot sa wala nga kilid, tuo nga kamot sa tuo nga kilid.",
+  "consentTitle": "Tabangi kami sa pagpaayo sa Draw Again",
+  "consentText": "Mahimo ba namong gamiton ang Google Analytics cookies aron makita kon unsang mga pinulongan ug ehersisyo ang gigamit sa mga tawo?",
+  "accept": "Tugoti",
+  "decline": "Dili, salamat",
+  "cookies": "Mga setting sa cookie"
 }

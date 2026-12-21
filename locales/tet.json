@@ -57,5 +57,10 @@
   "single": "Hili ezersísiu atu haree no hatún pájina.",
   "choose": "Hili pelumenus tipu ezersísiu ida.",
   "close": "Fila ba ezersísiu",
-  "hands": "Liman karuk iha sorin karuk, liman los iha sorin los."
+  "hands": "Liman karuk iha sorin karuk, liman los iha sorin los.",
+  "consentTitle": "Ajuda ami atu hadi’a Draw Again",
+  "consentText": "Ami bele uza cookies husi Google Analytics atu haree lian no ezersísiu saida mak ema uza?",
+  "accept": "Permite",
+  "decline": "Lae, obrigadu",
+  "cookies": "Konfigurasaun cookies"
 }

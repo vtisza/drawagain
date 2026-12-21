@@ -57,5 +57,10 @@
   "single": "Kōwhiria he mahi kia kite, kia tikiake i te whārangi.",
   "choose": "Kōwhiria kia kotahi neke atu ngā momo mahi.",
   "close": "Hoki ki ngā mahi",
-  "hands": "Ringa mauī ki te taha mauī, ringa matau ki te taha matau."
+  "hands": "Ringa mauī ki te taha mauī, ringa matau ki te taha matau.",
+  "consentTitle": "Āwhinatia mai mātou ki te whakapai ake i a Draw Again",
+  "consentText": "Ka āhei mātou ki te whakamahi i ngā pihikete Google Analytics kia kite ai ko ēhea reo me ngā mahi e whakamahia ana e te tangata?",
+  "accept": "Whakaaetia",
+  "decline": "Kāo, kia ora",
+  "cookies": "Ngā tautuhinga pihikete"
 }

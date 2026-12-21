@@ -57,5 +57,10 @@
   "single": "Wählen Sie eine Übung für Vorschau und Download.",
   "choose": "Wählen Sie mindestens eine Übungsart.",
   "close": "Zurück zu den Übungen",
-  "hands": "Linke Hand auf der linken Seite, rechte Hand auf der rechten Seite."
+  "hands": "Linke Hand auf der linken Seite, rechte Hand auf der rechten Seite.",
+  "consentTitle": "Helfen Sie uns, Draw Again zu verbessern",
+  "consentText": "Dürfen wir Cookies von Google Analytics verwenden, um zu sehen, welche Sprachen und Übungen genutzt werden?",
+  "accept": "Erlauben",
+  "decline": "Nein, danke",
+  "cookies": "Cookie-Einstellungen"
 }

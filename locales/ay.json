@@ -67,5 +67,10 @@
   "single": "Laphi uñjañataki ukat apaqañataki lurañ ajllma.",
   "choose": "Mä kastsa ajllma.",
   "close": "Lurañanakar kutt’aña",
-  "hands": "Ch'iqa ampar ch'iqa tuqiru, kupi ampar kupi tuqiru."
+  "hands": "Ch'iqa ampar ch'iqa tuqiru, kupi ampar kupi tuqiru.",
+  "consentTitle": "Draw Again askichañatakix yanapt’apxita",
+  "consentText": "¿Google Analytics cookies apnaqaspati, kuna arunaksa kuna lurañanaksa jaqinakax apnaqapxi uk uñjañataki?",
+  "accept": "Iyaw",
+  "decline": "Janiw, yuspajara",
+  "cookies": "Cookies wakicht’awinaka"
 }

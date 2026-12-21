@@ -63,5 +63,10 @@
   "single": "Magpili sang ehersisyo para makita kag ma-download ang pahina.",
   "choose": "Magpili sang bisan isa ka klase sang ehersisyo.",
   "close": "Balik sa mga ehersisyo",
-  "hands": "Wala nga kamot sa wala nga kilid, tuo nga kamot sa tuo nga kilid."
+  "hands": "Wala nga kamot sa wala nga kilid, tuo nga kamot sa tuo nga kilid.",
+  "consentTitle": "Buligi kami sa pagpanami sang Draw Again",
+  "consentText": "Puwede bala namon gamiton ang cookies sang Google Analytics para makita kon ano nga mga hambal kag ehersisyo ang ginagamit sang mga tawo?",
+  "accept": "Tuguti",
+  "decline": "Indi, salamat",
+  "cookies": "Mga setting sang cookie"
 }

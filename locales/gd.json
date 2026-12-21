@@ -63,5 +63,10 @@
   "single": "Tagh eacarsaich gus an duilleag fhaicinn agus a luchdadh a-nuas.",
   "choose": "Tagh co-dhiù aon seòrsa.",
   "close": "Air ais gu eacarsaichean",
-  "hands": "Làmh chlì air an taobh chlì, làmh dheas air an taobh dheas."
+  "hands": "Làmh chlì air an taobh chlì, làmh dheas air an taobh dheas.",
+  "consentTitle": "Cuidich sinn gus Draw Again a leasachadh",
+  "consentText": "Am faod sinn briosgaidean Google Analytics a chleachdadh airson faicinn dè na cànanan is na h-eacarsaichean a chleachdas daoine?",
+  "accept": "Ceadaich",
+  "decline": "Chan eil, mòran taing",
+  "cookies": "Roghainnean nam briosgaidean"
 }

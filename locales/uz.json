@@ -63,5 +63,10 @@
   "single": "Sahifani koʻrish va yuklash uchun mashq tanlang.",
   "choose": "Kamida bir tur tanlang.",
   "close": "Mashqlarga qaytish",
-  "hands": "Chap qo'l chap tomonda, o'ng qo'l o'ng tomonda."
+  "hands": "Chap qo'l chap tomonda, o'ng qo'l o'ng tomonda.",
+  "consentTitle": "Draw Again’ni yaxshilashga yordam bering",
+  "consentText": "Odamlar qaysi tillar va mashqlardan foydalanishini ko‘rish uchun Google Analytics cookie fayllaridan foydalansak bo‘ladimi?",
+  "accept": "Ruxsat berish",
+  "decline": "Yo‘q, rahmat",
+  "cookies": "Cookie sozlamalari"
 }

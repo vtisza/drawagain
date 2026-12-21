@@ -57,5 +57,10 @@
   "single": "Khetha boikoetliso ho sheba le ho khoasolla leqephe.",
   "choose": "Khetha bonyane mofuta o le mong.",
   "close": "Khutlela boikoetlisong",
-  "hands": "Letsoho le letshehadi ka lehlakoreng le letshehadi, le letona ka lehlakoreng le letona."
+  "hands": "Letsoho le letshehadi ka lehlakoreng le letshehadi, le letona ka lehlakoreng le letona.",
+  "consentTitle": "Re thuse ho ntlafatsa Draw Again",
+  "consentText": "Na re ka sebelisa dikhukhi tsa Google Analytics ho bona hore na batho ba sebelisa dipuo le boikoetliso bofe?",
+  "accept": "Dumella",
+  "decline": "Tjhe, ke a leboha",
+  "cookies": "Disetting tsa dikhukhi"
 }

@@ -63,5 +63,10 @@
   "single": "Hautatu ariketa bat orria ikusteko eta deskargatzeko.",
   "choose": "Hautatu gutxienez ariketa mota bat.",
   "close": "Itzuli ariketetara",
-  "hands": "Ezkerreko eskua ezkerreko aldean, eskuineko eskua eskuineko aldean."
+  "hands": "Ezkerreko eskua ezkerreko aldean, eskuineko eskua eskuineko aldean.",
+  "consentTitle": "Lagun iezaguzu Draw Again hobetzen",
+  "consentText": "Google Analytics-en cookieak erabil ditzakegu jendeak zein hizkuntza eta ariketa erabiltzen dituen ikusteko?",
+  "accept": "Baimendu",
+  "decline": "Ez, eskerrik asko",
+  "cookies": "Cookie-ezarpenak"
 }

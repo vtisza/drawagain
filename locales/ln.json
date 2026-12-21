@@ -57,5 +57,10 @@
   "single": "Poná komeka moko mpo na kotala mpe kozwa lokasa.",
   "choose": "Poná ata lolenge moko.",
   "close": "Zongá na bamekano",
-  "hands": "Lobɔkɔ ya mwasi na ngámbo ya mwasi, lobɔkɔ ya mobali na ngámbo ya mobali."
+  "hands": "Lobɔkɔ ya mwasi na ngámbo ya mwasi, lobɔkɔ ya mobali na ngámbo ya mobali.",
+  "consentTitle": "Salisá biso tóbongisa Draw Again",
+  "consentText": "Tokoki kosalela cookies ya Google Analytics mpo na komona minoko mpe bamekano oyo bato bazali kosalela?",
+  "accept": "Ndima",
+  "decline": "Te, matɔ́ndi",
+  "cookies": "Bibongiseli ya cookies"
 }

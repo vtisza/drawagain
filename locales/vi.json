@@ -57,5 +57,10 @@
   "single": "Chọn bài để xem và tải trang bài tập.",
   "choose": "Chọn ít nhất một loại bài tập.",
   "close": "Trở về bài tập",
-  "hands": "Tay trái ở bên trái, tay phải ở bên phải."
+  "hands": "Tay trái ở bên trái, tay phải ở bên phải.",
+  "consentTitle": "Giúp chúng tôi cải thiện Draw Again",
+  "consentText": "Chúng tôi có thể dùng cookie của Google Analytics để biết mọi người dùng ngôn ngữ và bài tập nào không?",
+  "accept": "Cho phép",
+  "decline": "Không, cảm ơn",
+  "cookies": "Cài đặt cookie"
 }

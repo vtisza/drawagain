@@ -67,5 +67,10 @@
   "single": "Fuula ilaaluuf fi buufachuuf shaakala filadhu.",
   "choose": "Yoo xiqqaate gosa tokko filadhu.",
   "close": "Gara shaakalaatti",
-  "hands": "Harka bitaa gama bitaatti, harka mirgaa gama mirgaatti."
+  "hands": "Harka bitaa gama bitaatti, harka mirgaa gama mirgaatti.",
+  "consentTitle": "Draw Again fooyyessuuf nu gargaari",
+  "consentText": "Afaanota fi shaakala namoonni fayyadaman ilaaluuf cookies Google Analytics fayyadamuu dandeenyaa?",
+  "accept": "Hayyami",
+  "decline": "Lakki, galatoomi",
+  "cookies": "Qindaa’ina cookies"
 }

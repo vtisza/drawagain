@@ -57,5 +57,10 @@
   "single": "Hlawula xitoloveto ku vona ni ku kopa tluka.",
   "choose": "Hlawula muxaka wun’we kumbe ku feta.",
   "close": "Tlhela eka switoloveto",
-  "hands": "Voko ra ximatsi etlhelweni ra ximatsi, ra xinene etlhelweni ra xinene."
+  "hands": "Voko ra ximatsi etlhelweni ra ximatsi, ra xinene etlhelweni ra xinene.",
+  "consentTitle": "Hi pfuni ku antswisa Draw Again",
+  "consentText": "Xana hi nga tirhisa tikhukhi ta Google Analytics ku vona tindzimi na switoloveto leswi vanhu va swi tirhisaka?",
+  "accept": "Pfumelela",
+  "decline": "E-e, ndza khensa",
+  "cookies": "Swiveko swa tikhukhi"
 }

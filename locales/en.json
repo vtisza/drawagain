@@ -63,5 +63,10 @@
   "single": "Choose an exercise to preview and download a single sheet.",
   "choose": "Select at least one exercise type.",
   "close": "Back to library",
-  "hands": "Left hand on the left side, right hand on the right side."
+  "hands": "Left hand on the left side, right hand on the right side.",
+  "consentTitle": "Help us improve Draw Again",
+  "consentText": "May we use Google Analytics cookies to see which languages and exercises people use?",
+  "accept": "Allow",
+  "decline": "No thanks",
+  "cookies": "Cookie settings"
 }

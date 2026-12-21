@@ -57,5 +57,10 @@
   "single": "Zgjidh ushtrimin për të parë e shkarkuar fletën.",
   "choose": "Zgjidh të paktën një lloj ushtrimi.",
   "close": "Kthehu tek ushtrimet",
-  "hands": "Dora e majtë në anën e majtë, dora e djathtë në anën e djathtë."
+  "hands": "Dora e majtë në anën e majtë, dora e djathtë në anën e djathtë.",
+  "consentTitle": "Na ndihmo të përmirësojmë Draw Again",
+  "consentText": "A mund të përdorim cookies të Google Analytics për të parë cilat gjuhë dhe ushtrime përdorin njerëzit?",
+  "accept": "Lejo",
+  "decline": "Jo, faleminderit",
+  "cookies": "Cilësimet e cookies"
 }

@@ -63,5 +63,10 @@
   "single": "Piliem ti ehersisio tapno makita ken ma-download ti panid.",
   "choose": "Piliem ti uray maysa a kita ti ehersisio.",
   "close": "Agsubli kadagiti ehersisio",
-  "hands": "Kanigid nga ima iti kanigid a sikigan, kannawan nga ima iti kannawan a sikigan."
+  "hands": "Kanigid nga ima iti kanigid a sikigan, kannawan nga ima iti kannawan a sikigan.",
+  "consentTitle": "Tulongandakami a mangpasayaat iti Draw Again",
+  "consentText": "Mabalin kadi nga usarenmi ti cookies ti Google Analytics tapno makitami no ania a pagsasao ken ehersisio ti us-usaren dagiti tattao?",
+  "accept": "Ipalubos",
+  "decline": "Saan, agyamanak",
+  "cookies": "Dagiti setting ti cookie"
 }

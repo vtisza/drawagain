@@ -63,5 +63,10 @@
   "single": "Válassz gyakorlatot az előnézethez és egy feladatlap letöltéséhez.",
   "choose": "Válassz legalább egy feladattípust.",
   "close": "Vissza a gyakorlatokhoz",
-  "hands": "Bal kéz a bal oldalon, jobb kéz a jobb oldalon."
+  "hands": "Bal kéz a bal oldalon, jobb kéz a jobb oldalon.",
+  "consentTitle": "Segíts jobbá tenni a Draw Againt",
+  "consentText": "Használhatunk Google Analytics-sütiket, hogy lássuk, mely nyelveket és gyakorlatokat használják?",
+  "accept": "Engedélyezem",
+  "decline": "Köszönöm, nem",
+  "cookies": "Süti-beállítások"
 }

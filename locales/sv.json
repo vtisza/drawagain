@@ -57,5 +57,10 @@
   "single": "Välj en övning för att se och hämta bladet.",
   "choose": "Välj minst en övningstyp.",
   "close": "Tillbaka till övningar",
-  "hands": "Vänster hand på vänster sida, höger hand på höger sida."
+  "hands": "Vänster hand på vänster sida, höger hand på höger sida.",
+  "consentTitle": "Hjälp oss att förbättra Draw Again",
+  "consentText": "Får vi använda cookies från Google Analytics för att se vilka språk och övningar som används?",
+  "accept": "Tillåt",
+  "decline": "Nej tack",
+  "cookies": "Cookieinställningar"
 }

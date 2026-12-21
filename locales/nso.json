@@ -57,5 +57,10 @@
   "single": "Kgetha boitšhidullo go bona le go laolla letlakala.",
   "choose": "Kgetha bonyane mohuta o tee.",
   "close": "Boela boitšhidullong",
-  "hands": "Seatla sa nngele ka lehlakoreng la nngele, sa le letona ka lehlakoreng la le letona."
+  "hands": "Seatla sa nngele ka lehlakoreng la nngele, sa le letona ka lehlakoreng la le letona.",
+  "consentTitle": "Re thuše go kaonafatša Draw Again",
+  "consentText": "Na re ka diriša dikhukhi tša Google Analytics go bona maleme le boitšhidullo bjo batho ba bo dirišago?",
+  "accept": "Dumelela",
+  "decline": "Aowa, ke a leboga",
+  "cookies": "Dipeakanyo tša dikhukhi"
 }

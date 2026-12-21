@@ -57,5 +57,10 @@
   "single": "Tànnal tàggat ngir xool ak yebbi xët wi.",
   "choose": "Tànnal gën-gaa néew benn xeetu tàggat.",
   "close": "Dellu ci tàggat yi",
-  "hands": "Loxo càmmooñ ci wet càmmooñ, loxo ndijoor ci wet ndijoor."
+  "hands": "Loxo càmmooñ ci wet càmmooñ, loxo ndijoor ci wet ndijoor.",
+  "consentTitle": "Dimbali nu ñu gën a baaxal Draw Again",
+  "consentText": "Ndax mën nañu jëfandikoo cookies yu Google Analytics ngir gis làkk ak tàggat yi nit ñi di jëfandikoo?",
+  "accept": "Nangu",
+  "decline": "Déedéet, jërëjëf",
+  "cookies": "Tëralinu cookies"
 }

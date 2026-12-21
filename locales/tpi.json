@@ -63,5 +63,10 @@
   "single": "Makim eksasais bilong lukim na daunlodim pepa.",
   "choose": "Makim wanpela kain eksasais o moa.",
   "close": "Go bek long ol eksasais",
-  "hands": "Han kais long sait kais, han sut long sait sut."
+  "hands": "Han kais long sait kais, han sut long sait sut.",
+  "consentTitle": "Helpim mipela long mekim Draw Again i kamap gutpela moa",
+  "consentText": "Mipela inap yusim ol cookie bilong Google Analytics long lukim wanem tokples na eksasais ol manmeri i yusim?",
+  "accept": "Orait",
+  "decline": "Nogat, tenkyu",
+  "cookies": "Ol seting bilong cookie"
 }

@@ -57,5 +57,10 @@
   "single": "Tria un exercici per veure i baixar el full.",
   "choose": "Tria almenys un tipus d’exercici.",
   "close": "Torna als exercicis",
-  "hands": "Mà esquerra al costat esquerre, mà dreta al costat dret."
+  "hands": "Mà esquerra al costat esquerre, mà dreta al costat dret.",
+  "consentTitle": "Ajuda’ns a millorar Draw Again",
+  "consentText": "Podem fer servir galetes de Google Analytics per veure quines llengües i quins exercicis fa servir la gent?",
+  "accept": "Permet",
+  "decline": "No, gràcies",
+  "cookies": "Configuració de galetes"
 }

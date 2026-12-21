@@ -57,5 +57,10 @@
   "single": "Vælg en øvelse for at se og hente arket.",
   "choose": "Vælg mindst én øvelsestype.",
   "close": "Tilbage til øvelser",
-  "hands": "Venstre hånd på venstre side, højre hånd på højre side."
+  "hands": "Venstre hånd på venstre side, højre hånd på højre side.",
+  "consentTitle": "Hjælp os med at forbedre Draw Again",
+  "consentText": "Må vi bruge cookies fra Google Analytics til at se, hvilke sprog og øvelser folk bruger?",
+  "accept": "Tillad",
+  "decline": "Nej tak",
+  "cookies": "Cookieindstillinger"
 }

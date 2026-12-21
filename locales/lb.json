@@ -57,5 +57,10 @@
   "single": "Wiel eng Übung fir d’Blat ze gesinn an erofzelueden.",
   "choose": "Wiel op d’mannst eng Übungszort.",
   "close": "Zeréck bei d’Übungen",
-  "hands": "Lénks Hand op der lénker Säit, riets Hand op der rietser Säit."
+  "hands": "Lénks Hand op der lénker Säit, riets Hand op der rietser Säit.",
+  "consentTitle": "Hëlleft eis, Draw Again ze verbesseren",
+  "consentText": "Däerfe mir Cookië vu Google Analytics benotzen, fir ze gesinn, wéi eng Sproochen an Übunge benotzt ginn?",
+  "accept": "Erlaben",
+  "decline": "Nee, merci",
+  "cookies": "Cookie-Astellungen"
 }

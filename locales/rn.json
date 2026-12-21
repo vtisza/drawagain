@@ -61,5 +61,10 @@
   "single": "Hitamwo umwimenyerezo urabe kandi umanure urupapuro.",
   "choose": "Hitamwo n’imiburiburi ubwoko bumwe.",
   "close": "Subira ku myimenyerezo",
-  "hands": "Ukuboko kw'ibubamfu ku ruhande rw'ibubamfu, ukw'iburyo ku ruhande rw'iburyo."
+  "hands": "Ukuboko kw'ibubamfu ku ruhande rw'ibubamfu, ukw'iburyo ku ruhande rw'iburyo.",
+  "consentTitle": "Dufashe gutunganya neza Draw Again",
+  "consentText": "Twoshobora gukoresha cookies za Google Analytics kugira ngo turabe indimi n’imyimenyerezo abantu bakoresha?",
+  "accept": "Emera",
+  "decline": "Oya, urakoze",
+  "cookies": "Ingene cookies zitunganijwe"
 }

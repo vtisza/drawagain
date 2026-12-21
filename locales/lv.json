@@ -63,5 +63,10 @@
   "single": "Izvēlies vingrinājumu lapas apskatei un lejupielādei.",
   "choose": "Izvēlies vismaz vienu vingrinājumu veidu.",
   "close": "Atpakaļ pie vingrinājumiem",
-  "hands": "Kreisā roka kreisajā pusē, labā roka labajā pusē."
+  "hands": "Kreisā roka kreisajā pusē, labā roka labajā pusē.",
+  "consentTitle": "Palīdzi mums uzlabot Draw Again",
+  "consentText": "Vai drīkstam izmantot Google Analytics sīkdatnes, lai redzētu, kuras valodas un vingrinājumi tiek izmantoti?",
+  "accept": "Atļaut",
+  "decline": "Nē, paldies",
+  "cookies": "Sīkdatņu iestatījumi"
 }

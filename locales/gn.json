@@ -63,5 +63,10 @@
   "single": "Eiporavo tembiaporã rehecha ha remboguejy hag̃ua kuatia.",
   "choose": "Eiporavo peteĩichagua jepe.",
   "close": "Ejevy tembiaporãme",
-  "hands": "Po asu asu gotyo, po akatúa akatúa gotyo."
+  "hands": "Po asu asu gotyo, po akatúa akatúa gotyo.",
+  "consentTitle": "Orepytyvõ romoporãve hag̃ua Draw Again",
+  "consentText": "¿Ikatúpa roiporu Google Analytics cookies rohecha hag̃ua mba’e ñe’ẽ ha tembiaporã oiporúva tapichakuéra?",
+  "accept": "Aipota",
+  "decline": "Nahániri, aguyje",
+  "cookies": "Cookies ñemboheko"
 }
