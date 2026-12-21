@@ -26,7 +26,7 @@
     "hearts": "Ocrtaj oba srca od gornje udubine.",
     "circles": "Kreni odozgo prema unutra i dovrši obje kružnice.",
     "dots": "Spoji susjedne tačke objema rukama od rubova prema sredini.",
-    "pictures": "Počni od tačaka. Prati obje slike istovremeno, liniju po liniju."
+    "pictures": "Počni od tačaka. Crtaj obje polovine slike istovremeno."
   },
   "level": "Težina",
   "levels": ["Početna", "Srednja", "Napredna"],

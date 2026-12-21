@@ -26,7 +26,7 @@
     "hearts": "Yuxarıdakı oyuqdan başlayıb hər iki ürəyin konturunu eyni anda çəkin.",
     "circles": "Yuxarı nöqtələrdən içəriyə doğru başlayıb hər iki çevrəni tamamlayın.",
     "dots": "Hər iki əlinizlə qonşu nöqtələri kənarlardan ortaya doğru birləşdirin.",
-    "pictures": "Nöqtələrdən başlayın. Hər iki şəkli eyni anda, xətt-xətt izləyin."
+    "pictures": "Nöqtələrdən başlayın. Şəklin hər iki yarısını eyni anda çəkin."
   },
   "level": "Çətinlik",
   "levels": ["Başlanğıc", "Orta", "Yüksək"],

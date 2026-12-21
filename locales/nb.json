@@ -26,7 +26,7 @@
     "hearts": "Følg begge hjertene fra hakket øverst.",
     "circles": "Start øverst, gå innover og fullfør begge sirklene.",
     "dots": "Forbind prikkene i rekkefølge med begge hender fra kantene mot midten.",
-    "pictures": "Start ved prikkene. Følg begge bildene samtidig, én linje om gangen."
+    "pictures": "Start ved prikkene. Tegn begge halvdelene av bildet samtidig."
   },
   "level": "Nivå",
   "levels": ["Nybegynner", "Middels", "Avansert"],

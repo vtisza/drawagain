@@ -32,7 +32,7 @@
     "hearts": "İki kalbi üstteki girintiden başlayarak çizin.",
     "circles": "Üstten içe doğru başlayıp iki çemberi tamamlayın.",
     "dots": "İki elinizle komşu noktaları dıştan ortaya doğru birleştirin.",
-    "pictures": "Noktalardan başlayın. İki resmi aynı anda, çizgi çizgi izleyin."
+    "pictures": "Noktalardan başlayın. Resmin iki yarısını aynı anda çizin."
   },
   "level": "Zorluk",
   "levels": ["Başlangıç", "Orta", "İleri"],

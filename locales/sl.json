@@ -26,7 +26,7 @@
     "hearts": "Obriši obe srci od zgornje vdolbine.",
     "circles": "Začni zgoraj proti notranjosti in dokončaj obe krožnici.",
     "dots": "Poveži sosednje pike z obema rokama od robov proti sredini.",
-    "pictures": "Začni pri pikah. Sledi obema slikama hkrati, črto za črto."
+    "pictures": "Začni pri pikah. Riši obe polovici slike hkrati."
   },
   "level": "Težavnost",
   "levels": ["Začetna", "Srednja", "Napredna"],

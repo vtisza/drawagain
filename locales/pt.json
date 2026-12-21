@@ -26,7 +26,7 @@
     "hearts": "Contorne os dois corações a partir da reentrância superior.",
     "circles": "Comece nos pontos superiores, avance para dentro e complete ambos os círculos.",
     "dots": "Una os pontos vizinhos com ambas as mãos das extremidades até ao meio.",
-    "pictures": "Comece nos pontos. Siga os dois desenhos ao mesmo tempo, uma linha de cada vez."
+    "pictures": "Comece nos pontos. Desenhe as duas metades do desenho ao mesmo tempo."
   },
   "level": "Dificuldade",
   "levels": ["Inicial", "Intermédio", "Avançado"],

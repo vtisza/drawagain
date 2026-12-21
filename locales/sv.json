@@ -26,7 +26,7 @@
     "hearts": "Följ båda hjärtana från skåran upptill.",
     "circles": "Börja upptill, gå inåt och följ båda cirklarna runt.",
     "dots": "Förbind punkterna i tur och ordning med båda händerna utifrån mot mitten.",
-    "pictures": "Börja vid punkterna. Följ båda bilderna samtidigt, en linje i taget."
+    "pictures": "Börja vid punkterna. Rita bildens båda halvor samtidigt."
   },
   "level": "Nivå",
   "levels": ["Nybörjare", "Medel", "Avancerad"],

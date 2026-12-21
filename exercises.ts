@@ -1,4 +1,4 @@
-import { families, generate, type Family, type Point } from "./geometry.ts";
+import { families, generate, type Family } from "./geometry.ts";
 import {
   groups,
   pictureIds,
@@ -50,9 +50,15 @@ export function deck<T>(pool: readonly T[], seed: number, n: number): T[] {
 }
 
 // Workbook pages: cycle through the selected kinds in order. Each picture
-// group draws its pictures from its own seeded deck, so a new seed gives a
-// different selection and order while the same seed reproduces the workbook.
-export function plan(selected: Kind[], count: number, seed: number): Sheet[] {
+// group draws its pictures from its own seeded deck of the pictures available
+// at the difficulty level, so a new seed gives a different selection and order
+// while the same seed and level reproduce the workbook.
+export function plan(
+  selected: Kind[],
+  count: number,
+  seed: number,
+  level: number,
+): Sheet[] {
   if (!selected.length) return [];
   const used = new Map<Group, number>(),
     decks = new Map<Group, string[]>();
@@ -65,7 +71,7 @@ export function plan(selected: Kind[], count: number, seed: number): Sheet[] {
       decks.set(
         kind,
         deck(
-          pictureIds(kind),
+          pictureIds(kind, level),
           seed + 7919 * (groups.indexOf(kind) + 1),
           Math.ceil(count / selected.length),
         ),
@@ -74,23 +80,18 @@ export function plan(selected: Kind[], count: number, seed: number): Sheet[] {
   });
 }
 
-// Every picture of a group in catalog order, for browsing in the library.
-export const gallery = (group: Group): Sheet[] =>
-  pictureIds(group).map((picture) => ({ kind: group, picture }));
+// Pictures of a group at a level in catalog order, for the library.
+export const gallery = (group: Group, level: number): Sheet[] =>
+  pictureIds(group, level).map((picture) => ({ kind: group, picture }));
 
-// Paired left and mirrored right paths in the 100 by 120 page area.
+// Paired left and mirrored right paths in the 100 by 120 page area. A
+// picture fills the width; its two halves are drawn at the same time.
 export function sheetPaths(sheet: Sheet, level: number, seed: number) {
   if (!isGroup(sheet.kind)) return generate(sheet.kind, level, seed);
-  const paths: Point[][] = [];
-  for (const line of fitPicture(findPicture(sheet.picture!), level, {
-    x: 6,
-    y: 12,
-    w: 38,
-    h: 96,
-  }))
-    paths.push(
-      line,
-      line.map(([x, y]): Point => [100 - x, y]),
-    );
-  return paths;
+  return fitPicture(findPicture(sheet.picture!), level, {
+    x: 7,
+    y: 8,
+    w: 86,
+    h: 104,
+  }).flat();
 }

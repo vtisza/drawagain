@@ -26,7 +26,7 @@
     "hearts": "Piirrä molemmat sydämet yläreunan lovesta alkaen.",
     "circles": "Aloita ylhäältä, liiku sisäänpäin ja kierrä molemmat ympyrät.",
     "dots": "Yhdistä peräkkäiset pisteet molemmin käsin reunoilta keskelle.",
-    "pictures": "Aloita pisteistä. Seuraa molempia kuvia yhtä aikaa, viiva kerrallaan."
+    "pictures": "Aloita pisteistä. Piirrä kuvan molemmat puolikkaat yhtä aikaa."
   },
   "level": "Vaikeustaso",
   "levels": ["Helppo", "Keskitaso", "Vaativa"],

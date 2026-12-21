@@ -26,7 +26,7 @@
     "hearts": "Obrysuj oba serca od górnego wgłębienia.",
     "circles": "Zacznij u góry, rusz do wewnątrz i obrysuj oba okręgi.",
     "dots": "Połącz kolejne kropki obiema rękami od brzegów do środka.",
-    "pictures": "Zacznij od kropek. Obrysuj oba obrazki jednocześnie, linia po linii."
+    "pictures": "Zacznij od kropek. Rysuj obie połowy obrazka jednocześnie."
   },
   "level": "Poziom",
   "levels": ["Łatwy", "Średni", "Zaawansowany"],

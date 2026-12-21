@@ -26,7 +26,7 @@
     "hearts": "Repassez sur les deux cœurs en partant du creux du haut.",
     "circles": "Partez des points du haut vers l’intérieur et faites le tour des deux cercles.",
     "dots": "Reliez les points voisins des deux mains, des bords vers le milieu.",
-    "pictures": "Commencez aux points. Suivez les deux images en même temps, une ligne à la fois."
+    "pictures": "Commencez aux points. Dessinez les deux moitiés de l’image en même temps."
   },
   "level": "Difficulté",
   "levels": ["Débutant", "Intermédiaire", "Avancé"],

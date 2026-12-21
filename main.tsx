@@ -233,15 +233,15 @@ function GroupTile({ group, title }: { group: Group; title: string }) {
   return (
     <a href={"#library/" + group} className={"tile " + groupColors[group]}>
       <svg viewBox="0 0 246 105" aria-hidden="true">
-        {pictureIds(group)
+        {pictureIds(group, 0)
           .slice(0, 3)
           .flatMap((id, n) =>
             fitPicture(findPicture(id), 0, {
               x: 8 + n * 80,
-              y: 4,
+              y: 6,
               w: 70,
-              h: 97,
-            }),
+              h: 93,
+            }).flat(),
           )
           .map((line, j) => (
             <polyline
@@ -336,9 +336,9 @@ function App() {
   const loading = lang !== requested;
   const pages = single
     ? isGroup(id)
-      ? gallery(id)
+      ? gallery(id, level)
       : [{ kind: id as Kind }]
-    : plan(selected, Math.min(40, +count || 0), +seed);
+    : plan(selected, Math.min(40, +count || 0), +seed, level);
   const sheet = pages[i],
     kind = sheet?.kind;
   async function save() {
@@ -542,7 +542,13 @@ function App() {
                   </label>
                   <label>
                     {t.level}
-                    <select value={level} onChange={(e) => L(+e.target.value)}>
+                    <select
+                      value={level}
+                      onChange={(e) => {
+                        L(+e.target.value);
+                        I(0);
+                      }}
+                    >
                       {t.levels.map((v, j) => (
                         <option value={j} key={v}>
                           {v}

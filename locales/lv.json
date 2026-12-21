@@ -32,7 +32,7 @@
     "hearts": "Apvelc abas sirdis no augšējā iedobuma.",
     "circles": "Sāc augšā, virzies uz iekšu un apvelc abus apļus.",
     "dots": "Savieno blakus punktus ar abām rokām no malām uz vidu.",
-    "pictures": "Sāc no punktiem. Velc pa abiem attēliem reizē, līniju pa līnijai."
+    "pictures": "Sāc no punktiem. Zīmē abas attēla puses reizē."
   },
   "level": "Grūtība",
   "levels": ["Zema", "Vidēja", "Augsta"],

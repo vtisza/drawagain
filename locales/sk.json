@@ -26,7 +26,7 @@
     "hearts": "Obtiahnite obe srdcia od horného zárezu.",
     "circles": "Začnite hore smerom dovnútra a obkreslite obe kružnice.",
     "dots": "Spojte susedné body oboma rukami od okrajov do stredu.",
-    "pictures": "Začnite pri bodoch. Obťahujte oba obrázky súčasne, čiaru po čiare."
+    "pictures": "Začnite pri bodoch. Kreslite obe polovice obrázka súčasne."
   },
   "level": "Náročnosť",
   "levels": ["Ľahká", "Stredná", "Pokročilá"],

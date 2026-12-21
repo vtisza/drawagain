@@ -26,7 +26,7 @@
     "hearts": "Repasa os dous corazóns desde a fenda superior.",
     "circles": "Comeza arriba cara a dentro e completa os dous círculos.",
     "dots": "Une os puntos veciños coas dúas mans desde os extremos cara ao medio.",
-    "pictures": "Comeza nos puntos. Repasa os dous debuxos á vez, liña a liña."
+    "pictures": "Comeza nos puntos. Debuxa as dúas metades do debuxo á vez."
   },
   "level": "Dificultade",
   "levels": ["Inicial", "Intermedio", "Avanzado"],

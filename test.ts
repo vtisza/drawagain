@@ -21,14 +21,46 @@ test("patterns are reproducible, mirrored and within margins", () => {
         );
       }
 });
-const length = (line: [number, number][]) =>
+type Line = [number, number][];
+const length = (line: Line) =>
   line
     .slice(1)
     .reduce(
       (a, [x, y], i) => a + Math.hypot(x - line[i][0], y - line[i][1]),
       0,
     );
-test("pictures stay inside the left half, mirror, and grow in detail with difficulty", () => {
+// Sharp corners: places where the direction turns more than 60 degrees within
+// 2 units (about 4 mm on paper) on each side, like a bend of radius < 7 mm.
+function corners(line: Line) {
+  const at: number[] = [0];
+  for (let i = 1; i < line.length; i++)
+    at.push(
+      at[i - 1] +
+        Math.hypot(line[i][0] - line[i - 1][0], line[i][1] - line[i - 1][1]),
+    );
+  let count = 0,
+    inside = false;
+  for (let i = 1; i < line.length - 1; i++) {
+    let a = i,
+      b = i;
+    while (a > 0 && at[i] - at[a] < 2) a--;
+    while (b < line.length - 1 && at[b] - at[i] < 2) b++;
+    if (at[i] - at[a] < 2 || at[b] - at[i] < 2) continue;
+    const u = [line[i][0] - line[a][0], line[i][1] - line[a][1]],
+      v = [line[b][0] - line[i][0], line[b][1] - line[i][1]];
+    const cos =
+      (u[0] * v[0] + u[1] * v[1]) / Math.hypot(...u) / Math.hypot(...v);
+    const sharp = Math.acos(Math.max(-1, Math.min(1, cos))) > Math.PI / 3;
+    if (sharp && !inside) count++;
+    inside = sharp;
+  }
+  return count;
+}
+test("corner counter finds sharp turns but not smooth curves", () => {
+  assert.equal(corners(flatten("M0 0 L20 0 L20 20 L0 20", 0.5)[0]), 2);
+  assert.equal(corners(flatten("M0 0 C0 40 40 40 40 0", 0.5)[0]), 0);
+});
+test("pictures are mirrored halves sized and graded for recovery practice", () => {
   assert.deepEqual(flatten("M0 0 L10 0 l0 10 H0 Z", 100), [
     [
       [0, 0],
@@ -43,31 +75,48 @@ test("pictures stay inside the left half, mirror, and grow in detail with diffic
     ],
   ]);
   assert.equal(new Set(pictures.map((p) => p.id)).size, pictures.length);
-  for (const g of groups) assert(pictureIds(g).length >= 4);
+  for (const g of groups) assert(pictureIds(g, 0).length >= 3, g);
   for (const p of pictures) {
-    const counts = [0, 1, 2].map((level) => {
+    let previous = 0;
+    for (const level of [0, 1, 2]) {
+      if (level < p.from) continue;
       const paths = sheetPaths({ kind: p.group, picture: p.id }, level, 0);
       assert.deepEqual(
         paths,
         sheetPaths({ kind: p.group, picture: p.id }, level, 99),
       );
-      paths.forEach((line, j) => {
-        // Traceable strokes: no specks that are hard to follow.
-        assert(length(line) >= 6, p.id + " has a very short stroke");
+      const halves = paths.filter((_, j) => j % 2 === 0);
+      const outline = halves.slice(0, p.outline.length);
+      paths.forEach((line, j) =>
         line.forEach(([x, y], i) => {
           assert(Number.isFinite(x) && Number.isFinite(y));
-          if (j % 2 === 0) {
-            assert(x > 5 && x < 45 && y > 1 && y < 119, p.id);
-            assert.deepEqual(paths[j + 1][i], [100 - x, y]);
-          }
-        });
-      });
-      return paths.length / 2;
-    });
-    // Beginner shows only the outline; details are added, never removed.
-    assert(counts[0] >= 1 && counts[0] <= 2, p.id);
-    assert(counts[0] <= counts[1] && counts[1] <= counts[2], p.id);
-    assert(counts[2] <= 9, p.id);
+          if (j % 2) return;
+          // Left half, with a gap of at least 3 units (5 mm) at the centre.
+          assert(x > 5 && x < 48.5 && y > 1 && y < 119, p.id + " " + x);
+          assert.deepEqual(paths[j + 1][i], [100 - x, y]);
+        }),
+      );
+      // Large, traceable strokes only: no specks or tiny loops.
+      for (const line of halves) {
+        const xs = line.map((q) => q[0]),
+          ys = line.map((q) => q[1]);
+        const size = Math.max(
+          Math.max(...xs) - Math.min(...xs),
+          Math.max(...ys) - Math.min(...ys),
+        );
+        assert(length(line) >= 12 && size >= 9, p.id + " has a small stroke");
+      }
+      // Outlines start near the centre line so both hands begin together.
+      for (const line of outline) assert(line[0][0] > 40, p.id + " start");
+      const bends = outline.reduce((a, line) => a + corners(line), 0);
+      if (level === 0) {
+        assert.equal(halves.length, 1, p.id + " beginner has one stroke");
+        assert(bends <= 2, p.id + " beginner corners " + bends);
+      }
+      if (p.from === 1) assert(bends <= 4, p.id + " corners " + bends);
+      assert(halves.length >= previous && halves.length <= 5, p.id);
+      previous = halves.length;
+    }
   }
 });
 test("picture decks are seeded, varied and avoid early repeats", () => {
@@ -88,27 +137,34 @@ test("picture decks are seeded, varied and avoid early repeats", () => {
   );
   assert(firsts.size > 2);
 });
-test("workbook plans cycle through selected kinds and are reproducible", () => {
-  const pages = plan(["waves", "animals", "objects"], 12, 7);
-  assert.deepEqual(pages, plan(["waves", "animals", "objects"], 12, 7));
-  assert.deepEqual(
-    plan(["waves", "animals", "objects"], 5, 7),
-    pages.slice(0, 5),
-  );
-  assert.deepEqual(pages.map((p) => p.kind).slice(0, 4), [
-    "waves",
-    "animals",
-    "objects",
-    "waves",
-  ]);
-  for (const g of ["animals", "objects"] as const) {
-    const ids = pages.filter((p) => p.kind === g).map((p) => p.picture);
-    assert.equal(new Set(ids).size, ids.length);
-    ids.forEach((id) => assert(pictureIds(g).includes(id!)));
+test("workbook plans cycle through selected kinds, respect difficulty and are reproducible", () => {
+  for (const level of [0, 1, 2]) {
+    const pages = plan(["waves", "animals", "objects"], 12, 7, level);
+    assert.deepEqual(
+      pages,
+      plan(["waves", "animals", "objects"], 12, 7, level),
+    );
+    assert.deepEqual(
+      plan(["waves", "animals", "objects"], 5, 7, level),
+      pages.slice(0, 5),
+    );
+    assert.deepEqual(pages.map((p) => p.kind).slice(0, 4), [
+      "waves",
+      "animals",
+      "objects",
+      "waves",
+    ]);
+    for (const g of ["animals", "objects"] as const) {
+      const ids = pages.filter((p) => p.kind === g).map((p) => p.picture);
+      const pool = pictureIds(g, level);
+      const first = ids.slice(0, pool.length);
+      assert.equal(new Set(first).size, first.length);
+      ids.forEach((id) => assert(pool.includes(id!)));
+    }
+    assert(pages.every((p) => isGroup(p.kind) === !!p.picture));
   }
-  assert(pages.every((p) => isGroup(p.kind) === !!p.picture));
-  assert.notDeepEqual(plan(["animals"], 4, 1), plan(["animals"], 4, 2));
-  assert.deepEqual(plan([], 5, 1), []);
+  assert.notDeepEqual(plan(["animals"], 3, 1, 0), plan(["animals"], 3, 2, 0));
+  assert.deepEqual(plan([], 5, 1, 0), []);
 });
 test("localized PDFs include cover, page count, font, correct size and individual mode", () => {
   const font = readFileSync("public/DejaVuSans.ttf", "base64");
@@ -119,7 +175,7 @@ test("localized PDFs include cover, page count, font, correct size and individua
           t,
           single
             ? [{ kind: "animals", picture: "butterfly" }]
-            : plan(kinds, 9, 123),
+            : plan(kinds, 9, 123, 2),
           2,
           123,
           letter,

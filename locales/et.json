@@ -26,7 +26,7 @@
     "hearts": "Joonista mõlemad südamed üle, alustades ülemisest sälgust.",
     "circles": "Alusta ülalt, liigu sissepoole ja lõpeta mõlemad ringid.",
     "dots": "Ühenda kõrvuti punktid mõlema käega servadest keskele.",
-    "pictures": "Alusta punktidest. Järgi mõlemat pilti korraga, joon joone haaval."
+    "pictures": "Alusta punktidest. Joonista pildi mõlemad pooled korraga."
   },
   "level": "Raskusaste",
   "levels": ["Algaja", "Keskmine", "Edasijõudnu"],

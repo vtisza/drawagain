@@ -26,7 +26,7 @@
     "hearts": "Conturează ambele inimi pornind din adâncitura de sus.",
     "circles": "Pornește de sus spre interior și închide ambele cercuri.",
     "dots": "Unește punctele vecine cu ambele mâini de la margini spre mijloc.",
-    "pictures": "Începe de la puncte. Urmează ambele imagini simultan, linie cu linie."
+    "pictures": "Începe de la puncte. Desenează simultan ambele jumătăți ale imaginii."
   },
   "level": "Dificultate",
   "levels": ["Începător", "Mediu", "Avansat"],
