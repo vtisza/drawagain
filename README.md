@@ -31,18 +31,18 @@ Fork the repository, use a topic branch and submit a pull request with your test
 Drawn exercises live in `pictures.ts` and use one of three layouts:
 
 - **Half** (default): one large symmetric picture. Both hands draw mirrored halves at the same time and meet in the middle. Only the left half is stored. Keep every point at x ≤ 47 so a gap remains for both pencils, and start outline strokes at the top, next to the centre line.
-- **Twin**: a whole picture on the left and its mirror image on the right, for subjects that are not symmetric, such as a fish or a cup. Copies are smaller than halves, so twins start at intermediate.
+- **Twin**: a whole picture on the left and its mirror image on the right, for subjects that are not symmetric, such as a fish or a cup. Each copy is at most about 68 mm wide, so draw twins round or taller than wide; the tests require them to be at least 60 mm tall. Copies are smaller than halves, so twins start at intermediate. Subjects that only work wide, like a cloud or a snail, are left out.
 - **Rows**: a simple shape repeated in rows on both sides, like the circle pattern. There are 2 rows at beginner, 3 at intermediate and 4 at advanced. Shapes follow the order children usually learn to copy them: cross, then square and triangle, then diamond.
 
 Difficulty is set per item. `from` is the easiest level that shows it, and `more` adds large details at intermediate and advanced. Beginner pictures have one outline stroke. Items without a good simple version only appear at harder levels.
 
 Every task, generated or drawn, follows the same rules for its level. They are defined in `rules.ts` and checked by `npm test` for every item at every level, and for patterns over several seeds:
 
-| Level | Corners per stroke | Sharp turns back | Space between lines |
-| --- | --- | --- | --- |
-| Beginner | 2 | none | 12 mm |
-| Intermediate | 4 | 2 | 8 mm |
-| Advanced | 8 | any | 6 mm |
+| Level        | Corners per stroke | Sharp turns back | Space between lines |
+| ------------ | ------------------ | ---------------- | ------------------- |
+| Beginner     | 2                  | none             | 12 mm               |
+| Intermediate | 4                  | 2                | 8 mm                |
+| Advanced     | 8                  | any              | 6 mm                |
 
 A corner is a turn of more than 60 degrees within about 4 mm. A turn back is more than 140 degrees. Spacing is measured on the page, away from line ends and joins. Start dots keep 5 mm clear of other lines and line ends, unless the stroke starts on a line it continues from. Closed shapes drawn on both sides start toward the middle of the page. A small arrow after each start dot shows the direction. Connect-the-dots rows stay apart, so the next dot is always clearly the nearest, and beginners also get a faint guide line. The tests also check the centre gap and minimum stroke size. Adding a picture needs no translation, because pages show the group name and a shared tip for the layout. In a workbook, each selected group shuffles its items for the chosen level with the seed and shows every item once before repeating. In the library, a group page lets you browse the items for the chosen level and print one.
 

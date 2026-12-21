@@ -103,6 +103,14 @@ test("pictures are mirrored, sized and placed for both hands", () => {
     const layout = p.layout ?? "half";
     if (layout === "twin")
       assert(p.from >= 1, p.id + ": twins are smaller, so not beginner");
+    if (layout === "twin") {
+      // Each copy is at most about 68 mm wide, so twins must be drawn upright
+      // or round to stay large: at least 33 units (60 mm) tall.
+      const ys = sheetPaths({ group: p.group, item: p.id }, p.from, 0)
+        .flat()
+        .map((q) => q[1]);
+      assert(Math.max(...ys) - Math.min(...ys) >= 33, p.id + " twin too small");
+    }
     let previous = 0;
     for (const level of [0, 1, 2]) {
       if (level < p.from) continue;

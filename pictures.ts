@@ -9,7 +9,8 @@ import type { Point } from "./geometry.ts";
 //   start outline strokes near the centre line at the top.
 // - "twin": a whole picture on the left and its mirror image on the right,
 //   for subjects that are not symmetric. Copies are smaller than halves, so
-//   twins start at intermediate.
+//   twins start at intermediate. Each copy is at most 38 units wide, so draw
+//   twins round or upright to keep them large.
 // - "rows": a simple shape repeated in rows on both sides, like the circle
 //   pattern: 2 rows at beginner, 3 at intermediate and 4 at advanced.
 //
@@ -245,59 +246,39 @@ export const pictures: Picture[] = [
     from: 1,
     layout: "twin",
     outline: [
-      "M5 50 C20 22 56 20 72 44 L94 26 L94 74 L72 56 C56 80 20 78 5 50 Z",
+      "M32 14 C48 14 62 26 64 40 C62 54 48 66 32 66 C24 66 18 62 14 56 L2 72 L2 8 L14 24 C18 18 24 14 32 14 Z",
     ],
-    more: { 1: ["M40 36 C46 44 46 56 40 64"] },
+    more: { 1: ["M44 26 C50 34 50 46 44 54"] },
   },
+
   {
     id: "bird",
     group: "animals",
     from: 1,
     layout: "twin",
     outline: [
-      "M4 34 L18 28 C20 12 40 10 46 26 C56 40 72 44 96 34 C88 56 78 70 56 76 C34 82 18 66 18 42 Z",
+      "M28 4 C38 4 44 10 45 18 L54 24 L45 30 C44 32 42 34 40 36 C52 44 56 58 50 72 C44 86 28 90 16 84 C8 80 4 70 6 58 C8 48 14 40 20 36 C14 32 12 24 13 18 C14 10 20 4 28 4 Z",
     ],
-    more: { 2: ["M40 48 C54 42 66 46 72 54 C60 62 48 60 40 48 Z"] },
+    more: { 2: ["M20 54 C30 48 42 52 46 62 C38 70 26 66 20 54 Z"] },
   },
-  {
-    id: "snail",
-    group: "animals",
-    from: 2,
-    layout: "twin",
-    outline: [
-      "M60 12 C78 12 92 26 92 42 C92 58 78 70 60 70 C42 70 28 58 28 42 C28 26 42 12 60 12 Z",
-      "M4 84 C4 70 16 64 24 72 L28 78 L90 78 C96 78 96 88 90 88 L10 88 C6 88 4 87 4 84 Z",
-    ],
-    more: {
-      2: ["M60 42 C66 38 70 46 64 50 C54 56 46 44 52 34 C62 20 82 30 80 46"],
-    },
-  },
-  {
-    id: "cloud",
-    group: "nature",
-    from: 1,
-    layout: "twin",
-    outline: [
-      "M20 60 L82 60 C96 60 96 42 82 40 C86 20 60 16 52 30 C46 14 20 18 20 38 C4 38 4 60 20 60 Z",
-    ],
-    more: { 2: ["M32 70 L22 100", "M66 70 L56 100"] },
-  },
+
   {
     id: "cup",
     group: "objects",
     from: 1,
     layout: "twin",
     outline: [
-      "M14 30 L80 30 L74 86 C73 92 68 96 62 96 L32 96 C26 96 21 92 20 86 Z",
+      "M8 10 L52 10 L52 88 C52 94 48 98 42 98 L18 98 C12 98 8 94 8 88 Z",
     ],
-    more: { 1: ["M78 44 C98 44 98 74 75 74"] },
+    more: { 1: ["M52 30 C70 30 70 66 52 66"] },
   },
+
   {
     id: "boat",
     group: "objects",
     from: 2,
     layout: "twin",
-    outline: ["M4 62 L96 62 L80 88 L20 88 Z", "M54 54 L88 54 L54 8 Z"],
+    outline: ["M10 74 L70 74 L60 92 L20 92 Z", "M38 66 L72 66 L38 14 Z"],
   },
 ];
 
