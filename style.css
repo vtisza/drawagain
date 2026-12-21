@@ -202,6 +202,32 @@ p {
   font-size: clamp(18px, 1.48vw, 21px);
   line-height: 1.55;
 }
+.hero .languages {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: start;
+  gap: 10px 12px;
+  max-width: 510px;
+  margin: -12px 0 29px;
+  color: var(--green);
+  font-size: 17px;
+  line-height: 1.45;
+}
+.languages svg {
+  margin-top: 2px;
+}
+.languages select {
+  grid-column: 2;
+  justify-self: start;
+  width: auto;
+  max-width: 100%;
+  margin: 0;
+  border-color: #b6ccc2;
+  border-radius: 30px;
+  padding-inline: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
 .actions {
   flex-wrap: wrap;
   gap: 16px;

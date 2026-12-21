@@ -2,6 +2,7 @@
   "nav": ["Domů", "Vytvořit sešit", "Cvičení", "O nás", "Přispět"],
   "title": ["Malé kroky.", "Nová spojení.", "Kreslete znovu."],
   "intro": "Cvičení k vytištění zdarma po mrtvici i pro trénink jemné motoriky. Kreslete oběma rukama vlastním tempem.",
+  "available": "Cvičení, pokyny a sešity k vytištění v {n} jazycích. Vyberte si svůj:",
   "explore": "Prozkoumat cvičení",
   "all": "Všechna cvičení",
   "language": "Jazyk",

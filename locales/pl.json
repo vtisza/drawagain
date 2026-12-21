@@ -2,6 +2,7 @@
   "nav": ["Start", "Utwórz zeszyt", "Ćwiczenia", "O projekcie", "Współpraca"],
   "title": ["Małe kroki.", "Nowe połączenia.", "Rysuj znów."],
   "intro": "Bezpłatne ćwiczenia do druku dla osób po udarze i do treningu sprawności dłoni. Rysuj obiema rękami we własnym tempie.",
+  "available": "Ćwiczenia, instrukcje i zeszyty do druku w {n} językach. Wybierz swój:",
   "explore": "Poznaj ćwiczenia",
   "all": "Wszystkie ćwiczenia",
   "language": "Język",

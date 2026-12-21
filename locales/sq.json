@@ -2,6 +2,7 @@
   "nav": ["Kreu", "Krijo fletore", "Ushtrime", "Rreth nesh", "Kontribuo"],
   "title": ["Hapa të vegjël.", "Lidhje të reja.", "Vizato sërish."],
   "intro": "Ushtrime falas për printim pas goditjes në tru dhe për lëvizjet e imëta. Vizato me të dyja duart me ritmin tënd.",
+  "available": "Ushtrime, udhëzime dhe fletore për printim në {n} gjuhë. Zgjidhni tuajën:",
   "explore": "Zbulo ushtrimet",
   "all": "Të gjitha ushtrimet",
   "language": "Gjuha",

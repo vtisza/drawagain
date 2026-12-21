@@ -2,6 +2,7 @@
   "nav": ["Home", "Crea un quaderno", "Esercizi", "Chi siamo", "Collabora"],
   "title": ["Piccoli passi.", "Nuovi legami.", "Torna a disegnare."],
   "intro": "Esercizi di disegno gratuiti da stampare dopo un ictus o per allenare la motricità fine. Usa entrambe le mani al tuo ritmo.",
+  "available": "Esercizi, istruzioni e quaderni da stampare in {n} lingue. Scegli la tua:",
   "explore": "Scopri gli esercizi",
   "all": "Tutti gli esercizi",
   "language": "Lingua",

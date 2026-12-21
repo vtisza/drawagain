@@ -2,6 +2,7 @@
   "nav": ["Aƒe", "Wɔ agbalẽ", "Kamedede", "Mía ŋu", "Kpe ɖe ŋu"],
   "title": ["Afɔɖeɖe suewo.", "Kadodo yeyewo.", "Ta nɔnɔmetata ake."],
   "intro": "Nɔnɔmetata ƒe kamedede siwo nàte ŋu ata faa le stroke megbe alo be nàdo asiɖeɖe suewo ŋu dɔ. Zã wò asi eveawo ɖe wò ŋutete nu.",
+  "available": "Kamedede, mɔfiamewo kple agbalẽ siwo nàte ŋu ata le gbe {n} me. Tia wò gbe:",
   "explore": "Kpɔ kamededewo",
   "all": "Kamedede katã",
   "language": "Gbe",

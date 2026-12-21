@@ -2,6 +2,7 @@
   "nav": ["Kër", "Sos téere", "Tàggat", "Ci sunu mbir", "Jàppale"],
   "title": ["Jéego yu ndaw.", "Lëkkaloo gu bees.", "Nataaleti."],
   "intro": "Tàggatu nataal yoo mën a móol ci lu amul fay gannaaw AVC walla ngir tàggat baaraam yi. Jëfandikool sa ñaari loxo ci sa yëngu-yëngu.",
+  "available": "Tàggat yi, ndigal yi ak téere yu ñu mën a móol ci {n} làkk. Tànnal sa làkk:",
   "explore": "Xool tàggat yi",
   "all": "Tàggat yépp",
   "language": "Làkk",

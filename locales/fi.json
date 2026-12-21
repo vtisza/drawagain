@@ -2,6 +2,7 @@
   "nav": ["Etusivu", "Luo vihko", "Harjoitukset", "Tietoa", "Osallistu"],
   "title": ["Pienin askelin.", "Uusia yhteyksiä.", "Piirrä taas."],
   "intro": "Ilmaisia tulostettavia piirrostehtäviä aivohalvauksen jälkeen ja hienomotoriikan harjoitteluun. Käytä molempia käsiä omaan tahtiin.",
+  "available": "Harjoitukset, ohjeet ja tulostettavat vihkot {n} kielellä. Valitse omasi:",
   "explore": "Tutustu tehtäviin",
   "all": "Kaikki tehtävät",
   "language": "Kieli",

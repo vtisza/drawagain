@@ -2,6 +2,7 @@
   "nav": ["Beranda", "Buat buku", "Latihan", "Tentang", "Berkontribusi"],
   "title": ["Langkah kecil.", "Koneksi baru.", "Gambar lagi."],
   "intro": "Latihan menggambar gratis untuk dicetak bagi penyintas stroke dan siapa saja yang melatih motorik halus. Gunakan kedua tangan sesuai kemampuan.",
+  "available": "Latihan, petunjuk, dan buku latihan siap cetak dalam {n} bahasa. Pilih bahasa Anda:",
   "explore": "Jelajahi latihan",
   "all": "Semua latihan",
   "language": "Bahasa",

@@ -2,6 +2,7 @@
   "nav": ["Pradžia", "Kurti sąsiuvinį", "Pratimai", "Apie mus", "Prisidėti"],
   "title": ["Maži žingsniai.", "Nauji ryšiai.", "Vėl pieškite."],
   "intro": "Nemokami spausdinami pratimai po insulto ir smulkiajai motorikai lavinti. Pieškite abiem rankomis savo tempu.",
+  "available": "Pratimai, nurodymai ir spausdinami sąsiuviniai {n} kalbomis. Pasirinkite savo:",
   "explore": "Atraskite pratimus",
   "all": "Visi pratimai",
   "language": "Kalba",

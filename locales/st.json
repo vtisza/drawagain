@@ -2,6 +2,7 @@
   "nav": ["Lehae", "Etsa buka", "Boikoetliso", "Ka rona", "Kenya letsoho"],
   "title": ["Mehato e menyenyane.", "Maqhama a macha.", "Taka hape."],
   "intro": "Boikoetliso ba ho taka bo hatisoang mahala kamora setorouku kapa ho koetlisa motsamao oa menoana. Sebelisa matsoho ka bobeli ka lebelo le u loketseng.",
+  "available": "Boikoetliso, ditaelo le dibuka tse ka hatiswang ka dipuo tse {n}. Kgetha ya hao:",
   "explore": "Sheba boikoetliso",
   "all": "Boikoetliso bohle",
   "language": "Puo",

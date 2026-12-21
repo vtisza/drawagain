@@ -8,6 +8,7 @@
   ],
   "title": ["Ceumannan beaga.", "Ceanglaichean ùra.", "Tarraing a-rithist."],
   "intro": "Eacarsaichean tarraing an-asgaidh airson clò-bhualadh às dèidh stròc no airson sgilean mìn-ghluasaid. Cleachd an dà làimh aig d’ astar fhèin.",
+  "available": "Eacarsaichean, stiùireadh is leabhraichean airson clò-bhualadh ann an {n} cànan. Tagh an tè agad:",
   "explore": "Seall na h-eacarsaichean",
   "all": "Faic na h-uile",
   "language": "Cànan",

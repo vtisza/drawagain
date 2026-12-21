@@ -2,6 +2,7 @@
   "nav": ["Start", "Werkboek maken", "Oefeningen", "Over ons", "Bijdragen"],
   "title": ["Kleine stappen.", "Nieuwe banden.", "Teken weer."],
   "intro": "Gratis tekenbladen voor na een beroerte of om de fijne motoriek te oefenen. Teken met beide handen in eigen tempo.",
+  "available": "Oefeningen, instructies en printbare werkboeken in {n} talen. Kies de jouwe:",
   "explore": "Ontdek oefeningen",
   "all": "Alle oefeningen",
   "language": "Taal",

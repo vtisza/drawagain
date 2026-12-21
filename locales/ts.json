@@ -2,6 +2,7 @@
   "nav": ["Kaya", "Endla buku", "Switoloveto", "Hi hina", "Hoxa xandla"],
   "title": ["Magoza lamatsongo.", "Vuxaka byintshwa.", "Dirowa nakambe."],
   "intro": "Switoloveto swo dirowa leswi nga kandziyisiwaka mahala endzhaku ka xitroko kumbe ku letela minwe ku famba. Tirhisa mavoko hamambirhi hi rivilo leri ku fanelaka.",
+  "available": "Switoloveto, swiletelo ni tibuku leti nga kandziyisiwaka hi tindzimi ta {n}. Hlawula ra wena:",
   "explore": "Vona switoloveto",
   "all": "Switoloveto hinkwato",
   "language": "Ririmi",

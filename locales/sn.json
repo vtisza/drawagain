@@ -2,6 +2,7 @@
   "nav": ["Kutanga", "Gadzira bhuku", "Zviitwa", "Nezvedu", "Batsira"],
   "title": ["Nhanho diki.", "Kubatana kutsva.", "Dhirowa zvakare."],
   "intro": "Zviitwa zvekudhirowa zvinodhindwa pachena mushure mesitiroko kana kudzidzira kufambisa minwe. Shandisa maoko ose ari maviri nekumhanya kwakakunakira.",
+  "available": "Zviitwa, mirairo nemabhuku anodhindwa mumitauro {n}. Sarudza wako:",
   "explore": "Ona zviitwa",
   "all": "Zviitwa zvose",
   "language": "Mutauro",

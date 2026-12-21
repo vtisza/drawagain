@@ -2,6 +2,7 @@
   "nav": ["So", "Gafɛ dilan", "Degeliw", "An ka ko", "Dɛmɛ don"],
   "title": ["Tɛmɛnsira fitiniw.", "Jɛɲɔgɔnya kura.", "Jaa nata tuguni."],
   "intro": "Jaa nata degeliw minnu bɛ se ka bɔ sɛbɛn kan fu AVC kɔfɛ walima bolo nɔgɔman lamaga kama. I bolow fila kɛ i ka seko kɛlen.",
+  "available": "Degeliw, cikanw ani gafɛ minnu bɛ se ka bɔ, kan {n} na. I ta kan sugandi:",
   "explore": "Degeliw lajɛ",
   "all": "Degeliw bɛɛ",
   "language": "Kan",

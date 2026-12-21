@@ -2,6 +2,7 @@
   "nav": ["Domov", "Vytvoriť zošit", "Cvičenia", "O nás", "Prispieť"],
   "title": ["Malé kroky.", "Nové spojenia.", "Kreslite znova."],
   "intro": "Bezplatné cvičenia na vytlačenie po mozgovej príhode aj na tréning jemnej motoriky. Kreslite oboma rukami vlastným tempom.",
+  "available": "Cvičenia, pokyny a zošity na tlač v {n} jazykoch. Vyberte si svoj:",
   "explore": "Objavte cvičenia",
   "all": "Všetky cvičenia",
   "language": "Jazyk",

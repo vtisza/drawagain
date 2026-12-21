@@ -2,6 +2,7 @@
   "nav": ["Heim", "Búa til hefti", "Æfingar", "Um okkur", "Taka þátt"],
   "title": ["Lítil skref.", "Ný tengsl.", "Teiknaðu aftur."],
   "intro": "Ókeypis teikniæfingar til prentunar eftir heilablóðfall eða til að æfa fínhreyfingar. Notaðu báðar hendur á eigin hraða.",
+  "available": "Æfingar, leiðbeiningar og hefti til útprentunar á {n} tungumálum. Veldu þitt:",
   "explore": "Skoða æfingar",
   "all": "Allar æfingar",
   "language": "Tungumál",

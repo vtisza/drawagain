@@ -2,6 +2,7 @@
   "nav": ["Bidu", "Oħloq ktejjeb", "Eżerċizzji", "Dwarna", "Ikkontribwixxi"],
   "title": ["Passi żgħar.", "Rabtiet ġodda.", "Erġa’ pinġi."],
   "intro": "Eżerċizzji tat-tpinġija b’xejn biex tipprintja wara puplesija jew biex tipprattika l-movimenti fini. Uża ż-żewġ idejn bil-pass tiegħek.",
+  "available": "Eżerċizzji, struzzjonijiet u ktejjeb għall-istampar f’{n} lingwa. Agħżel tiegħek:",
   "explore": "Skopri l-eżerċizzji",
   "all": "L-eżerċizzji kollha",
   "language": "Lingwa",

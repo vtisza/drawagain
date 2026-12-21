@@ -2,6 +2,7 @@
   "nav": ["Destpêk", "Pirtûkê çêke", "Rahênan", "Derbarê me de", "Beşdar bibe"],
   "title": ["Gavên biçûk.", "Girêdanên nû.", "Dîsa xêz bike."],
   "intro": "Rahênanên xêzkirinê yên belaş ku dikarî çap bikî piştî derbeya mêjî an ji bo pratîka tevgerên hûr ên tiliyan. Bi her du destan bi leza xwe bixebite.",
+  "available": "Rahênan, rêber û pirtûkên çapkirinê bi {n} zimanan. Zimanê xwe hilbijêre:",
   "explore": "Li rahênanan binêre",
   "all": "Hemû rahênan",
   "language": "Ziman",

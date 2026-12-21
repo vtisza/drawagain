@@ -2,6 +2,7 @@
   "nav": ["Početna", "Izradi bilježnicu", "Vježbe", "O nama", "Sudjeluj"],
   "title": ["Mali koraci.", "Nove veze.", "Crtaj opet."],
   "intro": "Besplatne vježbe za ispis nakon moždanog udara i za finu motoriku. Crtaj objema rukama svojim tempom.",
+  "available": "Vježbe, upute i bilježnice za ispis na {n} jezika. Odaberite svoj:",
   "explore": "Istraži vježbe",
   "all": "Sve vježbe",
   "language": "Jezik",

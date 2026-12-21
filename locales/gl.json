@@ -2,6 +2,7 @@
   "nav": ["Inicio", "Crear caderno", "Exercicios", "O proxecto", "Colaborar"],
   "title": ["Pequenos pasos.", "Novas conexións.", "Volve debuxar."],
   "intro": "Exercicios de debuxo gratuítos para imprimir tras un ictus ou para practicar a motricidade fina. Usa as dúas mans ao teu ritmo.",
+  "available": "Exercicios, instrucións e cadernos para imprimir en {n} idiomas. Escolle o teu:",
   "explore": "Explora os exercicios",
   "all": "Todos os exercicios",
   "language": "Idioma",

@@ -2,6 +2,7 @@
   "nav": ["Početna", "Napravi svesku", "Vježbe", "O nama", "Učestvuj"],
   "title": ["Mali koraci.", "Nove veze.", "Crtaj ponovo."],
   "intro": "Besplatne vježbe za štampu poslije moždanog udara i za finu motoriku. Crtaj objema rukama svojim tempom.",
+  "available": "Vježbe, uputstva i sveske za štampu na {n} jezika. Izaberite svoj:",
   "explore": "Istraži vježbe",
   "all": "Sve vježbe",
   "language": "Jezik",

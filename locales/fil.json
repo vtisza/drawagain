@@ -8,6 +8,7 @@
   ],
   "title": ["Munting hakbang.", "Bagong ugnayan.", "Gumuhit muli."],
   "intro": "Libreng napi-print na pagsasanay sa pagguhit matapos ang stroke o para sa maliliit na galaw ng kamay. Gamitin ang dalawang kamay sa sariling bilis.",
+  "available": "Mga pagsasanay, tagubilin at napi-print na aklat sa {n} wika. Piliin ang iyo:",
   "explore": "Tuklasin ang mga pagsasanay",
   "all": "Tingnan lahat",
   "language": "Wika",

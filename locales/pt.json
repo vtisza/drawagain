@@ -2,6 +2,7 @@
   "nav": ["Início", "Criar caderno", "Exercícios", "Sobre", "Contribuir"],
   "title": ["Pequenos passos.", "Novas ligações.", "Volte a desenhar."],
   "intro": "Exercícios de desenho gratuitos para imprimir após um AVC ou para praticar a motricidade fina. Use ambas as mãos ao seu ritmo.",
+  "available": "Exercícios, instruções e cadernos para imprimir em {n} idiomas. Escolha o seu:",
   "explore": "Explorar exercícios",
   "all": "Ver todos",
   "language": "Idioma",

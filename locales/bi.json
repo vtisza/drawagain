@@ -2,6 +2,7 @@
   "nav": ["Fes pej", "Mekem buk", "Ol eksasaes", "Abaot mifala", "Givhan"],
   "title": ["Smol step.", "Niufala koneksen.", "Dro bakegen."],
   "intro": "Ol fri eksasaes blong printim afta long strok o blong praktisim ol smol muvmen blong han. Yusum tufala han long spid blong yu.",
+  "available": "Ol eksasaes, ol instraksen mo ol buk blong printim long {n} lanwis. Jusum lanwis blong yu:",
   "explore": "Luk ol eksasaes",
   "all": "Evri eksasaes",
   "language": "Lanwis",

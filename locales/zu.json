@@ -2,6 +2,7 @@
   "nav": ["Ekhaya", "Yakha incwadi", "Izivivinyo", "Ngathi", "Bamba iqhaza"],
   "title": ["Izinyathelo ezincane.", "Ukuxhumana okusha.", "Dweba futhi."],
   "intro": "Izivivinyo zokudweba eziphrintwa mahhala ngemva kokushaywa unhlangothi noma ukuqeqesha ukunyakaza kweminwe. Sebenzisa izandla zombili ngejubane elikufanele.",
+  "available": "Izivivinyo, imiyalelo nezincwadi ezingaphrintwa ngezilimi ezingu-{n}. Khetha olwakho:",
   "explore": "Buka izivivinyo",
   "all": "Zonke izivivinyo",
   "language": "Ulimi",

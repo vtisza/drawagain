@@ -2,6 +2,7 @@
   "nav": ["Gae", "Dira buka", "Dithutiso", "Ka ga rona", "Tsaya karolo"],
   "title": ["Dikgato tse dinnye.", "Dikgolagano tse disha.", "Thala gape."],
   "intro": "Dithutiso tsa go thala tse o ka di gatisang mahala morago ga seterouku kgotsa go ikatisetsa go tshikinya menwana. Dirisa diatla ka bobedi ka lobelo lo lo go siametseng.",
+  "available": "Dithutiso, ditaelo le dibuka tse di ka gatisiwang ka dipuo di le {n}. Tlhopha ya gago:",
   "explore": "Bona dithutiso",
   "all": "Dithutiso tsotlhe",
   "language": "Puo",

@@ -452,6 +452,16 @@ function App() {
                   <em>{t.title[2]}</em>
                 </h1>
                 <p>{t.intro}</p>
+                <label className="languages">
+                  <Globe size={22} aria-hidden="true" />
+                  <span>
+                    {t.available.replace(
+                      "{n}",
+                      new Intl.NumberFormat(lang).format(languages.length),
+                    )}
+                  </span>
+                  {langControl}
+                </label>
                 <div className="actions">
                   <a className="primary" href="#create">
                     {t.nav[1]}
