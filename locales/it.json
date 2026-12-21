@@ -13,7 +13,11 @@
     "peaks": "Cime",
     "hearts": "Cuori speculari",
     "circles": "Cerchi",
-    "dots": "Unisci i punti"
+    "dots": "Unisci i punti",
+    "pictures": "Disegni",
+    "animals": "Animali",
+    "nature": "Natura",
+    "objects": "Oggetti"
   },
   "tips": {
     "waves": "Segui insieme le due onde dai punti esterni verso il centro.",
@@ -21,7 +25,8 @@
     "peaks": "Segui entrambe le linee delle cime dai lati verso il centro.",
     "hearts": "Ripassa i due cuori partendo dall’incavo superiore.",
     "circles": "Parti dai punti in alto, vai verso l’interno e completa entrambi i cerchi.",
-    "dots": "Unisci i punti vicini con entrambe le mani dai lati verso il centro."
+    "dots": "Unisci i punti vicini con entrambe le mani dai lati verso il centro.",
+    "pictures": "Inizia dai punti. Ripassa insieme i due disegni, una linea alla volta."
   },
   "level": "Difficoltà",
   "levels": ["Base", "Intermedio", "Avanzato"],

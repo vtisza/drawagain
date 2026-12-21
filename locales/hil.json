@@ -19,7 +19,11 @@
     "peaks": "Mga taluktok sang bukid",
     "hearts": "Duha ka tagipusuon",
     "circles": "Mga lingin",
-    "dots": "Sugpunga ang mga tuldok"
+    "dots": "Sugpunga ang mga tuldok",
+    "pictures": "Mga larawan",
+    "animals": "Mga sapat",
+    "nature": "Kinaiyahan",
+    "objects": "Mga butang"
   },
   "tips": {
     "waves": "Sunda sing dungan ang duha ka balod halin sa higad pakadto sa tunga.",
@@ -27,7 +31,8 @@
     "peaks": "Sunda ang duha ka linya sang mga bukid halin sa higad pakadto sa tunga.",
     "hearts": "Sunda ang duha ka tagipusuon halin sa uka sa ibabaw.",
     "circles": "Sugdi sa ibabaw pasulod kag tapusa ang duha ka lingin.",
-    "dots": "Sugpunga ang magkatupad nga mga tuldok gamit ang duha ka kamot halin sa higad pakadto sa tunga."
+    "dots": "Sugpunga ang magkatupad nga mga tuldok gamit ang duha ka kamot halin sa higad pakadto sa tunga.",
+    "pictures": "Magsugod sa mga tuldok. Sunda sing dungan ang duha ka larawan, isa ka linya kada tion."
   },
   "level": "Antas",
   "levels": ["Mahapos", "Kasamtangan", "Mabudlay"],

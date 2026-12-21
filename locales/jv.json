@@ -13,7 +13,11 @@
     "peaks": "Pucuk gunung",
     "hearts": "Ati simetris",
     "circles": "Bunderan",
-    "dots": "Sambung titik"
+    "dots": "Sambung titik",
+    "pictures": "Gambar",
+    "animals": "Kewan",
+    "nature": "Alam",
+    "objects": "Barang"
   },
   "tips": {
     "waves": "Tlusurana ombak loro bebarengan saka pinggir menyang tengah.",
@@ -21,7 +25,8 @@
     "peaks": "Tlusurana larikan pucuk loro saka pinggir menyang tengah.",
     "hearts": "Tlusurana gambar ati loro saka cekungan ndhuwur.",
     "circles": "Wiwitana saka ndhuwur mlebu banjur rampungna bunderan loro.",
-    "dots": "Sambungna titik jejer nganggo tangan loro saka pinggir menyang tengah."
+    "dots": "Sambungna titik jejer nganggo tangan loro saka pinggir menyang tengah.",
+    "pictures": "Wiwiti saka titik. Tlusurana gambar loro bebarengan, siji-siji garis."
   },
   "level": "Tingkat",
   "levels": ["Gampang", "Sedheng", "Angel"],

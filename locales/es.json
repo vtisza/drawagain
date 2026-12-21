@@ -13,7 +13,11 @@
     "peaks": "Cumbres",
     "hearts": "Corazones en espejo",
     "circles": "Círculos",
-    "dots": "Unir puntos"
+    "dots": "Unir puntos",
+    "pictures": "Dibujos",
+    "animals": "Animales",
+    "nature": "Naturaleza",
+    "objects": "Objetos"
   },
   "tips": {
     "waves": "Sigue ambas ondas a la vez desde los puntos exteriores hacia el medio.",
@@ -21,7 +25,8 @@
     "peaks": "Sigue ambas líneas de cumbres desde los extremos hacia el medio.",
     "hearts": "Repasa ambos corazones desde la hendidura superior.",
     "circles": "Desde los puntos superiores, ve hacia dentro y completa ambos círculos.",
-    "dots": "Une los puntos contiguos con ambas manos desde los extremos hacia el medio."
+    "dots": "Une los puntos contiguos con ambas manos desde los extremos hacia el medio.",
+    "pictures": "Empieza en los puntos. Repasa ambos dibujos a la vez, línea por línea."
   },
   "level": "Dificultad",
   "levels": ["Inicial", "Intermedio", "Avanzado"],

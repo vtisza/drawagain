@@ -19,7 +19,11 @@
     "peaks": "Tampon-tendrombohitra",
     "hearts": "Fo roa mifampitaratra",
     "circles": "Faribolana",
-    "dots": "Ampifandraiso ny teboka"
+    "dots": "Ampifandraiso ny teboka",
+    "pictures": "Sary",
+    "animals": "Biby",
+    "nature": "Natiora",
+    "objects": "Zavatra"
   },
   "tips": {
     "waves": "Araho miaraka ny onja roa avy eny amin’ny sisiny mankany afovoany.",
@@ -27,7 +31,8 @@
     "peaks": "Araho ny laharana roa misy tendrombohitra avy eny amin’ny sisiny mankany afovoany.",
     "hearts": "Atombohy eo amin’ny lempona ambony ary araho ny fo roa.",
     "circles": "Atombohy eny ambony mankany anatiny ary fenoy ny faribolana roa.",
-    "dots": "Ampifandraiso amin’ny tanana roa ny teboka mifanakaiky avy eny amin’ny sisiny mankany afovoany."
+    "dots": "Ampifandraiso amin’ny tanana roa ny teboka mifanakaiky avy eny amin’ny sisiny mankany afovoany.",
+    "pictures": "Manomboha amin’ny teboka. Araho miaraka ny sary roa, tsipika iray isaky ny mandeha."
   },
   "level": "Haavo",
   "levels": ["Mora", "Antonony", "Sarotra"],

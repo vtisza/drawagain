@@ -19,7 +19,11 @@
     "peaks": "Ọnụ ugwu",
     "hearts": "Obi abụọ",
     "circles": "Okirikiri",
-    "dots": "Jikọọ ntụpọ"
+    "dots": "Jikọọ ntụpọ",
+    "pictures": "Ihe osise",
+    "animals": "Anụmanụ",
+    "nature": "Okike",
+    "objects": "Ihe"
   },
   "tips": {
     "waves": "Soro ebili mmiri abụọ n’otu oge site n’akụkụ ruo n’etiti.",
@@ -27,7 +31,8 @@
     "peaks": "Soro ahịrị ugwu abụọ site n’akụkụ ruo n’etiti.",
     "hearts": "Malite n’oghere dị n’elu ma soro ọdịdị obi abụọ.",
     "circles": "Malite n’elu banye n’ime ma mechaa okirikiri abụọ.",
-    "dots": "Jiri aka abụọ jikọọ ntụpọ ndị dị nso site n’akụkụ ruo n’etiti."
+    "dots": "Jiri aka abụọ jikọọ ntụpọ ndị dị nso site n’akụkụ ruo n’etiti.",
+    "pictures": "Malite na ntụpọ ndị ahụ. Soro ihe osise abụọ ahụ n’otu oge, otu ahịrị n’otu oge."
   },
   "level": "Ọkwa",
   "levels": ["Dị mfe", "N’etiti", "Siri ike"],

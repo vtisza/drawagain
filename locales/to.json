@@ -23,7 +23,11 @@
     "peaks": "Ngaahi tumuʻaki moʻunga",
     "hearts": "Ongo foʻi mafu",
     "circles": "Ngaahi siakale",
-    "dots": "Fakahoko ʻa e ngaahi toti"
+    "dots": "Fakahoko ʻa e ngaahi toti",
+    "pictures": "Ngaahi tā",
+    "animals": "Ngaahi monumanu",
+    "nature": "Natula",
+    "objects": "Ngaahi meʻa"
   },
   "tips": {
     "waves": "Muimui fakataha ʻi he ongo peau mei he tafaʻaki ki loto.",
@@ -31,7 +35,8 @@
     "peaks": "Muimui ʻi he ongo ʻotu moʻunga mei he tafaʻaki ki loto.",
     "hearts": "Muimui ʻi he ongo foʻi mafu mei he kiʻi luo ʻi ʻolunga.",
     "circles": "Kamata mei ʻolunga ki loto pea fakaʻosi ʻa e ongo siakale.",
-    "dots": "Fakahoko ʻa e ngaahi toti vāofi mei he tafaʻaki ki loto ʻaki ʻa e nima fakatouʻosi."
+    "dots": "Fakahoko ʻa e ngaahi toti vāofi mei he tafaʻaki ki loto ʻaki ʻa e nima fakatouʻosi.",
+    "pictures": "Kamata ʻi he ngaahi toti. Muimui fakataha ʻi he ongo tā, laine ʻe taha ʻi he taimi."
   },
   "level": "Tuʻunga",
   "levels": ["Faingofua", "Lotoloto", "Faingataʻa"],

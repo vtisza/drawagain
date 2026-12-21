@@ -13,7 +13,11 @@
     "peaks": "Buuraha dushooda",
     "hearts": "Laba qalbi",
     "circles": "Goobo",
-    "dots": "Isku xir dhibcaha"
+    "dots": "Isku xir dhibcaha",
+    "pictures": "Sawirro",
+    "animals": "Xayawaan",
+    "nature": "Dabiici",
+    "objects": "Alaab"
   },
   "tips": {
     "waves": "Labada hir isku mar ka raac geesaha ilaa bartamaha.",
@@ -21,7 +25,8 @@
     "peaks": "Labada saf ee buuraha ka raac geesaha ilaa bartamaha.",
     "hearts": "Raac labada qalbi adigoo ka bilaabaya godka sare.",
     "circles": "Ka bilow korka oo gudaha u dhaqaaq, kadibna dhammaystir labada goobood.",
-    "dots": "Labada gacmood ku xir dhibcaha isku xiga geesaha ilaa bartamaha."
+    "dots": "Labada gacmood ku xir dhibcaha isku xiga geesaha ilaa bartamaha.",
+    "pictures": "Ka bilow dhibcaha. Labada sawir isku mar raac, xariiq xariiq."
   },
   "level": "Heer",
   "levels": ["Fudud", "Dhexdhexaad", "Adag"],

@@ -17,7 +17,11 @@
     "peaks": "Isonga ry’imisozi",
     "hearts": "Imitima ibiri",
     "circles": "Inziga",
-    "dots": "Huza utudomo"
+    "dots": "Huza utudomo",
+    "pictures": "Amashusho",
+    "animals": "Ibikoko",
+    "nature": "Ivyaremwe",
+    "objects": "Ibintu"
   },
   "tips": {
     "waves": "Kurikira imipfunda yompi icarimwe uva ku mpande uja hagati.",
@@ -25,7 +29,8 @@
     "peaks": "Kurikira imirongo yompi y’imisozi uva ku mpande uja hagati.",
     "hearts": "Hera ku kinogo co hejuru ukurikire imitima yompi.",
     "circles": "Hera hejuru werekeza imbere uheze inziga zompi.",
-    "dots": "Huza utudomo twegeranye n’amaboko yompi uva ku mpande uja hagati."
+    "dots": "Huza utudomo twegeranye n’amaboko yompi uva ku mpande uja hagati.",
+    "pictures": "Tangurira ku tudomo. Kurikira amashusho yompi icarimwe, umurongo umwe umwe."
   },
   "level": "Urugero",
   "levels": ["Vyoroshe", "Hagati", "Bigoye"],

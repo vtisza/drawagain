@@ -19,7 +19,11 @@
     "peaks": "Urqu puntakuna",
     "hearts": "Iskay sunqu",
     "circles": "Muyu",
-    "dots": "Ch’ikukunata tinkuchiy"
+    "dots": "Ch’ikukunata tinkuchiy",
+    "pictures": "Siq’ikuna",
+    "animals": "Uywakuna",
+    "nature": "Pachamama",
+    "objects": "Imakuna"
   },
   "tips": {
     "waves": "Iskaynin q’inqukunata patamanta chawpiman kuska qatipay.",
@@ -27,7 +31,8 @@
     "peaks": "Iskay makiwan urqu puntakunata patamanta chawpiman qatipay.",
     "hearts": "Hanaq t’uqumanta qallarispa iskaynin sunquta muyurispa siq’iy.",
     "circles": "Hanaqmanta ukuman qallarispa iskaynin muyuta tukuy.",
-    "dots": "Iskay makiwan qaylla ch’ikukunata patamanta chawpiman tinkuchiy."
+    "dots": "Iskay makiwan qaylla ch’ikukunata patamanta chawpiman tinkuchiy.",
+    "pictures": "Ch’ikukunamanta qallariy. Iskaynin siq’ikunata kuska qatipay, sapa siq’ita."
   },
   "level": "Sasachasqa kay",
   "levels": ["Sasa mana kaq", "Chawpi", "Sasa"],

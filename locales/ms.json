@@ -13,7 +13,11 @@
     "peaks": "Puncak gunung",
     "hearts": "Hati simetri",
     "circles": "Bulatan",
-    "dots": "Sambung titik"
+    "dots": "Sambung titik",
+    "pictures": "Gambar",
+    "animals": "Haiwan",
+    "nature": "Alam semula jadi",
+    "objects": "Objek"
   },
   "tips": {
     "waves": "Ikuti kedua-dua ombak serentak dari titik luar ke tengah.",
@@ -21,7 +25,8 @@
     "peaks": "Ikuti kedua-dua barisan puncak dari tepi ke tengah.",
     "hearts": "Surih kedua-dua hati dari lekuk atas.",
     "circles": "Mulakan di atas ke arah dalam dan lengkapkan kedua-dua bulatan.",
-    "dots": "Sambung titik bersebelahan dengan kedua-dua tangan dari tepi ke tengah."
+    "dots": "Sambung titik bersebelahan dengan kedua-dua tangan dari tepi ke tengah.",
+    "pictures": "Mula dari titik. Ikuti kedua-dua gambar serentak, satu garisan pada satu masa."
   },
   "level": "Tahap",
   "levels": ["Pemula", "Pertengahan", "Lanjutan"],

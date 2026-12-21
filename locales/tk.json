@@ -19,7 +19,11 @@
     "peaks": "Depeler",
     "hearts": "Iki ýürek",
     "circles": "Töwerekler",
-    "dots": "Nokatlary birleşdiriň"
+    "dots": "Nokatlary birleşdiriň",
+    "pictures": "Suratlar",
+    "animals": "Haýwanlar",
+    "nature": "Tebigat",
+    "objects": "Zatlar"
   },
   "tips": {
     "waves": "Iki tolkun boýunça bir wagtda gyradan orta çekiň.",
@@ -27,7 +31,8 @@
     "peaks": "Iki eliňiz bilen depeler boýunça gyradan orta çekiň.",
     "hearts": "Ýokarky oýukdan başlap iki ýüregiň daşyny çyzyň.",
     "circles": "Ýokardan içe başlap iki töweregi tamamlaň.",
-    "dots": "Iki eliňiz bilen goňşy nokatlary gyradan orta birleşdiriň."
+    "dots": "Iki eliňiz bilen goňşy nokatlary gyradan orta birleşdiriň.",
+    "pictures": "Nokatlardan başlaň. Iki suraty bir wagtda, çyzyk-çyzyk çekiň."
   },
   "level": "Dereje",
   "levels": ["Aňsat", "Orta", "Kyn"],

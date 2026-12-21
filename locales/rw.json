@@ -19,7 +19,11 @@
     "peaks": "Impinga z’imisozi",
     "hearts": "Imitima ibiri",
     "circles": "Inziga",
-    "dots": "Huza utudomo"
+    "dots": "Huza utudomo",
+    "pictures": "Amashusho",
+    "animals": "Inyamaswa",
+    "nature": "Ibidukikije",
+    "objects": "Ibintu"
   },
   "tips": {
     "waves": "Kurikira imiraba yombi icyarimwe uva ku mpande ujya hagati.",
@@ -27,7 +31,8 @@
     "peaks": "Kurikira imirongo yombi y’imisozi uva ku mpande ujya hagati.",
     "hearts": "Hera ku mwobo wo hejuru ukurikire imitima yombi.",
     "circles": "Hera hejuru werekeza imbere urangize inziga zombi.",
-    "dots": "Huza utudomo twegeranye n’amaboko yombi uva ku mpande ujya hagati."
+    "dots": "Huza utudomo twegeranye n’amaboko yombi uva ku mpande ujya hagati.",
+    "pictures": "Tangirira ku tudomo. Kurikira amashusho yombi icyarimwe, umurongo umwe umwe."
   },
   "level": "Urwego",
   "levels": ["Byoroshye", "Hagati", "Bikomeye"],

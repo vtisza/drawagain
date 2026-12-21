@@ -24,7 +24,13 @@ Put the contents of this folder at the root of a public GitHub repository. Selec
 
 ## Contributing
 
-Fork the repository, use a topic branch and submit a pull request with your test results. Read [the design decision](ARCHITECTURE.md). Add exercise keys and generators in geometry.ts, card illustrations in main.tsx, names and short tips in each dictionary, and coverage in test.ts. Keep drawings inside the 100 by 120 coordinate area. Reproduce a workbook with the same seed, ordered categories, difficulty and page count. The generator cycles through categories, starting with the first selected. Check both paper formats with enlarged text.
+Fork the repository, use a topic branch and submit a pull request with your test results. Read [the design decision](ARCHITECTURE.md). Add exercise keys and generators in geometry.ts, card illustrations in main.tsx, names and short tips in each dictionary, and coverage in test.ts.
+
+### Pictures
+
+Picture exercises (animals, nature, objects) are hand-drawn outlines in `pictures.ts`. Each picture has three layers of SVG path data: the outline shown at every difficulty, then details added at intermediate and advanced. Start each stroke at the top or outer side, because the start dot goes there. Keep the beginner layer to one or two strokes and avoid tiny details. The tests reject very short strokes. Pictures are scaled to fit the left half of the page and mirrored for the right hand. To add a picture, append it to an existing group. No translation is needed, because pages show the group name and a shared tip. In a workbook, each group shuffles its pictures with the seed and shows every picture once before repeating. In the library, a group page lets you browse its pictures and print one.
+
+New kinds of task go in `exercises.ts`. Add a key to `kinds`, return the page paths from `sheetPaths`, and add a name and tip to every dictionary. Keep drawings inside the 100 by 120 coordinate area. Reproduce a workbook with the same seed, ordered categories, difficulty and page count. The generator cycles through categories, starting with the first selected. Check both paper formats with enlarged text.
 
 Copy `locales/en.json` to a new file in the same folder using a BCP 47 language tag, such as `locales/cy.json`. Translate all values, preserving keys and array order. Vite discovers these files automatically. Check that the local fonts support the script, verify PDF layout and test keyboard navigation. New writing systems may require additional fonts or text shaping.
 

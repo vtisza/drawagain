@@ -13,7 +13,11 @@
     "peaks": "Dintlha tša dithaba",
     "hearts": "Dipelo tše pedi",
     "circles": "Didiko",
-    "dots": "Kgokaganya marontho"
+    "dots": "Kgokaganya marontho",
+    "pictures": "Diswantšho",
+    "animals": "Diphoofolo",
+    "nature": "Tlhago",
+    "objects": "Dilo"
   },
   "tips": {
     "waves": "Latela maphoto ka bobedi ka nako e tee go tšwa mathokong go ya gare.",
@@ -21,7 +25,8 @@
     "peaks": "Latela methaladi ka bobedi ya dithaba go tšwa mathokong go ya gare.",
     "hearts": "Thoma mo lešobeng la ka godimo gomme o latele dipelo ka bobedi.",
     "circles": "Thoma godimo o lebile ka gare gomme o feleletše didiko ka bobedi.",
-    "dots": "Kgokaganya marontho a go bapelana ka diatla ka bobedi go tšwa mathokong go ya gare."
+    "dots": "Kgokaganya marontho a go bapelana ka diatla ka bobedi go tšwa mathokong go ya gare.",
+    "pictures": "Thoma go marontho. Latela diswantšho ka bobedi ka nako e tee, mothaladi o tee ka o tee."
   },
   "level": "Maemo",
   "levels": ["Bonolo", "Magareng", "Thata"],

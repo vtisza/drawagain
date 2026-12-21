@@ -13,7 +13,11 @@
     "peaks": "Nā piko mauna",
     "hearts": "Nā puʻuwai kūlike",
     "circles": "Nā pōʻai",
-    "dots": "Hoʻohui i nā kiko"
+    "dots": "Hoʻohui i nā kiko",
+    "pictures": "Nā kiʻi",
+    "animals": "Nā holoholona",
+    "nature": "Ke ao kūlohelohe",
+    "objects": "Nā mea"
   },
   "tips": {
     "waves": "E hahai pū i nā nalu ʻelua mai nā ʻaoʻao a i waena.",
@@ -21,7 +25,8 @@
     "peaks": "E hahai i nā lālani mauna ʻelua mai nā ʻaoʻao a i waena.",
     "hearts": "E hahai i nā puʻuwai ʻelua mai ka lua ma luna.",
     "circles": "E hoʻomaka ma luna i loko a hoʻopau i nā pōʻai ʻelua.",
-    "dots": "E hoʻohui i nā kiko kokoke me nā lima ʻelua mai nā ʻaoʻao a i waena."
+    "dots": "E hoʻohui i nā kiko kokoke me nā lima ʻelua mai nā ʻaoʻao a i waena.",
+    "pictures": "E hoʻomaka ma nā kiko. E hahai pū i nā kiʻi ʻelua, hoʻokahi laina i ka manawa."
   },
   "level": "Pae",
   "levels": ["Maʻalahi", "Waena", "Paʻakikī"],

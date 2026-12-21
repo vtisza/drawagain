@@ -17,7 +17,11 @@
     "peaks": "Iincopho zeentaba",
     "hearts": "Iintliziyo ezimbini",
     "circles": "Izangqa",
-    "dots": "Dibanisa amachaphaza"
+    "dots": "Dibanisa amachaphaza",
+    "pictures": "Imifanekiso",
+    "animals": "Izilwanyana",
+    "nature": "Indalo",
+    "objects": "Izinto"
   },
   "tips": {
     "waves": "Landela amaza omabini ngaxeshanye ukusuka emacaleni ukuya embindini.",
@@ -25,7 +29,8 @@
     "peaks": "Landela imiqolo yomibini yeencopho ukusuka emacaleni ukuya embindini.",
     "hearts": "Qala kwisifotho esiphezulu ulandele iintliziyo zombini.",
     "circles": "Qala phezulu uye ngaphakathi uze ugqibezele izangqa zozibini.",
-    "dots": "Dibanisa amachaphaza alandelelanayo ngezandla zozibini ukusuka emacaleni ukuya embindini."
+    "dots": "Dibanisa amachaphaza alandelelanayo ngezandla zozibini ukusuka emacaleni ukuya embindini.",
+    "pictures": "Qala kumachaphaza. Landela imifanekiso yomibini ngaxeshanye, umgca omnye ngexesha."
   },
   "level": "Inqanaba",
   "levels": ["Lula", "Phakathi", "Nzima"],

@@ -13,7 +13,11 @@
     "peaks": "Bergtoppen",
     "hearts": "Gespiegelde harten",
     "circles": "Cirkels",
-    "dots": "Stippen verbinden"
+    "dots": "Stippen verbinden",
+    "pictures": "Tekeningen",
+    "animals": "Dieren",
+    "nature": "Natuur",
+    "objects": "Voorwerpen"
   },
   "tips": {
     "waves": "Volg beide golven tegelijk van buiten naar het midden.",
@@ -21,7 +25,8 @@
     "peaks": "Volg beide berglijnen van buiten naar het midden.",
     "hearts": "Trek beide harten vanaf de inkeping bovenaan over.",
     "circles": "Begin bovenaan, ga naar binnen en maak beide cirkels rond.",
-    "dots": "Verbind de opeenvolgende stippen met beide handen van buiten naar het midden."
+    "dots": "Verbind de opeenvolgende stippen met beide handen van buiten naar het midden.",
+    "pictures": "Begin bij de stippen. Volg beide tekeningen tegelijk, lijn voor lijn."
   },
   "level": "Niveau",
   "levels": ["Beginner", "Gemiddeld", "Gevorderd"],

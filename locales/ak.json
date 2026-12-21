@@ -13,7 +13,11 @@
     "peaks": "Mmepɔw atifi",
     "hearts": "Akoma abien",
     "circles": "Nkuruwankuruwa",
-    "dots": "Ka nsensanee no bom"
+    "dots": "Ka nsensanee no bom",
+    "pictures": "Mfonini",
+    "animals": "Mmoa",
+    "nature": "Abɔde",
+    "objects": "Nneɛma"
   },
   "tips": {
     "waves": "Di asorɔkye abien no akyi bere koro mu fi ano kɔ mfinimfini.",
@@ -21,7 +25,8 @@
     "peaks": "Di mmepɔw abien no akyi fi ano kɔ mfinimfini.",
     "hearts": "Fi ɔtokuru a ɛwɔ soro no, na di akoma abien no ho.",
     "circles": "Fi soro ba mu na wie nkuruwankuruwa abien no.",
-    "dots": "Fa wo nsa abien no ka nsensanee a ɛbɛn ho no bom fi ano kɔ mfinimfini."
+    "dots": "Fa wo nsa abien no ka nsensanee a ɛbɛn ho no bom fi ano kɔ mfinimfini.",
+    "pictures": "Fi nsensanee no so hyɛ ase. Di mfonini abien no akyi bere koro mu, nsensan baako baako."
   },
   "level": "Ɔfã",
   "levels": ["Mmerɛw", "Mfinimfini", "Den"],

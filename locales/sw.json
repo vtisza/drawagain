@@ -13,7 +13,11 @@
     "peaks": "Vilele vya milima",
     "hearts": "Mioyo inayoakisana",
     "circles": "Duara",
-    "dots": "Unganisha nukta"
+    "dots": "Unganisha nukta",
+    "pictures": "Picha",
+    "animals": "Wanyama",
+    "nature": "Mazingira",
+    "objects": "Vitu"
   },
   "tips": {
     "waves": "Fuata mawimbi yote mawili kwa pamoja kutoka nukta za pembeni kuelekea katikati.",
@@ -21,7 +25,8 @@
     "peaks": "Fuata safu zote mbili za vilele kutoka pembeni kuelekea katikati.",
     "hearts": "Anzia kwenye bonyeo la juu na ufuate maumbo ya mioyo yote miwili.",
     "circles": "Anzia juu ukielekea ndani kisha ukamilishe duara zote mbili.",
-    "dots": "Unganisha nukta zinazofuatana kwa mikono yote miwili kutoka pembeni kuelekea katikati."
+    "dots": "Unganisha nukta zinazofuatana kwa mikono yote miwili kutoka pembeni kuelekea katikati.",
+    "pictures": "Anza kwenye nukta. Fuata picha zote mbili kwa pamoja, mstari mmoja kwa wakati."
   },
   "level": "Kiwango",
   "levels": ["Rahisi", "Wastani", "Kigumu"],

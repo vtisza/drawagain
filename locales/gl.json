@@ -13,7 +13,11 @@
     "peaks": "Cumios",
     "hearts": "Corazóns en espello",
     "circles": "Círculos",
-    "dots": "Une os puntos"
+    "dots": "Une os puntos",
+    "pictures": "Debuxos",
+    "animals": "Animais",
+    "nature": "Natureza",
+    "objects": "Obxectos"
   },
   "tips": {
     "waves": "Segue as dúas ondas á vez desde os puntos exteriores cara ao medio.",
@@ -21,7 +25,8 @@
     "peaks": "Segue as dúas liñas de cumios desde os extremos cara ao medio.",
     "hearts": "Repasa os dous corazóns desde a fenda superior.",
     "circles": "Comeza arriba cara a dentro e completa os dous círculos.",
-    "dots": "Une os puntos veciños coas dúas mans desde os extremos cara ao medio."
+    "dots": "Une os puntos veciños coas dúas mans desde os extremos cara ao medio.",
+    "pictures": "Comeza nos puntos. Repasa os dous debuxos á vez, liña a liña."
   },
   "level": "Dificultade",
   "levels": ["Inicial", "Intermedio", "Avanzado"],

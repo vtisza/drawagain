@@ -23,7 +23,11 @@
     "peaks": "Qullu patanaka",
     "hearts": "Pä chuyma",
     "circles": "Muyunaka",
-    "dots": "Ch’aqanaka mayachma"
+    "dots": "Ch’aqanaka mayachma",
+    "pictures": "Jamuqanaka",
+    "animals": "Uywanaka",
+    "nature": "Pacha",
+    "objects": "Yänaka"
   },
   "tips": {
     "waves": "Panpachani siqinak thiyat taypir mä pachan arkma.",
@@ -31,7 +35,8 @@
     "peaks": "Pä amparampi qullu patanak thiyat taypir arkma.",
     "hearts": "Alay p’iyat qalltasaxa pä chuyma muyuntma.",
     "circles": "Alayat manqhar qalltasaxa pä muyu tukuyma.",
-    "dots": "Pä amparampi jak’ankir ch’aqanaka thiyat taypir mayachma."
+    "dots": "Pä amparampi jak’ankir ch’aqanaka thiyat taypir mayachma.",
+    "pictures": "Ch’aqanakat qalltma. Pä jamuqa mä pachan arkma, mä siqi mä siqi."
   },
   "level": "Ch’ama",
   "levels": ["Jasa", "Taypi", "Ch’ama"],

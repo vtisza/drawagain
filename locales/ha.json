@@ -19,7 +19,11 @@
     "peaks": "Kololuwar duwatsu",
     "hearts": "Zukata biyu",
     "circles": "Da’irori",
-    "dots": "Haɗa ɗigo"
+    "dots": "Haɗa ɗigo",
+    "pictures": "Hotuna",
+    "animals": "Dabbobi",
+    "nature": "Halitta",
+    "objects": "Abubuwa"
   },
   "tips": {
     "waves": "Bi raƙuman biyun lokaci guda daga ɗigon waje zuwa tsakiya.",
@@ -27,7 +31,8 @@
     "peaks": "Bi jerin kololuwa biyu daga gefe zuwa tsakiya.",
     "hearts": "Bi siffofin zukata biyun daga gurbin saman kowace zuciya.",
     "circles": "Fara daga sama zuwa ciki sannan a kammala da’irorin biyu.",
-    "dots": "Haɗa ɗigon da ke kusa da juna da hannaye biyu daga gefe zuwa tsakiya."
+    "dots": "Haɗa ɗigon da ke kusa da juna da hannaye biyu daga gefe zuwa tsakiya.",
+    "pictures": "Fara daga ɗigon. Bi hotunan biyu lokaci guda, layi ɗaya bayan ɗaya."
   },
   "level": "Matsayi",
   "levels": ["Mai sauƙi", "Matsakaici", "Mai wuya"],

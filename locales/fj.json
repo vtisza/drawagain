@@ -19,7 +19,11 @@
     "peaks": "Delana",
     "hearts": "Yate veibasai",
     "circles": "Mokimokiti",
-    "dots": "Semata na digo"
+    "dots": "Semata na digo",
+    "pictures": "Ivakatakilakila",
+    "animals": "Manumanu",
+    "nature": "Veibulibuli",
+    "objects": "Iyaya"
   },
   "tips": {
     "waves": "Muria vata na biau ruarua mai na tutu ki lomadonu.",
@@ -27,7 +31,8 @@
     "peaks": "Muria na iyatu delana ruarua mai na tutu ki lomadonu.",
     "hearts": "Muria na yate ruarua mai na qara e cake.",
     "circles": "Tekivu mai cake ki loma ka vakaotia na mokimokiti ruarua.",
-    "dots": "Semata na digo veitaravi ena liga ruarua mai na tutu ki lomadonu."
+    "dots": "Semata na digo veitaravi ena liga ruarua mai na tutu ki lomadonu.",
+    "pictures": "Tekivu ena digo. Muria vata na ivakatakilakila ruarua, e dua na laini ena dua na gauna."
   },
   "level": "iVakatagedegede",
   "levels": ["Rawarawa", "Veimama", "Dredre"],

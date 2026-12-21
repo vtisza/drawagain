@@ -13,7 +13,11 @@
     "peaks": "Orí òkè",
     "hearts": "Ọkàn méjì",
     "circles": "Àwọn àyíká",
-    "dots": "So àwọn àmì pọ̀"
+    "dots": "So àwọn àmì pọ̀",
+    "pictures": "Àwòrán",
+    "animals": "Ẹranko",
+    "nature": "Àdáyébá",
+    "objects": "Nǹkan"
   },
   "tips": {
     "waves": "Tẹ̀ lé ìgbì méjèèjì lẹ́ẹ̀kan náà láti ẹ̀gbẹ́ sí àárín.",
@@ -21,7 +25,8 @@
     "peaks": "Tẹ̀ lé àwọn òkè ní ìlà méjèèjì láti ẹ̀gbẹ́ sí àárín.",
     "hearts": "Bẹ̀rẹ̀ ní kòtò òkè kí o sì tẹ̀ lé àwòrán ọkàn méjèèjì.",
     "circles": "Bẹ̀rẹ̀ lókè sí inú kí o sì parí àyíká méjèèjì.",
-    "dots": "Fi ọwọ́ méjèèjì so àwọn àmì tó sún mọ́ra pọ̀ láti ẹ̀gbẹ́ sí àárín."
+    "dots": "Fi ọwọ́ méjèèjì so àwọn àmì tó sún mọ́ra pọ̀ láti ẹ̀gbẹ́ sí àárín.",
+    "pictures": "Bẹ̀rẹ̀ láti àwọn àmì. Tẹ̀ lé àwòrán méjèèjì lẹ́ẹ̀kan náà, ìlà kan ní àkókò kan."
   },
   "level": "Ìpele",
   "levels": ["Rọrùn", "Àárín", "Líle"],

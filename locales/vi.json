@@ -13,7 +13,11 @@
     "peaks": "Đỉnh núi",
     "hearts": "Trái tim đối xứng",
     "circles": "Đường tròn",
-    "dots": "Nối các điểm"
+    "dots": "Nối các điểm",
+    "pictures": "Hình vẽ",
+    "animals": "Động vật",
+    "nature": "Thiên nhiên",
+    "objects": "Đồ vật"
   },
   "tips": {
     "waves": "Tô theo hai đường sóng cùng lúc từ hai điểm ngoài vào giữa.",
@@ -21,7 +25,8 @@
     "peaks": "Tô theo hai dãy núi từ hai bên vào giữa.",
     "hearts": "Tô theo hai trái tim từ chỗ lõm phía trên.",
     "circles": "Bắt đầu từ trên, đi hướng vào trong rồi hoàn thành cả hai đường tròn.",
-    "dots": "Dùng hai tay nối các điểm liền kề từ hai bên vào giữa."
+    "dots": "Dùng hai tay nối các điểm liền kề từ hai bên vào giữa.",
+    "pictures": "Bắt đầu từ các điểm. Tô theo hai hình cùng lúc, từng nét một."
   },
   "level": "Độ khó",
   "levels": ["Cơ bản", "Trung bình", "Nâng cao"],

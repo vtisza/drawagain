@@ -13,7 +13,11 @@
     "peaks": "Vârfuri",
     "hearts": "Inimi în oglindă",
     "circles": "Cercuri",
-    "dots": "Unește punctele"
+    "dots": "Unește punctele",
+    "pictures": "Imagini",
+    "animals": "Animale",
+    "nature": "Natură",
+    "objects": "Obiecte"
   },
   "tips": {
     "waves": "Urmează ambele valuri simultan de la margini spre mijloc.",
@@ -21,7 +25,8 @@
     "peaks": "Urmează ambele șiruri de vârfuri de la margini spre mijloc.",
     "hearts": "Conturează ambele inimi pornind din adâncitura de sus.",
     "circles": "Pornește de sus spre interior și închide ambele cercuri.",
-    "dots": "Unește punctele vecine cu ambele mâini de la margini spre mijloc."
+    "dots": "Unește punctele vecine cu ambele mâini de la margini spre mijloc.",
+    "pictures": "Începe de la puncte. Urmează ambele imagini simultan, linie cu linie."
   },
   "level": "Dificultate",
   "levels": ["Începător", "Mediu", "Avansat"],

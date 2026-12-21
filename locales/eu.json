@@ -19,7 +19,11 @@
     "peaks": "Mendi-gailurrak",
     "hearts": "Bihotz simetrikoak",
     "circles": "Zirkuluak",
-    "dots": "Lotu puntuak"
+    "dots": "Lotu puntuak",
+    "pictures": "Irudiak",
+    "animals": "Animaliak",
+    "nature": "Natura",
+    "objects": "Objektuak"
   },
   "tips": {
     "waves": "Jarraitu bi olatuei batera kanpoko puntuetatik erdirantz.",
@@ -27,7 +31,8 @@
     "peaks": "Jarraitu bi gailur-ilarei alboetatik erdirantz bi eskuekin.",
     "hearts": "Hasi goiko koskan eta marraztu bi bihotzen ertzak batera.",
     "circles": "Hasi goitik barrurantz eta osatu bi zirkuluak.",
-    "dots": "Lotu ondoko puntuak bi eskuekin ertzetatik erdirantz."
+    "dots": "Lotu ondoko puntuak bi eskuekin ertzetatik erdirantz.",
+    "pictures": "Hasi puntuetatik. Jarraitu bi irudiei batera, marraz marra."
   },
   "level": "Zailtasuna",
   "levels": ["Erraza", "Ertaina", "Zaila"],

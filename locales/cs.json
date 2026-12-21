@@ -13,7 +13,11 @@
     "peaks": "Vrcholy",
     "hearts": "Zrcadlová srdce",
     "circles": "Kružnice",
-    "dots": "Spojte body"
+    "dots": "Spojte body",
+    "pictures": "Obrázky",
+    "animals": "Zvířata",
+    "nature": "Příroda",
+    "objects": "Předměty"
   },
   "tips": {
     "waves": "Sledujte obě vlny současně od okrajů ke středu.",
@@ -21,7 +25,8 @@
     "peaks": "Sledujte obě řady vrcholů od okrajů ke středu.",
     "hearts": "Obtáhněte obě srdce od horního zářezu.",
     "circles": "Začněte nahoře směrem dovnitř a obtáhněte obě kružnice.",
-    "dots": "Spojte sousední body oběma rukama od okrajů ke středu."
+    "dots": "Spojte sousední body oběma rukama od okrajů ke středu.",
+    "pictures": "Začněte u bodů. Obtahujte oba obrázky současně, čáru po čáře."
   },
   "level": "Obtížnost",
   "levels": ["Lehká", "Střední", "Pokročilá"],

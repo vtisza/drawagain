@@ -273,6 +273,9 @@ h2 {
   background: #ece6fa;
   color: #704ea0;
 }
+.group-title {
+  margin-top: 48px;
+}
 .tile span {
   display: flex;
   justify-content: space-between;

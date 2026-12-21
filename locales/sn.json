@@ -13,7 +13,11 @@
     "peaks": "Misoro yemakomo",
     "hearts": "Mwoyo miviri",
     "circles": "Madenderedzwa",
-    "dots": "Batanidza madonhwe"
+    "dots": "Batanidza madonhwe",
+    "pictures": "Mifananidzo",
+    "animals": "Mhuka",
+    "nature": "Zvisikwa",
+    "objects": "Zvinhu"
   },
   "tips": {
     "waves": "Tevera masaisai ose ari maviri pamwe chete kubva kumativi kusvika pakati.",
@@ -21,7 +25,8 @@
     "peaks": "Tevera mitsara miviri yemakomo kubva kumativi kusvika pakati.",
     "hearts": "Tanga pakadzika nechepamusoro utevere mwoyo miviri.",
     "circles": "Tanga kumusoro uchienda mukati wopedzisa madenderedzwa ose ari maviri.",
-    "dots": "Batanidza madonhwe ari pedyo nemaoko ose kubva kumativi kusvika pakati."
+    "dots": "Batanidza madonhwe ari pedyo nemaoko ose kubva kumativi kusvika pakati.",
+    "pictures": "Tangira pamadonhwe. Tevera mifananidzo miviri pamwe chete, mutsetse mumwe panguva."
   },
   "level": "Danho",
   "levels": ["Nyore", "Pakati", "Zvakaoma"],

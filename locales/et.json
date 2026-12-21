@@ -13,7 +13,11 @@
     "peaks": "Mäetipud",
     "hearts": "Peegelpildis südamed",
     "circles": "Ringid",
-    "dots": "Ühenda punktid"
+    "dots": "Ühenda punktid",
+    "pictures": "Pildid",
+    "animals": "Loomad",
+    "nature": "Loodus",
+    "objects": "Esemed"
   },
   "tips": {
     "waves": "Järgi mõlemat lainet korraga servadest keskele.",
@@ -21,7 +25,8 @@
     "peaks": "Järgi mõlemat mäetippude rida servadest keskele.",
     "hearts": "Joonista mõlemad südamed üle, alustades ülemisest sälgust.",
     "circles": "Alusta ülalt, liigu sissepoole ja lõpeta mõlemad ringid.",
-    "dots": "Ühenda kõrvuti punktid mõlema käega servadest keskele."
+    "dots": "Ühenda kõrvuti punktid mõlema käega servadest keskele.",
+    "pictures": "Alusta punktidest. Järgi mõlemat pilti korraga, joon joone haaval."
   },
   "level": "Raskusaste",
   "levels": ["Algaja", "Keskmine", "Edasijõudnu"],

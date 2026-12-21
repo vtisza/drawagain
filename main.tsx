@@ -12,7 +12,20 @@ import {
   ChevronLeft,
   ChevronRight,
 } from "lucide-react";
-import { families, generate, type Family } from "./geometry.ts";
+import type { Family } from "./geometry.ts";
+import {
+  families,
+  groups,
+  kinds,
+  isGroup,
+  isKind,
+  gallery,
+  plan,
+  sheetPaths,
+  tipKey,
+  type Kind,
+} from "./exercises.ts";
+import { pictureIds, findPicture, fitPicture, type Group } from "./pictures.ts";
 import { languages, translation } from "./translations";
 import "@fontsource/dm-sans/400.css";
 import "@fontsource/dm-sans/600.css";
@@ -211,6 +224,44 @@ function Tile({ kind, title }: { kind: Family; title: string }) {
     </a>
   );
 }
+const groupColors: Record<Group, string> = {
+  animals: "c1",
+  nature: "c0",
+  objects: "c2",
+};
+function GroupTile({ group, title }: { group: Group; title: string }) {
+  return (
+    <a href={"#library/" + group} className={"tile " + groupColors[group]}>
+      <svg viewBox="0 0 246 105" aria-hidden="true">
+        {pictureIds(group)
+          .slice(0, 3)
+          .flatMap((id, n) =>
+            fitPicture(findPicture(id), 0, {
+              x: 8 + n * 80,
+              y: 4,
+              w: 70,
+              h: 97,
+            }),
+          )
+          .map((line, j) => (
+            <polyline
+              key={j}
+              points={line.join(" ")}
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="3"
+              strokeDasharray="6 7"
+              strokeLinecap="round"
+            />
+          ))}
+      </svg>
+      <span>
+        {title}
+        <ArrowRight size={21} />
+      </span>
+    </a>
+  );
+}
 function App() {
   const [requested, setLang] = useState(initialLanguage),
     [current, setCurrent] = useState<Awaited<ReturnType<typeof translation>>>(),
@@ -239,14 +290,15 @@ function App() {
   }, [requested, attempt]);
   const [path, id] = hash.slice(1).split("/");
   const page = Math.max(0, routes.indexOf(path)),
-    single = page === 2 && families.includes(id as Family);
+    single = page === 2 && isKind(id),
+    browsing = single && isGroup(id);
   const [level, L] = useState(0),
     [seed, S] = useState("42"),
-    [count, C] = useState("6"),
+    [count, C] = useState("9"),
     [letter, P] = useState(false),
     [large, A] = useState(false),
     [bold, B] = useState(false),
-    [selected, F] = useState<Family[]>([...families]),
+    [selected, F] = useState<Kind[]>([...kinds]),
     [i, I] = useState(0),
     [busy, D] = useState(false),
     [error, E] = useState(false);
@@ -283,14 +335,12 @@ function App() {
   const { lang, t } = current;
   const loading = lang !== requested;
   const pages = single
-    ? [id as Family]
-    : selected.length
-      ? Array.from(
-          { length: Math.min(40, +count || 0) },
-          (_, j) => selected[j % selected.length],
-        )
-      : [];
-  const kind = pages[i];
+    ? isGroup(id)
+      ? gallery(id)
+      : [{ kind: id as Kind }]
+    : plan(selected, Math.min(40, +count || 0), +seed);
+  const sheet = pages[i],
+    kind = sheet?.kind;
   async function save() {
     if (!kind || loading || busy) return;
     D(true);
@@ -305,7 +355,7 @@ function App() {
         binary += String.fromCharCode(...bytes.slice(j, j + 8192));
       workbook(
         t,
-        pages,
+        single ? [sheet] : pages,
         level,
         +seed,
         letter,
@@ -314,7 +364,13 @@ function App() {
         single,
         btoa(binary),
         await printScript(lang, t),
-      ).save("Draw-Again-" + lang + "-" + seed + ".pdf");
+      ).save(
+        "Draw-Again-" +
+          lang +
+          "-" +
+          (single && sheet.picture ? sheet.picture : seed) +
+          ".pdf",
+      );
     } catch (e) {
       console.error(e);
       E(true);
@@ -322,12 +378,38 @@ function App() {
       D(false);
     }
   }
-  const cards = (
+  const cards = (list: readonly Kind[]) => (
     <div className="tiles">
-      {families.slice(0, page ? 6 : 4).map((k) => (
-        <Tile key={k} kind={k} title={t.names[k]} />
-      ))}
+      {list.map((k) =>
+        isGroup(k) ? (
+          <GroupTile key={k} group={k} title={t.names[k]} />
+        ) : (
+          <Tile key={k} kind={k} title={t.names[k]} />
+        ),
+      )}
     </div>
+  );
+  const choices = (list: readonly Kind[], legend: string) => (
+    <fieldset>
+      <legend>{legend}</legend>
+      {list.map((k) => (
+        <label key={k}>
+          <input
+            type="checkbox"
+            checked={selected.includes(k)}
+            onChange={() => {
+              I(0);
+              F(
+                selected.includes(k)
+                  ? selected.filter((v) => v !== k)
+                  : [...selected, k],
+              );
+            }}
+          />
+          {t.names[k]}
+        </label>
+      ))}
+    </fieldset>
   );
   const langControl = (
     <select
@@ -426,7 +508,7 @@ function App() {
                     {t.all} <ArrowRight size={20} />
                   </a>
                 </div>
-                {cards}
+                {cards(["waves", "spirals", "animals", "nature"])}
               </div>
             </section>
           </>
@@ -442,7 +524,9 @@ function App() {
             {page === 2 && !single ? (
               <>
                 <p>{t.single}</p>
-                {cards}
+                {cards(families)}
+                <h2 className="group-title">{t.names.pictures}</h2>
+                {cards(groups)}
               </>
             ) : page < 3 ? (
               <div className="builder">
@@ -468,26 +552,8 @@ function App() {
                   </label>
                   {!single && (
                     <>
-                      <fieldset>
-                        <legend>{t.categories}</legend>
-                        {families.map((k) => (
-                          <label key={k}>
-                            <input
-                              type="checkbox"
-                              checked={selected.includes(k)}
-                              onChange={() => {
-                                I(0);
-                                F(
-                                  selected.includes(k)
-                                    ? selected.filter((v) => v !== k)
-                                    : [...selected, k],
-                                );
-                              }}
-                            />
-                            {t.names[k]}
-                          </label>
-                        ))}
-                      </fieldset>
+                      {choices(families, t.categories)}
+                      {choices(groups, t.names.pictures)}
                       {!selected.length && <p role="alert">{t.choose}</p>}
                       <label>
                         {t.count}
@@ -515,17 +581,19 @@ function App() {
                       <option value="1">US Letter</option>
                     </select>
                   </label>
-                  <label>
-                    {t.seed}
-                    <input
-                      type="number"
-                      min="0"
-                      max="999999"
-                      required
-                      value={seed}
-                      onChange={(e) => S(e.target.value)}
-                    />
-                  </label>
+                  {!browsing && (
+                    <label>
+                      {t.seed}
+                      <input
+                        type="number"
+                        min="0"
+                        max="999999"
+                        required
+                        value={seed}
+                        onChange={(e) => S(e.target.value)}
+                      />
+                    </label>
+                  )}
                   <label>
                     <input
                       type="checkbox"
@@ -555,7 +623,7 @@ function App() {
                   <section className="preview">
                     <div className="row">
                       <strong>{t.preview}</strong>
-                      {!single && (
+                      {pages.length > 1 && (
                         <div className="pager">
                           <button
                             aria-label={t.prev}
@@ -578,14 +646,14 @@ function App() {
                     <article aria-live="polite">
                       <h2>{t.names[kind]}</h2>
                       <p style={{ fontSize: large ? "1.25em" : "1em" }}>
-                        {t.tips[kind]}
+                        {t.tips[tipKey(kind)]}
                       </p>
                       <svg
                         role="img"
                         aria-label={t.names[kind]}
                         viewBox="0 0 100 120"
                       >
-                        {generate(kind, level, +seed + i).map((line, j) => (
+                        {sheetPaths(sheet, level, +seed + i).map((line, j) => (
                           <g key={j}>
                             {kind !== "dots" && (
                               <polyline

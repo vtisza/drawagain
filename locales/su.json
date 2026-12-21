@@ -13,7 +13,11 @@
     "peaks": "Puncak gunung",
     "hearts": "Haté simétris",
     "circles": "Bunderan",
-    "dots": "Sambungkeun titik"
+    "dots": "Sambungkeun titik",
+    "pictures": "Gambar",
+    "animals": "Sato",
+    "nature": "Alam",
+    "objects": "Barang"
   },
   "tips": {
     "waves": "Turutan dua ombak babarengan ti sisi ka tengah.",
@@ -21,7 +25,8 @@
     "peaks": "Turutan dua jajaran puncak ti sisi ka tengah.",
     "hearts": "Turutan dua gambar haté ti legok luhur.",
     "circles": "Mimitian ti luhur ka jero tuluy lengkepan dua bunderan.",
-    "dots": "Sambungkeun titik nu padeukeut ku dua leungeun ti sisi ka tengah."
+    "dots": "Sambungkeun titik nu padeukeut ku dua leungeun ti sisi ka tengah.",
+    "pictures": "Mimitian ti titik. Turutan dua gambar babarengan, hiji-hiji garis."
   },
   "level": "Tingkat",
   "levels": ["Gampang", "Sedeng", "Hésé"],

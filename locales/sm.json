@@ -19,7 +19,11 @@
     "peaks": "Tumutumu mauga",
     "hearts": "Fatu faafeagai",
     "circles": "Liʻo",
-    "dots": "Sosoo togitogi"
+    "dots": "Sosoo togitogi",
+    "pictures": "Ata",
+    "animals": "Manu",
+    "nature": "Natura",
+    "objects": "Mea"
   },
   "tips": {
     "waves": "Mulimuli faatasi i galu e lua mai pito i le ogatotonu.",
@@ -27,7 +31,8 @@
     "peaks": "Mulimuli i laina mauga e lua mai pito i le ogatotonu.",
     "hearts": "Tusi faataamilo fatu e lua mai le vaega omo i luga.",
     "circles": "Amata i luga agaʻi i totonu ma faauma liʻo e lua.",
-    "dots": "Sosoo togitogi felataʻi i lima uma mai pito i le ogatotonu."
+    "dots": "Sosoo togitogi felataʻi i lima uma mai pito i le ogatotonu.",
+    "pictures": "Amata i togitogi. Mulimuli faatasi i ata e lua, tasi le laina i le taimi."
   },
   "level": "Tulaga",
   "levels": ["Faigofie", "Feololo", "Faigatā"],

@@ -13,7 +13,11 @@
     "peaks": "Szczyty",
     "hearts": "Lustrzane serca",
     "circles": "Okręgi",
-    "dots": "Połącz kropki"
+    "dots": "Połącz kropki",
+    "pictures": "Obrazki",
+    "animals": "Zwierzęta",
+    "nature": "Przyroda",
+    "objects": "Przedmioty"
   },
   "tips": {
     "waves": "Prowadź obie ręce po falach od brzegów do środka.",
@@ -21,7 +25,8 @@
     "peaks": "Podążaj po obu liniach szczytów od brzegów do środka.",
     "hearts": "Obrysuj oba serca od górnego wgłębienia.",
     "circles": "Zacznij u góry, rusz do wewnątrz i obrysuj oba okręgi.",
-    "dots": "Połącz kolejne kropki obiema rękami od brzegów do środka."
+    "dots": "Połącz kolejne kropki obiema rękami od brzegów do środka.",
+    "pictures": "Zacznij od kropek. Obrysuj oba obrazki jednocześnie, linia po linii."
   },
   "level": "Poziom",
   "levels": ["Łatwy", "Średni", "Zaawansowany"],
