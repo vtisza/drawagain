@@ -63,5 +63,10 @@
   "single": "Digitaka e dua na vakatovotovo mo raica ka lavetaka.",
   "choose": "Digitaka e dua se sivia na mataqali vakatovotovo.",
   "close": "Lesu ki na vakatovotovo",
-  "hands": "Liga mawi e na yasana mawi, liga matau e na yasana matau."
+  "hands": "Liga mawi e na yasana mawi, liga matau e na yasana matau.",
+  "consentTitle": "Vukei keimami me vakavinakataki Draw Again",
+  "consentText": "E rawa li ni keimami vakayagataka na cookies ni Google Analytics me raici na vosa kei na vakatovotovo era vakayagataka na tamata?",
+  "accept": "Vakatara",
+  "decline": "Sega, vinaka",
+  "cookies": "Ituvatuva ni cookie"
 }

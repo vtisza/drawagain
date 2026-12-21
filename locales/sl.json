@@ -57,5 +57,10 @@
   "single": "Izberi vajo za ogled in prenos lista.",
   "choose": "Izberi vsaj eno vrsto vaj.",
   "close": "Nazaj na vaje",
-  "hands": "Leva roka na levi strani, desna roka na desni strani."
+  "hands": "Leva roka na levi strani, desna roka na desni strani.",
+  "consentTitle": "Pomagaj nam izboljšati Draw Again",
+  "consentText": "Ali lahko uporabljamo piškotke Google Analytics, da vidimo, katere jezike in vaje ljudje uporabljajo?",
+  "accept": "Dovoli",
+  "decline": "Ne, hvala",
+  "cookies": "Nastavitve piškotkov"
 }

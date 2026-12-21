@@ -57,5 +57,10 @@
   "single": "Khetha isivivinyo ukuze ubuke futhi ulande ikhasi.",
   "choose": "Khetha okungenani uhlobo olulodwa.",
   "close": "Buyela ezivivinyweni",
-  "hands": "Isandla sobunxele ohlangothini lwesobunxele, esokudla ohlangothini lwesokudla."
+  "hands": "Isandla sobunxele ohlangothini lwesobunxele, esokudla ohlangothini lwesokudla.",
+  "consentTitle": "Sisize senze ngcono iDraw Again",
+  "consentText": "Singasebenzisa amakhukhi e-Google Analytics ukuze sibone ukuthi yiziphi izilimi nezivivinyo abantu abazisebenzisayo?",
+  "accept": "Vumela",
+  "decline": "Cha, ngiyabonga",
+  "cookies": "Izilungiselelo zamakhukhi"
 }

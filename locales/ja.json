@@ -57,5 +57,10 @@
   "single": "練習を選ぶと、1枚ずつ確認してダウンロードできます。",
   "choose": "練習を1種類以上選んでください。",
   "close": "練習一覧に戻る",
-  "hands": "左手は左側、右手は右側。"
+  "hands": "左手は左側、右手は右側。",
+  "consentTitle": "Draw Again の改善にご協力ください",
+  "consentText": "どの言語や練習が使われているかを知るために、Google Analytics の Cookie を使ってもよろしいですか？",
+  "accept": "許可する",
+  "decline": "許可しない",
+  "cookies": "Cookie の設定"
 }

@@ -57,5 +57,10 @@
   "single": "選取練習，預覽並下載單頁。",
   "choose": "請至少選一種練習。",
   "close": "返回練習庫",
-  "hands": "左手在左邊，右手在右邊。"
+  "hands": "左手在左邊，右手在右邊。",
+  "consentTitle": "協助我們改善 Draw Again",
+  "consentText": "我們可以使用 Google Analytics Cookie，了解大家使用哪些語言和練習嗎？",
+  "accept": "允許",
+  "decline": "不用了，謝謝",
+  "cookies": "Cookie 設定"
 }

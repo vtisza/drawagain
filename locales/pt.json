@@ -57,5 +57,10 @@
   "single": "Escolha um exercício para ver e descarregar a ficha.",
   "choose": "Escolha pelo menos um tipo de exercício.",
   "close": "Voltar aos exercícios",
-  "hands": "Mão esquerda do lado esquerdo, mão direita do lado direito."
+  "hands": "Mão esquerda do lado esquerdo, mão direita do lado direito.",
+  "consentTitle": "Ajude-nos a melhorar o Draw Again",
+  "consentText": "Podemos usar cookies do Google Analytics para ver que idiomas e exercícios são usados?",
+  "accept": "Permitir",
+  "decline": "Não, obrigado",
+  "cookies": "Definições de cookies"
 }

@@ -57,5 +57,10 @@
   "single": "Chwazi yon egzèsis pou wè epi telechaje fèy la.",
   "choose": "Chwazi omwen yon kalite egzèsis.",
   "close": "Retounen nan egzèsis yo",
-  "hands": "Men gòch sou bò gòch, men dwat sou bò dwat."
+  "hands": "Men gòch sou bò gòch, men dwat sou bò dwat.",
+  "consentTitle": "Ede nou amelyore Draw Again",
+  "consentText": "Èske nou ka itilize cookies Google Analytics pou nou wè ki lang ak ki egzèsis moun itilize?",
+  "accept": "Pèmèt",
+  "decline": "Non, mèsi",
+  "cookies": "Paramèt cookies"
 }

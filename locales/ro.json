@@ -57,5 +57,10 @@
   "single": "Alege un exercițiu pentru a vedea și descărca fișa.",
   "choose": "Alege cel puțin un tip de exercițiu.",
   "close": "Înapoi la exerciții",
-  "hands": "Mâna stângă pe partea stângă, mâna dreaptă pe partea dreaptă."
+  "hands": "Mâna stângă pe partea stângă, mâna dreaptă pe partea dreaptă.",
+  "consentTitle": "Ajută-ne să îmbunătățim Draw Again",
+  "consentText": "Putem folosi cookie-uri Google Analytics ca să vedem ce limbi și exerciții sunt folosite?",
+  "accept": "Permite",
+  "decline": "Nu, mulțumesc",
+  "cookies": "Setări cookie-uri"
 }

@@ -63,5 +63,10 @@
   "single": "Zaɓi atisaye don dubawa da sauke shafi.",
   "choose": "Zaɓi aƙalla nau’in atisaye ɗaya.",
   "close": "Koma ga atisaye",
-  "hands": "Hannun hagu a gefen hagu, hannun dama a gefen dama."
+  "hands": "Hannun hagu a gefen hagu, hannun dama a gefen dama.",
+  "consentTitle": "Taimaka mana mu inganta Draw Again",
+  "consentText": "Za mu iya amfani da kukis na Google Analytics don ganin waɗanne harsuna da atisaye mutane ke amfani da su?",
+  "accept": "Amince",
+  "decline": "A’a, na gode",
+  "cookies": "Saitunan kukis"
 }

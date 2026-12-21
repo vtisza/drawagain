@@ -57,5 +57,10 @@
   "single": "Kies ’n oefening om die vel te sien en af te laai.",
   "choose": "Kies minstens een soort oefening.",
   "close": "Terug na oefeninge",
-  "hands": "Linkerhand aan die linkerkant, regterhand aan die regterkant."
+  "hands": "Linkerhand aan die linkerkant, regterhand aan die regterkant.",
+  "consentTitle": "Help ons om Draw Again te verbeter",
+  "consentText": "Mag ons Google Analytics-koekies gebruik om te sien watter tale en oefeninge mense gebruik?",
+  "accept": "Laat toe",
+  "decline": "Nee dankie",
+  "cookies": "Koekie-instellings"
 }

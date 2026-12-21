@@ -61,5 +61,10 @@
   "single": "Khetha umthambo ukuze ubone uze ukhuphele iphepha.",
   "choose": "Khetha ubuncinane uhlobo olunye.",
   "close": "Buyela kwimithambo",
-  "hands": "Isandla sasekhohlo kwicala lasekhohlo, esasekunene kwicala lasekunene."
+  "hands": "Isandla sasekhohlo kwicala lasekhohlo, esasekunene kwicala lasekunene.",
+  "consentTitle": "Sincede siphucule iDraw Again",
+  "consentText": "Ngaba singasebenzisa iicookies zeGoogle Analytics ukuze sibone ukuba zeziphi iilwimi nemithambo esetyenziswa ngabantu?",
+  "accept": "Vumela",
+  "decline": "Hayi, enkosi",
+  "cookies": "Iisetingi zeecookies"
 }

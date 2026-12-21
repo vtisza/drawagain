@@ -57,5 +57,10 @@
   "single": "Choisissez un exercice pour voir et télécharger sa fiche.",
   "choose": "Choisissez au moins un type d’exercice.",
   "close": "Retour aux exercices",
-  "hands": "Main gauche du côté gauche, main droite du côté droit."
+  "hands": "Main gauche du côté gauche, main droite du côté droit.",
+  "consentTitle": "Aidez-nous à améliorer Draw Again",
+  "consentText": "Pouvons-nous utiliser des cookies Google Analytics pour voir quelles langues et quels exercices sont utilisés ?",
+  "accept": "Autoriser",
+  "decline": "Non merci",
+  "cookies": "Paramètres des cookies"
 }

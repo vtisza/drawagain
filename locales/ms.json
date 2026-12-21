@@ -57,5 +57,10 @@
   "single": "Pilih latihan untuk melihat dan memuat turun helaian.",
   "choose": "Pilih sekurang-kurangnya satu jenis latihan.",
   "close": "Kembali ke latihan",
-  "hands": "Tangan kiri di sebelah kiri, tangan kanan di sebelah kanan."
+  "hands": "Tangan kiri di sebelah kiri, tangan kanan di sebelah kanan.",
+  "consentTitle": "Bantu kami menambah baik Draw Again",
+  "consentText": "Bolehkah kami menggunakan kuki Google Analytics untuk melihat bahasa dan latihan yang digunakan orang?",
+  "accept": "Benarkan",
+  "decline": "Tidak, terima kasih",
+  "cookies": "Tetapan kuki"
 }

@@ -63,5 +63,10 @@
   "single": "Sahypany görmek we almak üçin maşk saýlaň.",
   "choose": "Iň az bir görnüş saýlaň.",
   "close": "Yza dolan",
-  "hands": "Çep el çep tarapda, sag el sag tarapda."
+  "hands": "Çep el çep tarapda, sag el sag tarapda.",
+  "consentTitle": "Draw Again-i gowulandyrmaga kömek ediň",
+  "consentText": "Adamlaryň haýsy dilleri we maşklary ulanýandygyny görmek üçin Google Analytics kukilerini ulanyp bilerismi?",
+  "accept": "Rugsat ber",
+  "decline": "Ýok, sag boluň",
+  "cookies": "Kuki sazlamalary"
 }

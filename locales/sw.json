@@ -57,5 +57,10 @@
   "single": "Chagua zoezi ili kuona na kupakua ukurasa.",
   "choose": "Chagua angalau aina moja ya mazoezi.",
   "close": "Rudi kwenye mazoezi",
-  "hands": "Mkono wa kushoto upande wa kushoto, mkono wa kulia upande wa kulia."
+  "hands": "Mkono wa kushoto upande wa kushoto, mkono wa kulia upande wa kulia.",
+  "consentTitle": "Tusaidie kuboresha Draw Again",
+  "consentText": "Je, tunaweza kutumia vidakuzi vya Google Analytics kuona lugha na mazoezi ambayo watu hutumia?",
+  "accept": "Ruhusu",
+  "decline": "Hapana, asante",
+  "cookies": "Mipangilio ya vidakuzi"
 }

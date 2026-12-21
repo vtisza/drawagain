@@ -61,5 +61,10 @@
   "single": "Sankhani chochita kuti muone ndi kutsitsa tsamba.",
   "choose": "Sankhani mtundu umodzi kapena kuposa.",
   "close": "Bwererani ku zochita",
-  "hands": "Dzanja lamanzere kumanzere, dzanja lamanja kumanja."
+  "hands": "Dzanja lamanzere kumanzere, dzanja lamanja kumanja.",
+  "consentTitle": "Tithandizeni kukonza Draw Again",
+  "consentText": "Kodi tingagwiritse ntchito ma cookie a Google Analytics kuti tiwone zilankhulo ndi zochita zomwe anthu amagwiritsa ntchito?",
+  "accept": "Lolani",
+  "decline": "Ayi, zikomo",
+  "cookies": "Makonda a cookie"
 }

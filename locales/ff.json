@@ -57,5 +57,10 @@
   "single": "Suɓo gollal ngam yiyde e aawtaade hello.",
   "choose": "Suɓo ko famɗi sifaa gooto.",
   "close": "Rutto to golle",
-  "hands": "Junngo nano e bange nano, junngo ñaamo e bange ñaamo."
+  "hands": "Junngo nano e bange nano, junngo ñaamo e bange ñaamo.",
+  "consentTitle": "Wallu men ngam moƴƴinde Draw Again",
+  "consentText": "Hol no men mbaawi huutoraade cookies Google Analytics ngam yiyde ɗemɗe e golle ɗe yimɓe kuutortoo?",
+  "accept": "Yamir",
+  "decline": "Alaa, a jaaraama",
+  "cookies": "Teelte cookies"
 }

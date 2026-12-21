@@ -57,5 +57,10 @@
   "single": "Pasirinkite pratimą lapui peržiūrėti ir atsisiųsti.",
   "choose": "Pasirinkite bent vieną pratimų rūšį.",
   "close": "Grįžti į pratimus",
-  "hands": "Kairė ranka kairėje pusėje, dešinė ranka dešinėje pusėje."
+  "hands": "Kairė ranka kairėje pusėje, dešinė ranka dešinėje pusėje.",
+  "consentTitle": "Padėkite mums tobulinti Draw Again",
+  "consentText": "Ar galime naudoti „Google Analytics“ slapukus, kad matytume, kokias kalbas ir pratimus žmonės naudoja?",
+  "accept": "Leisti",
+  "decline": "Ne, ačiū",
+  "cookies": "Slapukų nustatymai"
 }

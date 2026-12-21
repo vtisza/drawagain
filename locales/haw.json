@@ -57,5 +57,10 @@
   "single": "E koho i haʻawina e nānā a hoʻoiho i ka ʻaoʻao.",
   "choose": "E koho i hoʻokahi ʻano haʻawina a ʻoi.",
   "close": "Hoʻi i nā haʻawina",
-  "hands": "Ka lima hema ma ka ʻaoʻao hema, ka lima ʻākau ma ka ʻaoʻao ʻākau."
+  "hands": "Ka lima hema ma ka ʻaoʻao hema, ka lima ʻākau ma ka ʻaoʻao ʻākau.",
+  "consentTitle": "Kōkua mai iā mākou e hoʻomaikaʻi iā Draw Again",
+  "consentText": "Hiki anei iā mākou ke hoʻohana i nā cookies o Google Analytics e ʻike ai i nā ʻōlelo a me nā haʻawina e hoʻohana ʻia ana?",
+  "accept": "ʻAe",
+  "decline": "ʻAʻole, mahalo",
+  "cookies": "Nā hoʻonohonoho cookie"
 }

@@ -61,5 +61,10 @@
   "single": "Londa dduyiro olabe era owanule olupapula.",
   "choose": "Londa waakiri ekika kimu.",
   "close": "Ddayo ku dduyiro",
-  "hands": "Omukono ogwa kkono ku ludda olwa kkono, ogwa ddyo ku ludda olwa ddyo."
+  "hands": "Omukono ogwa kkono ku ludda olwa kkono, ogwa ddyo ku ludda olwa ddyo.",
+  "consentTitle": "Tuyambe okulongoosa Draw Again",
+  "consentText": "Tuyinza okukozesa cookies za Google Analytics okulaba ennimi n’ebika bya dduyiro abantu bye bakozesa?",
+  "accept": "Kkiriza",
+  "decline": "Nedda, webale",
+  "cookies": "Enteekateeka za cookies"
 }

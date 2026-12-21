@@ -1,6 +1,6 @@
 # Draw Again
 
-Free printable bilateral drawing practice in 137 language options. The site uses the first supported browser language and falls back to English. Choose a language in the header or workbook form to share a localized URL such as `?lang=fr#create`. No registration, analytics, backend or external runtime dependencies. The materials supplement professional rehabilitation. Ask a rehabilitation specialist about suitability and difficulty.
+Free printable bilateral drawing practice in 137 language options. The site uses the first supported browser language and falls back to English. Choose a language in the header or workbook form to share a localized URL such as `?lang=fr#create`. No registration or backend. Google Analytics loads only after a visitor accepts the cookie banner. The materials supplement professional rehabilitation. Ask a rehabilitation specialist about suitability and difficulty.
 
 Only the selected translation is fetched at startup. The browser keeps loaded dictionaries in memory for the lifetime of the page, including across workbook and library navigation. If a translation request fails, Draw Again tries English. If both requests fail, retrying preserves the workbook settings.
 
@@ -20,7 +20,7 @@ Use `?lang=zh-Hant` for Traditional Chinese or `?lang=yue` for Cantonese. Chines
 
 ## GitHub Pages
 
-Put the contents of this folder at the root of a public GitHub repository. Select GitHub Actions under Settings → Pages → Build and deployment. Push to main or run the workflow manually on main. Pull requests build and test without deploying. The workflow supplies VITE_REPO for the contribution link. Set this variable to your repository URL when building elsewhere. The link is omitted when unset. All paths are relative and routes use URL fragments.
+Put the contents of this folder at the root of a public GitHub repository. Select GitHub Actions under Settings → Pages → Build and deployment. Push to main or run the workflow manually on main. Pull requests build and test without deploying. The workflow supplies VITE_REPO for the contribution link. Set this variable to your repository URL when building elsewhere. The link is omitted when unset. VITE_GA_ID sets the Google Analytics measurement ID; without it there is no banner and no tracking. All paths are relative and routes use URL fragments.
 
 ## Contributing
 

@@ -57,5 +57,10 @@
   "single": "Scegli un esercizio per vedere e scaricare la scheda.",
   "choose": "Scegli almeno un tipo di esercizio.",
   "close": "Torna agli esercizi",
-  "hands": "Mano sinistra sul lato sinistro, mano destra sul lato destro."
+  "hands": "Mano sinistra sul lato sinistro, mano destra sul lato destro.",
+  "consentTitle": "Aiutaci a migliorare Draw Again",
+  "consentText": "Possiamo usare i cookie di Google Analytics per vedere quali lingue ed esercizi vengono usati?",
+  "accept": "Consenti",
+  "decline": "No, grazie",
+  "cookies": "Impostazioni cookie"
 }

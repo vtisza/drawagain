@@ -57,5 +57,10 @@
   "single": "Degeli sugandi ka sɛbɛn lajɛ ka a jigin.",
   "choose": "Degeli sugu kelen sugandi hali ni a dɔgɔyara.",
   "close": "Segi degeliw kan",
-  "hands": "Numanbolo numanfɛ, kininbolo kininfɛ."
+  "hands": "Numanbolo numanfɛ, kininbolo kininfɛ.",
+  "consentTitle": "An dɛmɛ ka Draw Again ɲɛ",
+  "consentText": "An bɛ se ka Google Analytics cookie baara wa, walisa ka a ye mɔgɔw bɛ kan minnu ni degeli minnu kɛ?",
+  "accept": "Sɔn",
+  "decline": "Ayi, i ni ce",
+  "cookies": "Cookie labɛnw"
 }

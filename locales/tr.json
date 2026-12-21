@@ -63,5 +63,10 @@
   "single": "Sayfayı görmek ve indirmek için alıştırma seçin.",
   "choose": "En az bir alıştırma türü seçin.",
   "close": "Alıştırmalara dön",
-  "hands": "Sol el sol tarafta, sağ el sağ tarafta."
+  "hands": "Sol el sol tarafta, sağ el sağ tarafta.",
+  "consentTitle": "Draw Again’i geliştirmemize yardım edin",
+  "consentText": "Hangi dillerin ve alıştırmaların kullanıldığını görmek için Google Analytics çerezlerini kullanabilir miyiz?",
+  "accept": "İzin ver",
+  "decline": "Hayır, teşekkürler",
+  "cookies": "Çerez ayarları"
 }

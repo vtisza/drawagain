@@ -67,5 +67,10 @@
   "single": "Xicpēhpena tlamachtīlli para tiquittas huan tictemohuis āmatl.",
   "choose": "Xicpēhpena mā cē tlamachtīlli.",
   "close": "Ximocuepa tlamachtīlco",
-  "hands": "Opochmaitl opochcopa, yecmaitl yecmacopa."
+  "hands": "Opochmaitl opochcopa, yecmaitl yecmacopa.",
+  "consentTitle": "Xitēchpalēhui ma tiquichicāhuacān Draw Again",
+  "consentText": "¿Huel ticnōtzazqueh Google Analytics cookies ic ticittazqueh tlein tlahtōlli īhuān tlamachtīlli quinnōtzah tlācah?",
+  "accept": "Quēmah",
+  "decline": "Ahmo, tlazohcamati",
+  "cookies": "Cookies tlatecpānaliztli"
 }

@@ -57,5 +57,10 @@
   "single": "Vərəqə baxmaq və onu endirmək üçün məşq seçin.",
   "choose": "Ən azı bir məşq növü seçin.",
   "close": "Məşqlərə qayıt",
-  "hands": "Sol əl sol tərəfdə, sağ əl sağ tərəfdə."
+  "hands": "Sol əl sol tərəfdə, sağ əl sağ tərəfdə.",
+  "consentTitle": "Draw Again-i təkmilləşdirməyə kömək edin",
+  "consentText": "İnsanların hansı dillərdən və məşqlərdən istifadə etdiyini görmək üçün Google Analytics kukilərindən istifadə edə bilərikmi?",
+  "accept": "İcazə ver",
+  "decline": "Xeyr, təşəkkürlər",
+  "cookies": "Kuki parametrləri"
 }

@@ -57,5 +57,10 @@
   "single": "Odaberi vježbu za pregled i preuzimanje lista.",
   "choose": "Odaberi barem jednu vrstu vježbe.",
   "close": "Povratak na vježbe",
-  "hands": "Lijeva ruka na lijevoj strani, desna ruka na desnoj strani."
+  "hands": "Lijeva ruka na lijevoj strani, desna ruka na desnoj strani.",
+  "consentTitle": "Pomozi nam poboljšati Draw Again",
+  "consentText": "Smijemo li koristiti kolačiće Google Analyticsa da vidimo koje jezike i vježbe ljudi koriste?",
+  "accept": "Dopusti",
+  "decline": "Ne, hvala",
+  "cookies": "Postavke kolačića"
 }

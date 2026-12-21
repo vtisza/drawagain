@@ -57,5 +57,10 @@
   "single": "选择一项练习，预览并下载单页。",
   "choose": "请至少选择一种练习。",
   "close": "返回练习库",
-  "hands": "左手在左边，右手在右边。"
+  "hands": "左手在左边，右手在右边。",
+  "consentTitle": "帮助我们改进 Draw Again",
+  "consentText": "我们可以使用 Google Analytics Cookie，了解大家使用哪些语言和练习吗？",
+  "accept": "允许",
+  "decline": "不用了，谢谢",
+  "cookies": "Cookie 设置"
 }

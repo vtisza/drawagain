@@ -63,5 +63,10 @@
   "single": "Pumili ng pagsasanay para makita at ma-download ang pahina.",
   "choose": "Pumili ng kahit isang uri ng pagsasanay.",
   "close": "Bumalik sa mga pagsasanay",
-  "hands": "Kaliwang kamay sa kaliwang panig, kanang kamay sa kanang panig."
+  "hands": "Kaliwang kamay sa kaliwang panig, kanang kamay sa kanang panig.",
+  "consentTitle": "Tulungan kaming pagandahin ang Draw Again",
+  "consentText": "Maaari ba kaming gumamit ng cookies ng Google Analytics para makita kung aling mga wika at pagsasanay ang ginagamit ng mga tao?",
+  "accept": "Payagan",
+  "decline": "Hindi, salamat",
+  "cookies": "Mga setting ng cookie"
 }

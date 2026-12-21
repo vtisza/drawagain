@@ -57,5 +57,10 @@
   "single": "Valitse tehtävä esikatselua ja latausta varten.",
   "choose": "Valitse vähintään yksi tehtävätyyppi.",
   "close": "Takaisin tehtäviin",
-  "hands": "Vasen käsi vasemmalla puolella, oikea käsi oikealla puolella."
+  "hands": "Vasen käsi vasemmalla puolella, oikea käsi oikealla puolella.",
+  "consentTitle": "Auta meitä parantamaan Draw Againia",
+  "consentText": "Saammeko käyttää Google Analyticsin evästeitä nähdäksemme, mitä kieliä ja tehtäviä käytetään?",
+  "accept": "Salli",
+  "decline": "Ei kiitos",
+  "cookies": "Evästeasetukset"
 }

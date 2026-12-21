@@ -57,5 +57,10 @@
   "single": "Jusum wan eksasaes blong luk mo daonlodem pej.",
   "choose": "Jusum wan kaen eksasaes o moa.",
   "close": "Gobak long ol eksasaes",
-  "hands": "Lefhan long lef saed, raethan long raet saed."
+  "hands": "Lefhan long lef saed, raethan long raet saed.",
+  "consentTitle": "Helpem mifala blong mekem Draw Again i kam moa gud",
+  "consentText": "Mifala i save yusum ol cookie blong Google Analytics blong luk wanem lanwis mo eksasaes we ol man oli yusum?",
+  "accept": "Yes, i oraet",
+  "decline": "No, tangkyu",
+  "cookies": "Ol seting blong cookie"
 }

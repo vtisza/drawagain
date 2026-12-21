@@ -57,5 +57,10 @@
   "single": "Tia kamedede be nàkpɔ axa la eye nàxɔe.",
   "choose": "Tia kamedede ƒomevi ɖeka talɔ.",
   "close": "Trɔ yi kamededewo gbɔ",
-  "hands": "Miasi le miame, ɖusi le ɖusime."
+  "hands": "Miasi le miame, ɖusi le ɖusime.",
+  "consentTitle": "Kpe ɖe mía ŋu be míana Draw Again nanyo wu",
+  "consentText": "Ðe míate ŋu azã Google Analytics cookies atsɔ akpɔ gbe kple kamedede siwo amewo zãna hã?",
+  "accept": "Ðe mɔ",
+  "decline": "Ao, akpe",
+  "cookies": "Cookie ɖoɖowo"
 }

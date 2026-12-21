@@ -63,5 +63,10 @@
   "single": "Raphita qhawanapaq uraykachinapaqpas ruwanata akllay.",
   "choose": "Huk rikch’ayllatapas akllay.",
   "close": "Ruwanakunaman kutiy",
-  "hands": "Lluqi maki lluqi ladopi, paña maki paña ladopi."
+  "hands": "Lluqi maki lluqi ladopi, paña maki paña ladopi.",
+  "consentTitle": "Yanapawayku Draw Again allinchanapaq",
+  "consentText": "¿Google Analytics cookiesta llamk’achiyta atisunmanchu, ima simikunata ima ruwanakunata runakuna llamk’achisqankuta qhawanapaq?",
+  "accept": "Arí",
+  "decline": "Manan, sulpayki",
+  "cookies": "Cookies churanakuna"
 }

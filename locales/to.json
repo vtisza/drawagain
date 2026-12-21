@@ -67,5 +67,10 @@
   "single": "Fili ha akoako ke vakai mo hiki mai ʻa e peesi.",
   "choose": "Fili ha faʻahinga akoako ʻe taha pe lahi ange.",
   "close": "Foki ki he akoako",
-  "hands": "Nima toʻohema ʻi he tafaʻaki toʻohema, nima toʻomataʻu ʻi he tafaʻaki toʻomataʻu."
+  "hands": "Nima toʻohema ʻi he tafaʻaki toʻohema, nima toʻomataʻu ʻi he tafaʻaki toʻomataʻu.",
+  "consentTitle": "Tokoni mai ke fakaleleiʻi ʻa Draw Again",
+  "consentText": "ʻE lava ke mau ngāueʻaki ʻa e ngaahi cookie ʻa Google Analytics ke vakai ki he ngaahi lea mo e akoako ʻoku ngāueʻaki ʻe he kakaí?",
+  "accept": "Fakangofua",
+  "decline": "ʻIkai, mālō",
+  "cookies": "Ngaahi fokotuʻutuʻu cookie"
 }

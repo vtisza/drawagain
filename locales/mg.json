@@ -63,5 +63,10 @@
   "single": "Misafidiana fanazaran-tena hijerena sy hisintonana pejy.",
   "choose": "Misafidiana karazany iray farafahakeliny.",
   "close": "Hiverina amin’ny fanazaran-tena",
-  "hands": "Tanana havia eo amin'ny ilany havia, tanana havanana eo amin'ny ilany havanana."
+  "hands": "Tanana havia eo amin'ny ilany havia, tanana havanana eo amin'ny ilany havanana.",
+  "consentTitle": "Ampio izahay hanatsara ny Draw Again",
+  "consentText": "Azonay ampiasaina ve ny cookies an’i Google Analytics mba hahitana ny fiteny sy ny fanazaran-tena ampiasain’ny olona?",
+  "accept": "Ekena",
+  "decline": "Tsia, misaotra",
+  "cookies": "Fikirakirana cookies"
 }

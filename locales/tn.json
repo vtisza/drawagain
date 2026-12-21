@@ -57,5 +57,10 @@
   "single": "Tlhopha thutiso go bona le go laisolola tsebe.",
   "choose": "Tlhopha bobotlana mofuta o le mongwe.",
   "close": "Boela kwa dithutisong",
-  "hands": "Seatla sa molema mo lehlakoreng la molema, sa moja mo lehlakoreng la moja."
+  "hands": "Seatla sa molema mo lehlakoreng la molema, sa moja mo lehlakoreng la moja.",
+  "consentTitle": "Re thuse go tokafatsa Draw Again",
+  "consentText": "A re ka dirisa dikhukhi tsa Google Analytics go bona gore batho ba dirisa dipuo le dithutiso dife?",
+  "accept": "Letla",
+  "decline": "Nnyaa, ke a leboga",
+  "cookies": "Dithulaganyo tsa dikhukhi"
 }

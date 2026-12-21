@@ -57,5 +57,10 @@
   "single": "Kies een oefening om het blad te bekijken en te downloaden.",
   "choose": "Kies ten minste één soort oefening.",
   "close": "Terug naar oefeningen",
-  "hands": "Linkerhand aan de linkerkant, rechterhand aan de rechterkant."
+  "hands": "Linkerhand aan de linkerkant, rechterhand aan de rechterkant.",
+  "consentTitle": "Help ons Draw Again te verbeteren",
+  "consentText": "Mogen we cookies van Google Analytics gebruiken om te zien welke talen en oefeningen mensen gebruiken?",
+  "accept": "Toestaan",
+  "decline": "Nee, bedankt",
+  "cookies": "Cookie-instellingen"
 }

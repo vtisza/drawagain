@@ -57,5 +57,10 @@
   "single": "Pilih latihan untuk melihat dan mengunduh lembar.",
   "choose": "Pilih setidaknya satu jenis latihan.",
   "close": "Kembali ke latihan",
-  "hands": "Tangan kiri di sisi kiri, tangan kanan di sisi kanan."
+  "hands": "Tangan kiri di sisi kiri, tangan kanan di sisi kanan.",
+  "consentTitle": "Bantu kami menyempurnakan Draw Again",
+  "consentText": "Bolehkah kami menggunakan cookie Google Analytics untuk melihat bahasa dan latihan yang digunakan orang?",
+  "accept": "Izinkan",
+  "decline": "Tidak, terima kasih",
+  "cookies": "Pengaturan cookie"
 }

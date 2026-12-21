@@ -63,5 +63,10 @@
   "single": "Hitamo umwitozo urebe kandi umanure urupapuro.",
   "choose": "Hitamo nibura ubwoko bumwe.",
   "close": "Subira ku myitozo",
-  "hands": "Ukuboko kw'ibumoso ku ruhande rw'ibumoso, ukw'iburyo ku ruhande rw'iburyo."
+  "hands": "Ukuboko kw'ibumoso ku ruhande rw'ibumoso, ukw'iburyo ku ruhande rw'iburyo.",
+  "consentTitle": "Dufashe kunoza Draw Again",
+  "consentText": "Twakoresha cookies za Google Analytics kugira ngo turebe indimi n’imyitozo abantu bakoresha?",
+  "accept": "Emera",
+  "decline": "Oya, urakoze",
+  "cookies": "Igenamiterere rya cookies"
 }

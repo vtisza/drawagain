@@ -57,5 +57,10 @@
   "single": "Pick exercise to see and download one sheet.",
   "choose": "Pick at least one kind of exercise.",
   "close": "Go back to exercise dem",
-  "hands": "Left hand for left side, right hand for right side."
+  "hands": "Left hand for left side, right hand for right side.",
+  "consentTitle": "Help us make Draw Again better",
+  "consentText": "We fit use Google Analytics cookies take see which language and exercise people dey use?",
+  "accept": "Allow am",
+  "decline": "No, thank you",
+  "cookies": "Cookie settings"
 }

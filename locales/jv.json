@@ -57,5 +57,10 @@
   "single": "Pilih gladhen kanggo ndeleng lan ngundhuh lembaré.",
   "choose": "Pilih paling ora siji jinis gladhen.",
   "close": "Bali menyang gladhen",
-  "hands": "Tangan kiwa ing sisih kiwa, tangan tengen ing sisih tengen."
+  "hands": "Tangan kiwa ing sisih kiwa, tangan tengen ing sisih tengen.",
+  "consentTitle": "Bantu kita nggawe Draw Again luwih apik",
+  "consentText": "Apa kita entuk nggunakake cookie Google Analytics kanggo ndeleng basa lan gladhen sing digunakake wong?",
+  "accept": "Idini",
+  "decline": "Ora, matur nuwun",
+  "cookies": "Setelan cookie"
 }
