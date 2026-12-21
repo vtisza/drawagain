@@ -21,14 +21,14 @@
     "objects": "Dilo"
   },
   "tips": {
-    "waves": "Latela maphoto ka bobedi ka nako e tee go tšwa mathokong go ya gare.",
-    "spirals": "Latela methaladi ka bobedi ya go dikologa go tšwa gare go ya ntle.",
-    "peaks": "Latela methaladi ka bobedi ya dithaba go tšwa mathokong go ya gare.",
-    "hearts": "Thoma mo lešobeng la ka godimo gomme o latele dipelo ka bobedi.",
-    "circles": "Thoma godimo o lebile ka gare gomme o feleletše didiko ka bobedi.",
+    "waves": "Latela maphoto ka bobedi ka nako e tee go tšwa mathokong go ya gare. Latela mesebe.",
+    "spirals": "Latela methaladi ka bobedi ya go dikologa go tšwa gare go ya ntle. Latela mesebe.",
+    "peaks": "Latela methaladi ka bobedi ya dithaba go tšwa mathokong go ya gare. Latela mesebe.",
+    "hearts": "Thoma mo lešobeng la ka godimo gomme o latele dipelo ka bobedi. Latela mesebe.",
+    "circles": "Thoma godimo o lebile ka gare gomme o feleletše didiko ka bobedi. Latela mesebe.",
     "dots": "Kgokaganya marontho a go bapelana ka diatla ka bobedi go tšwa mathokong go ya gare.",
-    "pictures": "Thoma go marontho. Thala dikarolo tše pedi tša seswantšho ka nako e tee. Latela mesebe.",
-    "twins": "Thoma go marontho. Thala sebopego se se swanago mahlakoreng ka moka ka nako e tee. Latela mesebe."
+    "pictures": "Thoma go marontho. Latela mesebe. Thala dikarolo tše pedi tša seswantšho ka nako e tee. Thala mollwane pele.",
+    "twins": "Thoma go marontho. Latela mesebe. Thala sebopego se se swanago mahlakoreng ka moka ka nako e tee."
   },
   "level": "Maemo",
   "levels": ["Bonolo", "Magareng", "Thata"],
@@ -49,7 +49,7 @@
   "medical": "Boitšhidullo bjo bo tlaleletša kalafo ya ditsebi, ga bo tšee legato la yona. Botšiša setsebi sa tsošološo ka boitšhidullo le maemo ao a go swanetšego.",
   "about": "Draw Again ke projeke ya mahala ya go tlwaetša diatla go šoma mmogo. Malapa le bašomi ba maphelo ba ka gatiša kamoo ba hlokago. Ga go ngwadišo. Tshedimošo e dula ka sephetleking.",
   "rights": "Didirišwa di ka tlase ga CC BY-NC-SA 4.0. Bašomi ba maphelo ba ka di diriša le balwetši kalafong ye e lefelwago. Go rekiša gape goba go phatlalatša go hwetša poelo go nyaka tumelelo ye e kgethegilego. Lenaneo le ka tlase ga PolyForm Noncommercial 1.0.0.",
-  "contrib": "Dira khopi go GitHub. Oketša boitšhidullo go geometry.ts goba fetolela khopi ya locales/en.json. Diriša npm test le npm run build gomme o bule pull request.",
+  "contrib": "Dira khopi go GitHub. Oketša boitšhidullo go pictures.ts / geometry.ts goba fetolela khopi ya locales/en.json. Diriša npm test le npm run build gomme o bule pull request. Diteko di hlahloba seswantšho se sengwe le se sengwe go ya ka melao ya bothata go rules.ts.",
   "repo": "Projeke go GitHub",
   "license": "Laesense ya didirišwa",
   "code": "Laesense ya lenaneo",

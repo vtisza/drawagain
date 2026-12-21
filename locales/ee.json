@@ -21,14 +21,14 @@
     "objects": "Nuwo"
   },
   "tips": {
-    "waves": "Kplɔ ƒutsotso eveawo ɖo zi ɖeka tso axawo dzi yi titina.",
-    "spirals": "Kplɔ fli eve siwo ƒoa xlã la ɖo tso titina yi gota.",
-    "peaks": "Kplɔ to tame ƒe fli eveawo ɖo tso axawo dzi yi titina.",
-    "hearts": "Dze egɔme le do si le dzi la me eye nàkplɔ dzi eveawo ɖo.",
-    "circles": "Dze egɔme le dzi yi eme eye nàwu gagã eveawo nu.",
+    "waves": "Kplɔ ƒutsotso eveawo ɖo zi ɖeka tso axawo dzi yi titina. Kplɔ aŋutrɔwo ɖe.",
+    "spirals": "Kplɔ fli eve siwo ƒoa xlã la ɖo tso titina yi gota. Kplɔ aŋutrɔwo ɖe.",
+    "peaks": "Kplɔ to tame ƒe fli eveawo ɖo tso axawo dzi yi titina. Kplɔ aŋutrɔwo ɖe.",
+    "hearts": "Dze egɔme le do si le dzi la me eye nàkplɔ dzi eveawo ɖo. Kplɔ aŋutrɔwo ɖe.",
+    "circles": "Dze egɔme le dzi yi eme eye nàwu gagã eveawo nu. Kplɔ aŋutrɔwo ɖe.",
     "dots": "Zã asi eveawo nàƒo dzesi siwo te ɖe wo nɔewo ŋu la ƒu tso axawo dzi yi titina.",
-    "pictures": "Dze egɔme le dzesiawo gbɔ. Ŋlɔ nɔnɔmetata la ƒe afã eveawo zi ɖeka. Kplɔ aŋutrɔwo ɖe.",
-    "twins": "Dze egɔme le dzesiawo gbɔ. Ta nɔnɔme ɖeka ma le axa eveawo siaa dzi ɣeyiɣi ɖeka me. Kplɔ aŋutrɔwo ɖe."
+    "pictures": "Dze egɔme le dzesiawo gbɔ. Kplɔ aŋutrɔwo ɖe. Ŋlɔ nɔnɔmetata la ƒe afã eveawo zi ɖeka. Ta xlãsrɔ̃ la gbã.",
+    "twins": "Dze egɔme le dzesiawo gbɔ. Kplɔ aŋutrɔwo ɖe. Ta nɔnɔme ɖeka ma le axa eveawo siaa dzi ɣeyiɣi ɖeka me."
   },
   "level": "Ɖoƒe",
   "levels": ["Bɔbɔe", "Titina", "Sesẽ"],
@@ -49,7 +49,7 @@
   "medical": "Kamedede siawo nye kpekpeɖeŋu ko. Womexɔa dɔyɔyɔ si nunyalawo wɔna teƒe o. Bia wò dɔyɔla kamedede kple ɖoƒe si sɔ na wò.",
   "about": "Draw Again nye dɔ si wole wɔwɔm faa be asi eveawo nawɔ dɔ ɖekae. Ƒomewo kple lãmesẽdɔwɔlawo ate ŋu ata agbalẽ siwo hiã wo. Ŋkɔŋlɔɖi mehiã o. Nyawo nɔa browser me.",
   "rights": "Dɔwɔnuwo le CC BY-NC-SA 4.0 te. Lãmesẽdɔwɔlawo ate ŋu azã wo kple dɔnɔwo le dɔyɔyɔ si woxea fe ɖe ŋu me. Dzadzra ake alo mama be woakpɔ viɖe bia mɔɖeɖe tɔxɛ. Dɔwɔɖoɖoa le PolyForm Noncommercial 1.0.0 te.",
-  "contrib": "Wɔ kɔpi le GitHub. Tsɔ kamedede kpe ɖe geometry.ts ŋu alo ɖe locales/en.json ƒe kɔpi gɔme. Zã npm test kple npm run build eye nàʋu pull request.",
+  "contrib": "Wɔ kɔpi le GitHub. Tsɔ kamedede kpe ɖe pictures.ts / geometry.ts ŋu alo ɖe locales/en.json ƒe kɔpi gɔme. Zã npm test kple npm run build eye nàʋu pull request. Dodokpɔawo dzroa nutata ɖesiaɖe me le sesẽme ƒe sewo si le rules.ts me nu.",
   "repo": "Dɔa le GitHub",
   "license": "Dɔwɔnuwo ƒe mɔɖeɖe",
   "code": "Dɔwɔɖoɖoa ƒe mɔɖeɖe",

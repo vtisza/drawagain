@@ -21,14 +21,14 @@
     "objects": "Objets"
   },
   "tips": {
-    "waves": "Suivez les deux vagues en même temps depuis les points extérieurs vers le milieu.",
-    "spirals": "Tracez les deux spirales du centre vers l’extérieur.",
-    "peaks": "Suivez les deux lignes de sommets des extrémités vers le milieu.",
-    "hearts": "Repassez sur les deux cœurs en partant du creux du haut.",
-    "circles": "Partez des points du haut vers l’intérieur et faites le tour des deux cercles.",
+    "waves": "Suivez les deux vagues en même temps depuis les points extérieurs vers le milieu. Suivez les flèches.",
+    "spirals": "Tracez les deux spirales du centre vers l’extérieur. Suivez les flèches.",
+    "peaks": "Suivez les deux lignes de sommets des extrémités vers le milieu. Suivez les flèches.",
+    "hearts": "Repassez sur les deux cœurs en partant du creux du haut. Suivez les flèches.",
+    "circles": "Partez des points du haut vers l’intérieur et faites le tour des deux cercles. Suivez les flèches.",
     "dots": "Reliez les points voisins des deux mains, des bords vers le milieu.",
-    "pictures": "Commencez aux points. Dessinez les deux moitiés de l’image en même temps. Suivez les flèches.",
-    "twins": "Commencez aux points. Dessinez la même forme des deux côtés en même temps. Suivez les flèches."
+    "pictures": "Commencez aux points. Suivez les flèches. Dessinez les deux moitiés de l’image en même temps. Dessinez d'abord le contour.",
+    "twins": "Commencez aux points. Suivez les flèches. Dessinez la même forme des deux côtés en même temps."
   },
   "level": "Difficulté",
   "levels": ["Débutant", "Intermédiaire", "Avancé"],
@@ -49,7 +49,7 @@
   "medical": "Ces exercices complètent la rééducation sans la remplacer. Demandez à votre spécialiste quels exercices et quel niveau vous conviennent.",
   "about": "Draw Again est un projet gratuit de pratique de la coordination des mains. Proches et professionnels peuvent imprimer autant de fiches que nécessaire. Aucune inscription. Vos données restent dans le navigateur.",
   "rights": "Supports sous CC BY-NC-SA 4.0. Les professionnels de santé peuvent les utiliser avec leurs patients même en séance payante. La revente commerciale et la redistribution rémunérée nécessitent une autorisation distincte. Logiciel sous PolyForm Noncommercial 1.0.0.",
-  "contrib": "Créez une copie du dépôt sur GitHub. Ajoutez des exercices dans geometry.ts ou traduisez une copie de en.json. Testez le code avec npm test et npm run build puis ouvrez une demande de fusion.",
+  "contrib": "Créez une copie du dépôt sur GitHub. Ajoutez des exercices dans pictures.ts / geometry.ts ou traduisez une copie de en.json. Testez le code avec npm test et npm run build puis ouvrez une demande de fusion. Les tests vérifient chaque dessin selon les règles de difficulté de rules.ts.",
   "repo": "Projet sur GitHub",
   "license": "Licence des supports",
   "code": "Licence du logiciel",

@@ -27,14 +27,14 @@
     "objects": "Ol samting"
   },
   "tips": {
-    "waves": "Bihainim tupela wev wantaim stat long arere i kam long namel.",
-    "spirals": "Bihainim tupela raunlain stat long namel i go ausait.",
-    "peaks": "Bihainim tupela lain maunten long arere i kam long namel.",
-    "hearts": "Bihainim tupela piksa bilong lewa stat long liklik hul antap.",
-    "circles": "Stat antap i kam insait na pinisim tupela raunpela mak.",
+    "waves": "Bihainim tupela wev wantaim stat long arere i kam long namel. Bihainim ol aro.",
+    "spirals": "Bihainim tupela raunlain stat long namel i go ausait. Bihainim ol aro.",
+    "peaks": "Bihainim tupela lain maunten long arere i kam long namel. Bihainim ol aro.",
+    "hearts": "Bihainim tupela piksa bilong lewa stat long liklik hul antap. Bihainim ol aro.",
+    "circles": "Stat antap i kam insait na pinisim tupela raunpela mak. Bihainim ol aro.",
     "dots": "Yusim tupela han long joinim ol dot i stap klostu, long arere i kam long namel.",
-    "pictures": "Stat long ol dot. Droim tupela hap bilong piksa wantaim. Bihainim ol aro.",
-    "twins": "Stat long ol dot. Droim wankain sep long tupela sait long wankain taim. Bihainim ol aro."
+    "pictures": "Stat long ol dot. Bihainim ol aro. Droim tupela hap bilong piksa wantaim. Pastaim droim lain long ausait.",
+    "twins": "Stat long ol dot. Bihainim ol aro. Droim wankain sep long tupela sait long wankain taim."
   },
   "level": "Level",
   "levels": ["Isi", "Namel", "Hat"],
@@ -55,7 +55,7 @@
   "medical": "Ol dispela eksasais i bilong helpim tasol. Ol i no inap kisim ples bilong tritmen bilong stretim bek bodi. Askim saveman bilong dispela tritmen long eksasais na level i stret long yu.",
   "about": "Draw Again em fri projek bilong helpim tupela han i wok wantaim. Famili na ol helt woka i ken printim pepa long laik bilong ol. No gat rejistresen. Data i stap long brausa tasol.",
   "rights": "Ol pepa i aninit long CC BY-NC-SA 4.0. Ol helt woka i ken yusim wantaim ol sikman long taim ol i kisim pe long tritmen. Yu mas kisim narapela tok orait bilong salim gen o tilim bilong kisim profit. Softwea i aninit long PolyForm Noncommercial 1.0.0.",
-  "contrib": "Wokim kopi long GitHub. Putim ol eksasais long geometry.ts o tanim tok long kopi bilong en.json. Ronim npm test na npm run build na opim pull request.",
+  "contrib": "Wokim kopi long GitHub. Putim ol eksasais long pictures.ts / geometry.ts o tanim tok long kopi bilong en.json. Ronim npm test na npm run build na opim pull request. Ol test i sekim olgeta piksa long ol lo bilong hat long rules.ts.",
   "repo": "Projek long GitHub",
   "license": "Laisens bilong pepa",
   "code": "Laisens bilong softwea",

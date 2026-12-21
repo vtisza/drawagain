@@ -27,14 +27,14 @@
     "objects": "Ibintu"
   },
   "tips": {
-    "waves": "Kurikira imiraba yombi icyarimwe uva ku mpande ujya hagati.",
-    "spirals": "Kurikira imirongo yombi yizinga uva hagati ujya hanze.",
-    "peaks": "Kurikira imirongo yombi y’imisozi uva ku mpande ujya hagati.",
-    "hearts": "Hera ku mwobo wo hejuru ukurikire imitima yombi.",
-    "circles": "Hera hejuru werekeza imbere urangize inziga zombi.",
+    "waves": "Kurikira imiraba yombi icyarimwe uva ku mpande ujya hagati. Kurikira imyambi.",
+    "spirals": "Kurikira imirongo yombi yizinga uva hagati ujya hanze. Kurikira imyambi.",
+    "peaks": "Kurikira imirongo yombi y’imisozi uva ku mpande ujya hagati. Kurikira imyambi.",
+    "hearts": "Hera ku mwobo wo hejuru ukurikire imitima yombi. Kurikira imyambi.",
+    "circles": "Hera hejuru werekeza imbere urangize inziga zombi. Kurikira imyambi.",
     "dots": "Huza utudomo twegeranye n’amaboko yombi uva ku mpande ujya hagati.",
-    "pictures": "Tangirira ku tudomo. Shushanya ibice byombi by’ishusho icyarimwe. Kurikira imyambi.",
-    "twins": "Tangirira ku tudomo. Shushanya ishusho imwe ku mpande zombi icyarimwe. Kurikira imyambi."
+    "pictures": "Tangirira ku tudomo. Kurikira imyambi. Shushanya ibice byombi by’ishusho icyarimwe. Banza ushushanye umurongo w'inyuma.",
+    "twins": "Tangirira ku tudomo. Kurikira imyambi. Shushanya ishusho imwe ku mpande zombi icyarimwe."
   },
   "level": "Urwego",
   "levels": ["Byoroshye", "Hagati", "Bikomeye"],
@@ -55,7 +55,7 @@
   "medical": "Iyi myitozo irunganira serivisi z’inzobere mu gusubiza ubushobozi mu mubiri, ntizisimbura. Baza inzobere imyitozo n’urwego bikubereye.",
   "about": "Draw Again ni umushinga w’ubuntu wo kwitoza guhuza amaboko. Imiryango n’abaganga bashobora gucapa uko bakeneye. Nta kwiyandikisha. Amakuru aguma muri mushakisha.",
   "rights": "Ibikoresho biri munsi ya CC BY-NC-SA 4.0. Abakozi b’ubuzima bashobora kubikoresha hamwe n’abarwayi mu buvuzi bwishyurwa. Kongera kubigurisha cyangwa kubikwirakwiza ugamije inyungu bisaba uruhushya rwihariye. Porogaramu iri munsi ya PolyForm Noncommercial 1.0.0.",
-  "contrib": "Kora kopi kuri GitHub. Ongeramo imyitozo muri geometry.ts cyangwa uhindure kopi ya locales/en.json mu rundi rurimi. Koresha npm test na npm run build hanyuma ufungure pull request.",
+  "contrib": "Kora kopi kuri GitHub. Ongeramo imyitozo muri pictures.ts / geometry.ts cyangwa uhindure kopi ya locales/en.json mu rundi rurimi. Koresha npm test na npm run build hanyuma ufungure pull request. Ibizamini bigenzura igishushanyo cyose hakurikijwe amategeko y'ingorane ari muri rules.ts.",
   "repo": "Umushinga kuri GitHub",
   "license": "Uruhushya rw’ibikoresho",
   "code": "Uruhushya rwa porogaramu",

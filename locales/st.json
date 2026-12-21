@@ -21,14 +21,14 @@
     "objects": "Lintho"
   },
   "tips": {
-    "waves": "Latela maqhubu ka bobeli ka nako e le ’ngoe ho tloha mathōkong ho ea bohareng.",
-    "spirals": "Latela mela ka bobeli e tsoelipanang ho tloha bohareng ho ea kantle.",
-    "peaks": "Latela mela ka bobeli ea lithaba ho tloha mathōkong ho ea bohareng.",
-    "hearts": "Qala sekoting se ka holimo ’me u latele lipelo ka bobeli.",
-    "circles": "Qala holimo u lebe ka hare ’me u qete masakana ka bobeli.",
+    "waves": "Latela maqhubu ka bobeli ka nako e le ’ngoe ho tloha mathōkong ho ea bohareng. Latela metsu.",
+    "spirals": "Latela mela ka bobeli e tsoelipanang ho tloha bohareng ho ea kantle. Latela metsu.",
+    "peaks": "Latela mela ka bobeli ea lithaba ho tloha mathōkong ho ea bohareng. Latela metsu.",
+    "hearts": "Qala sekoting se ka holimo ’me u latele lipelo ka bobeli. Latela metsu.",
+    "circles": "Qala holimo u lebe ka hare ’me u qete masakana ka bobeli. Latela metsu.",
     "dots": "Kopanya matheba a bapileng ka matsoho ka bobeli ho tloha mathōkong ho ea bohareng.",
-    "pictures": "Qala ho matheba. Taka halofo tse peli tsa setšoantšo ka nako e le ’ngoe. Latela metsu.",
-    "twins": "Qala ho matheba. Taka sebopeho se tshwanang mahlakoreng ka bobedi ka nako e le nngwe. Latela metsu."
+    "pictures": "Qala ho matheba. Latela metsu. Taka halofo tse peli tsa setšoantšo ka nako e le ’ngoe. Taka moeli wa ka ntle pele.",
+    "twins": "Qala ho matheba. Latela metsu. Taka sebopeho se tshwanang mahlakoreng ka bobedi ka nako e le nngwe."
   },
   "level": "Boemo",
   "levels": ["Bonolo", "Bohareng", "Thata"],
@@ -49,7 +49,7 @@
   "medical": "Boikoetliso bona ke tlatsetso feela. Ha bo nke sebaka sa kalafo ea litsebi. Botsa setsebi sa tlhabollo ka boikoetliso le boemo bo u loketseng.",
   "about": "Draw Again ke morero oa mahala oa ho koetlisa matsoho ho sebetsa ’moho. Malapa le litsebi li ka hatisa kamoo li hlokang. Ha ho ngoliso. Lintlha li lula sebatling.",
   "rights": "Lisebelisoa li tlas’a CC BY-NC-SA 4.0. Basebetsi ba bophelo ba ka li sebelisa le bakuli nakong ea kalafo e lefelloang. Ho rekisa hape kapa ho aba molemong oa phaello ho hloka tumello e khethehileng. Lenaneo le tlas’a PolyForm Noncommercial 1.0.0.",
-  "contrib": "Etsa kopi ho GitHub. Kenya boikoetliso ho geometry.ts kapa u fetolele kopi ea locales/en.json. Sebelisa npm test le npm run build ebe u bula pull request.",
+  "contrib": "Etsa kopi ho GitHub. Kenya boikoetliso ho pictures.ts / geometry.ts kapa u fetolele kopi ea locales/en.json. Sebelisa npm test le npm run build ebe u bula pull request. Diteko di hlahloba setshwantsho se seng le se seng ho latela melao ya bothata ho rules.ts.",
   "repo": "Morero ho GitHub",
   "license": "Laesense ea lisebelisoa",
   "code": "Laesense ea lenaneo",

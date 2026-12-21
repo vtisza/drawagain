@@ -21,14 +21,14 @@
     "objects": "Rudaí"
   },
   "tips": {
-    "waves": "Lean an dá thonn le chéile ó na himill go dtí an lár.",
-    "spirals": "Lean an dá bhís ón lár amach.",
-    "peaks": "Lean an dá shraith beann ó na himill go dtí an lár.",
-    "hearts": "Rianaigh an dá chroí ón eang ag an mbarr.",
-    "circles": "Tosaigh ag an mbarr, bog isteach agus críochnaigh an dá chiorcal.",
+    "waves": "Lean an dá thonn le chéile ó na himill go dtí an lár. Lean na saigheada.",
+    "spirals": "Lean an dá bhís ón lár amach. Lean na saigheada.",
+    "peaks": "Lean an dá shraith beann ó na himill go dtí an lár. Lean na saigheada.",
+    "hearts": "Rianaigh an dá chroí ón eang ag an mbarr. Lean na saigheada.",
+    "circles": "Tosaigh ag an mbarr, bog isteach agus críochnaigh an dá chiorcal. Lean na saigheada.",
     "dots": "Ceangail na poncanna in ord leis an dá lámh ó na himill go dtí an lár.",
-    "pictures": "Tosaigh ag na poncanna. Tarraing an dá leath den phictiúr le chéile. Lean na saigheada.",
-    "twins": "Tosaigh ag na poncanna. Tarraing an cruth céanna ar an dá thaobh ag an am céanna. Lean na saigheada."
+    "pictures": "Tosaigh ag na poncanna. Lean na saigheada. Tarraing an dá leath den phictiúr le chéile. Tarraing an imlíne ar dtús.",
+    "twins": "Tosaigh ag na poncanna. Lean na saigheada. Tarraing an cruth céanna ar an dá thaobh ag an am céanna."
   },
   "level": "Leibhéal",
   "levels": ["Tosaitheoir", "Meánleibhéal", "Ardleibhéal"],
@@ -49,7 +49,7 @@
   "medical": "Is áiseanna breise iad na cleachtaí agus ní ghlacann siad áit athshlánú gairmiúil. Pléigh na cleachtaí agus an leibhéal le do speisialtóir athshlánúcháin.",
   "about": "Is tionscadal saor in aisce é Draw Again chun comhordú na lámh a chleachtadh. Is féidir le teaghlaigh agus le gairmithe priontáil gan teorainn. Gan chlárú. Fanann na sonraí sa bhrabhsálaí.",
   "rights": "Ábhair faoi CC BY-NC-SA 4.0. Féadfaidh gairmithe sláinte iad a úsáid le hothair i seisiúin íoctha. Teastaíonn cead ar leith le haghaidh athdhíol tráchtála nó dáileadh ar mhaithe le brabús. Bogearraí faoi PolyForm Noncommercial 1.0.0.",
-  "contrib": "Déan cóip ar GitHub. Cuir cleachtaí le geometry.ts nó aistrigh cóip de en.json. Rith npm test agus npm run build agus oscail iarratas tarraingthe.",
+  "contrib": "Déan cóip ar GitHub. Cuir cleachtaí le pictures.ts / geometry.ts nó aistrigh cóip de en.json. Rith npm test agus npm run build agus oscail iarratas tarraingthe. Seiceálann na tástálacha gach líníocht in aghaidh na rialacha deacrachta in rules.ts.",
   "repo": "Tionscadal ar GitHub",
   "license": "Ceadúnas na n-ábhar",
   "code": "Ceadúnas bogearraí",

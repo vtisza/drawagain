@@ -27,14 +27,14 @@
     "objects": "Ihe"
   },
   "tips": {
-    "waves": "Soro ebili mmiri abụọ n’otu oge site n’akụkụ ruo n’etiti.",
-    "spirals": "Soro ahịrị abụọ ahụ site n’etiti pụta n’èzí.",
-    "peaks": "Soro ahịrị ugwu abụọ site n’akụkụ ruo n’etiti.",
-    "hearts": "Malite n’oghere dị n’elu ma soro ọdịdị obi abụọ.",
-    "circles": "Malite n’elu banye n’ime ma mechaa okirikiri abụọ.",
+    "waves": "Soro ebili mmiri abụọ n’otu oge site n’akụkụ ruo n’etiti. Soro akụ ndị ahụ.",
+    "spirals": "Soro ahịrị abụọ ahụ site n’etiti pụta n’èzí. Soro akụ ndị ahụ.",
+    "peaks": "Soro ahịrị ugwu abụọ site n’akụkụ ruo n’etiti. Soro akụ ndị ahụ.",
+    "hearts": "Malite n’oghere dị n’elu ma soro ọdịdị obi abụọ. Soro akụ ndị ahụ.",
+    "circles": "Malite n’elu banye n’ime ma mechaa okirikiri abụọ. Soro akụ ndị ahụ.",
     "dots": "Jiri aka abụọ jikọọ ntụpọ ndị dị nso site n’akụkụ ruo n’etiti.",
-    "pictures": "Malite na ntụpọ ndị ahụ. See ọkara abụọ nke ihe osise ahụ n’otu oge. Soro akụ ndị ahụ.",
-    "twins": "Malite na ntụpọ ndị ahụ. See otu ọdịdị ahụ n'akụkụ abụọ n'otu oge. Soro akụ ndị ahụ."
+    "pictures": "Malite na ntụpọ ndị ahụ. Soro akụ ndị ahụ. See ọkara abụọ nke ihe osise ahụ n’otu oge. Buru ụzọ see ahịrị mpụta.",
+    "twins": "Malite na ntụpọ ndị ahụ. Soro akụ ndị ahụ. See otu ọdịdị ahụ n'akụkụ abụọ n'otu oge."
   },
   "level": "Ọkwa",
   "levels": ["Dị mfe", "N’etiti", "Siri ike"],
@@ -55,7 +55,7 @@
   "medical": "Mmega ndị a bụ mgbakwunye, ha anaghị anọchi ọgwụgwọ ndị ọkachamara. Jụọ ọkachamara na mgbake gbasara mmega na ọkwa kwesịrị gị.",
   "about": "Draw Again bụ ọrụ n’efu iji zụọ aka abụọ ịrụkọ ọrụ. Ezinụlọ na ndị ọrụ ahụike nwere ike ibipụta ole ha chọrọ. Enweghị ndebanye aha. Data na-anọ na ihe nchọgharị gị.",
   "rights": "Ihe ndị a dị n’okpuru CC BY-NC-SA 4.0. Ndị ọrụ ahụike nwere ike iji ha na ndị ọrịa mee ọgwụgwọ a na-akwụ ụgwọ. Ịregharị ma ọ bụ ikesa maka uru chọrọ ikike pụrụ iche. Ngwanrọ dị n’okpuru PolyForm Noncommercial 1.0.0.",
-  "contrib": "Mepụta oyiri na GitHub. Tinye mmega na geometry.ts ma ọ bụ tụgharịa oyiri locales/en.json. Mee npm test na npm run build ma mepee pull request.",
+  "contrib": "Mepụta oyiri na GitHub. Tinye mmega na pictures.ts / geometry.ts ma ọ bụ tụgharịa oyiri locales/en.json. Mee npm test na npm run build ma mepee pull request. Ule na-enyocha ihe osise ọ bụla dịka iwu ike dị na rules.ts.",
   "repo": "Ọrụ na GitHub",
   "license": "Ikikere ihe ọmụmụ",
   "code": "Ikikere ngwanrọ",

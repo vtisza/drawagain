@@ -25,14 +25,14 @@
     "objects": "Ebintu"
   },
   "tips": {
-    "waves": "Goberera amayengo gombi omulundi gumu okuva ku njuyi okudda wakati.",
-    "spirals": "Goberera ennyiriri zombi ezeetooloola okuva wakati okudda ebweru.",
-    "peaks": "Goberera ennyiriri z’ensozi zombi okuva ku njuyi okudda wakati.",
-    "hearts": "Tandikira mu kawonvu waggulu ogoberere emitima gyombi.",
-    "circles": "Tandikira waggulu odda munda omalirize enkulungo zombi.",
+    "waves": "Goberera amayengo gombi omulundi gumu okuva ku njuyi okudda wakati. Goberera obusaale.",
+    "spirals": "Goberera ennyiriri zombi ezeetooloola okuva wakati okudda ebweru. Goberera obusaale.",
+    "peaks": "Goberera ennyiriri z’ensozi zombi okuva ku njuyi okudda wakati. Goberera obusaale.",
+    "hearts": "Tandikira mu kawonvu waggulu ogoberere emitima gyombi. Goberera obusaale.",
+    "circles": "Tandikira waggulu odda munda omalirize enkulungo zombi. Goberera obusaale.",
     "dots": "Gatta obutonnyeze obuliraanaganye n’emikono gyombi okuva ku njuyi okudda wakati.",
-    "pictures": "Tandikira ku butonnyeze. Kuba ebitundu byombi eby’ekifaananyi omulundi gumu. Goberera obusaale.",
-    "twins": "Tandikira ku butonnyeze. Kuba ekifaananyi kye kimu ku njuyi zombi omulundi gumu. Goberera obusaale."
+    "pictures": "Tandikira ku butonnyeze. Goberera obusaale. Kuba ebitundu byombi eby’ekifaananyi omulundi gumu. Sooka okuba olukoloboze olw'ebweru.",
+    "twins": "Tandikira ku butonnyeze. Goberera obusaale. Kuba ekifaananyi kye kimu ku njuyi zombi omulundi gumu."
   },
   "level": "Eddaala",
   "levels": ["Kyangu", "Wakati", "Kizibu"],
@@ -53,7 +53,7 @@
   "medical": "Dduyiro ono wa kwongerako, tadda mu kifo kya bujjanjabi bwa bakugu. Buuza omukugu mu kuzzaawo obusobozi bwa mubiri ku dduyiro n’eddaala ebikusaanira.",
   "about": "Draw Again nteekateeka ya bwereere ey’okutendeka emikono okukolera awamu. Ab’omu maka n’abasawo basobola okukuba empapula ze beetaaga. Tewali kwewandiisa. Ebikwata ku ggwe bisigala mu browser.",
   "rights": "Ebikozesebwa biri wansi wa CC BY-NC-SA 4.0. Abasawo basobola okubikozesa n’abalwadde mu bujjanjabi obusasulirwa. Okuddamu okutunda oba okugabira abantu olw’amagoba kyetaagisa olukusa olulala. Pulogulaamu eri wansi wa PolyForm Noncommercial 1.0.0.",
-  "contrib": "Kola kkopi ku GitHub. Yongera dduyiro mu geometry.ts oba vvuunula kkopi ya locales/en.json. Kozesa npm test ne npm run build olwo oggule pull request.",
+  "contrib": "Kola kkopi ku GitHub. Yongera dduyiro mu pictures.ts / geometry.ts oba vvuunula kkopi ya locales/en.json. Kozesa npm test ne npm run build olwo oggule pull request. Ebigezo bikebera buli kifaananyi okusinziira ku mateeka g'obuzibu agali mu rules.ts.",
   "repo": "Enteekateeka ku GitHub",
   "license": "Olukusa lw’ebikozesebwa",
   "code": "Olukusa lwa pulogulaamu",

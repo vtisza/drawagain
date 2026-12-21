@@ -27,14 +27,14 @@
     "objects": "Objektuak"
   },
   "tips": {
-    "waves": "Jarraitu bi olatuei batera kanpoko puntuetatik erdirantz.",
-    "spirals": "Jarraitu bi espiralei erditik kanporantz.",
-    "peaks": "Jarraitu bi gailur-ilarei alboetatik erdirantz bi eskuekin.",
-    "hearts": "Hasi goiko koskan eta marraztu bi bihotzen ertzak batera.",
-    "circles": "Hasi goitik barrurantz eta osatu bi zirkuluak.",
+    "waves": "Jarraitu bi olatuei batera kanpoko puntuetatik erdirantz. Jarraitu geziei.",
+    "spirals": "Jarraitu bi espiralei erditik kanporantz. Jarraitu geziei.",
+    "peaks": "Jarraitu bi gailur-ilarei alboetatik erdirantz bi eskuekin. Jarraitu geziei.",
+    "hearts": "Hasi goiko koskan eta marraztu bi bihotzen ertzak batera. Jarraitu geziei.",
+    "circles": "Hasi goitik barrurantz eta osatu bi zirkuluak. Jarraitu geziei.",
     "dots": "Lotu ondoko puntuak bi eskuekin ertzetatik erdirantz.",
-    "pictures": "Hasi puntuetatik. Marraztu irudiaren bi erdiak batera. Jarraitu geziei.",
-    "twins": "Hasi puntuetatik. Marraztu forma bera bi aldeetan aldi berean. Jarraitu geziei."
+    "pictures": "Hasi puntuetatik. Jarraitu geziei. Marraztu irudiaren bi erdiak batera. Marraztu lehenik ingerada.",
+    "twins": "Hasi puntuetatik. Jarraitu geziei. Marraztu forma bera bi aldeetan aldi berean."
   },
   "level": "Zailtasuna",
   "levels": ["Erraza", "Ertaina", "Zaila"],
@@ -55,7 +55,7 @@
   "medical": "Ariketak osagarriak dira eta ez dute errehabilitazio profesionala ordezkatzen. Galdetu errehabilitazioko espezialistari zein ariketa eta maila komeni zaizkizun.",
   "about": "Draw Again eskuen koordinazioa lantzeko doako proiektua da. Familiek eta profesionalek nahi adina orri inprima ditzakete. Ez da erregistratu behar. Datuak nabigatzailean geratzen dira.",
   "rights": "Materialak CC BY-NC-SA 4.0 lizentziapean daude. Osasun-profesionalek pazienteekin erabil ditzakete ordaindutako saioetan. Merkataritza-helburuz birsaltzeko edo irabaziak lortzeko banatzeko aparteko baimena behar da. Softwarearen lizentzia PolyForm Noncommercial 1.0.0 da.",
-  "contrib": "Egin kopia GitHuben. Gehitu ariketak geometry.ts fitxategian edo itzuli locales/en.json fitxategiaren kopia. Exekutatu npm test eta npm run build eta bidali aldaketak bateratzeko eskaera.",
+  "contrib": "Egin kopia GitHuben. Gehitu ariketak pictures.ts / geometry.ts fitxategian edo itzuli locales/en.json fitxategiaren kopia. Exekutatu npm test eta npm run build eta bidali aldaketak bateratzeko eskaera. Probek marrazki bakoitza rules.ts-ko zailtasun-arauekin egiaztatzen dute.",
   "repo": "Proiektua GitHuben",
   "license": "Materialen lizentzia",
   "code": "Softwarearen lizentzia",

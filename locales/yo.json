@@ -21,14 +21,14 @@
     "objects": "Nǹkan"
   },
   "tips": {
-    "waves": "Tẹ̀ lé ìgbì méjèèjì lẹ́ẹ̀kan náà láti ẹ̀gbẹ́ sí àárín.",
-    "spirals": "Tẹ̀ lé ìlà yíyí méjèèjì láti àárín sí òde.",
-    "peaks": "Tẹ̀ lé àwọn òkè ní ìlà méjèèjì láti ẹ̀gbẹ́ sí àárín.",
-    "hearts": "Bẹ̀rẹ̀ ní kòtò òkè kí o sì tẹ̀ lé àwòrán ọkàn méjèèjì.",
-    "circles": "Bẹ̀rẹ̀ lókè sí inú kí o sì parí àyíká méjèèjì.",
+    "waves": "Tẹ̀ lé ìgbì méjèèjì lẹ́ẹ̀kan náà láti ẹ̀gbẹ́ sí àárín. Tẹ̀lé àwọn ọfà.",
+    "spirals": "Tẹ̀ lé ìlà yíyí méjèèjì láti àárín sí òde. Tẹ̀lé àwọn ọfà.",
+    "peaks": "Tẹ̀ lé àwọn òkè ní ìlà méjèèjì láti ẹ̀gbẹ́ sí àárín. Tẹ̀lé àwọn ọfà.",
+    "hearts": "Bẹ̀rẹ̀ ní kòtò òkè kí o sì tẹ̀ lé àwòrán ọkàn méjèèjì. Tẹ̀lé àwọn ọfà.",
+    "circles": "Bẹ̀rẹ̀ lókè sí inú kí o sì parí àyíká méjèèjì. Tẹ̀lé àwọn ọfà.",
     "dots": "Fi ọwọ́ méjèèjì so àwọn àmì tó sún mọ́ra pọ̀ láti ẹ̀gbẹ́ sí àárín.",
-    "pictures": "Bẹ̀rẹ̀ láti àwọn àmì. Ya ìdajì méjèèjì àwòrán náà lẹ́ẹ̀kan náà. Tẹ̀lé àwọn ọfà.",
-    "twins": "Bẹ̀rẹ̀ láti àwọn àmì. Ya àwòrán kan náà ní ẹ̀gbẹ́ méjèèjì ní àkókò kan náà. Tẹ̀lé àwọn ọfà."
+    "pictures": "Bẹ̀rẹ̀ láti àwọn àmì. Tẹ̀lé àwọn ọfà. Ya ìdajì méjèèjì àwòrán náà lẹ́ẹ̀kan náà. Kọ́kọ́ ya ìlà ìta.",
+    "twins": "Bẹ̀rẹ̀ láti àwọn àmì. Tẹ̀lé àwọn ọfà. Ya àwòrán kan náà ní ẹ̀gbẹ́ méjèèjì ní àkókò kan náà."
   },
   "level": "Ìpele",
   "levels": ["Rọrùn", "Àárín", "Líle"],
@@ -49,7 +49,7 @@
   "medical": "Àfikún ni àwọn ìdárayá yìí, wọn kò rọ́pò ìtọ́jú ìmúpadàbọ̀sípò. Bá onímọ̀ ìmúpadàbọ̀sípò sọ̀rọ̀ nípa ìdárayá àti ìpele tó yẹ fún ọ.",
   "about": "Draw Again jẹ́ iṣẹ́ ọ̀fẹ́ fún ìṣọ̀kan ọwọ́ méjèèjì. Ẹbí àti àwọn onímọ̀ ìlera lè tẹ̀ ẹ́ jáde bí wọ́n ṣe nílò. Kò sí ìforúkọsílẹ̀. Ìsọfúnni wà nínú aṣàwákiri rẹ.",
   "rights": "Àwọn ohun èlò wà lábẹ́ CC BY-NC-SA 4.0. Àwọn òṣìṣẹ́ ìlera lè lò wọ́n pẹ̀lú aláìsàn ní àkókò ìtọ́jú tí a ń sanwó fún. Àtúntà tàbí pínpín fún èrè nílò àṣẹ mìíràn. Ètò kọ̀ǹpútà wà lábẹ́ PolyForm Noncommercial 1.0.0.",
-  "contrib": "Ṣe ẹ̀dà lórí GitHub. Fi ìdárayá kún geometry.ts tàbí túmọ̀ ẹ̀dà locales/en.json. Ṣiṣe npm test àti npm run build, lẹ́yìn náà ṣí pull request.",
+  "contrib": "Ṣe ẹ̀dà lórí GitHub. Fi ìdárayá kún pictures.ts / geometry.ts tàbí túmọ̀ ẹ̀dà locales/en.json. Ṣiṣe npm test àti npm run build, lẹ́yìn náà ṣí pull request. Àwọn ìdánwò ń ṣàyẹ̀wò àwòrán kọ̀ọ̀kan pẹ̀lú àwọn òfin ìṣòro inú rules.ts.",
   "repo": "Iṣẹ́ lórí GitHub",
   "license": "Àṣẹ ohun èlò",
   "code": "Àṣẹ ètò",

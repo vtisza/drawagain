@@ -27,14 +27,14 @@
     "objects": "Mga butang"
   },
   "tips": {
-    "waves": "Sunda sing dungan ang duha ka balod halin sa higad pakadto sa tunga.",
-    "spirals": "Sunda ang duha ka espiral halin sa tunga paguwa.",
-    "peaks": "Sunda ang duha ka linya sang mga bukid halin sa higad pakadto sa tunga.",
-    "hearts": "Sunda ang duha ka tagipusuon halin sa uka sa ibabaw.",
-    "circles": "Sugdi sa ibabaw pasulod kag tapusa ang duha ka lingin.",
+    "waves": "Sunda sing dungan ang duha ka balod halin sa higad pakadto sa tunga. Sunda ang mga pana.",
+    "spirals": "Sunda ang duha ka espiral halin sa tunga paguwa. Sunda ang mga pana.",
+    "peaks": "Sunda ang duha ka linya sang mga bukid halin sa higad pakadto sa tunga. Sunda ang mga pana.",
+    "hearts": "Sunda ang duha ka tagipusuon halin sa uka sa ibabaw. Sunda ang mga pana.",
+    "circles": "Sugdi sa ibabaw pasulod kag tapusa ang duha ka lingin. Sunda ang mga pana.",
     "dots": "Sugpunga ang magkatupad nga mga tuldok gamit ang duha ka kamot halin sa higad pakadto sa tunga.",
-    "pictures": "Magsugod sa mga tuldok. Idrowing sing dungan ang duha ka tunga sang larawan. Sunda ang mga pana.",
-    "twins": "Magsugod sa mga tuldok. Idrowing ang pareho nga porma sa duha ka kilid sa pareho nga tion. Sunda ang mga pana."
+    "pictures": "Magsugod sa mga tuldok. Sunda ang mga pana. Idrowing sing dungan ang duha ka tunga sang larawan. Idrowing anay ang gwa nga linya.",
+    "twins": "Magsugod sa mga tuldok. Sunda ang mga pana. Idrowing ang pareho nga porma sa duha ka kilid sa pareho nga tion."
   },
   "level": "Antas",
   "levels": ["Mahapos", "Kasamtangan", "Mabudlay"],
@@ -55,7 +55,7 @@
   "medical": "Dugang lang ini nga mga ehersisyo kag indi tal-us sang propesyonal nga rehabilitasyon. Pamangkuta ang espesyalista sa rehabilitasyon kon ano nga ehersisyo kag antas ang bagay sa imo.",
   "about": "Ang Draw Again libre nga proyekto para sa koordinasyon sang mga kamot. Ang pamilya kag mga propesyonal makaprinta suno sa kinahanglanon. Wala sing rehistro. Ang datos nagapabilin sa browser.",
   "rights": "Mga materyal sa idalom sang CC BY-NC-SA 4.0. Magamit ini sang mga propesyonal sa panglawas upod sa mga pasyente sa bayad nga sesyon. Kinahanglan sang separado nga permiso para sa komersiyal nga pagbaligya liwat ukon pagpanagtag para sa ganansya. Software sa idalom sang PolyForm Noncommercial 1.0.0.",
-  "contrib": "Maghimo sang kopya sa GitHub. Magdugang sang ehersisyo sa geometry.ts ukon ibadbad ang kopya sang en.json. Padalagana ang npm test kag npm run build kag magbukas sang pull request.",
+  "contrib": "Maghimo sang kopya sa GitHub. Magdugang sang ehersisyo sa pictures.ts / geometry.ts ukon ibadbad ang kopya sang en.json. Padalagana ang npm test kag npm run build kag magbukas sang pull request. Ginausisa sang mga test ang kada drowing suno sa mga pagsulundan sa kabudlay sa rules.ts.",
   "repo": "Proyekto sa GitHub",
   "license": "Lisensya sang materyal",
   "code": "Lisensya sang software",

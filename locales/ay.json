@@ -31,14 +31,14 @@
     "objects": "Yänaka"
   },
   "tips": {
-    "waves": "Panpachani siqinak thiyat taypir mä pachan arkma.",
-    "spirals": "Pä muyuntat siqinaka taypit anqar arkma.",
-    "peaks": "Pä amparampi qullu patanak thiyat taypir arkma.",
-    "hearts": "Alay p’iyat qalltasaxa pä chuyma muyuntma.",
-    "circles": "Alayat manqhar qalltasaxa pä muyu tukuyma.",
+    "waves": "Panpachani siqinak thiyat taypir mä pachan arkma. Wach'inakar arkam.",
+    "spirals": "Pä muyuntat siqinaka taypit anqar arkma. Wach'inakar arkam.",
+    "peaks": "Pä amparampi qullu patanak thiyat taypir arkma. Wach'inakar arkam.",
+    "hearts": "Alay p’iyat qalltasaxa pä chuyma muyuntma. Wach'inakar arkam.",
+    "circles": "Alayat manqhar qalltasaxa pä muyu tukuyma. Wach'inakar arkam.",
     "dots": "Pä amparampi jak’ankir ch’aqanaka thiyat taypir mayachma.",
-    "pictures": "Ch’aqanakat qalltma. Jamuqan pä chikat mä pachan qillqma. Wach'inakar arkam.",
-    "twins": "Ch’aqanakat qalltma. Pä tuqinsa pachpa uñnaqa mä pachan dibujam. Wach'inakar arkam."
+    "pictures": "Ch’aqanakat qalltma. Wach'inakar arkam. Jamuqan pä chikat mä pachan qillqma. Nayraqatax anqa siqi dibujam.",
+    "twins": "Ch’aqanakat qalltma. Wach'inakar arkam. Pä tuqinsa pachpa uñnaqa mä pachan dibujam."
   },
   "level": "Ch’ama",
   "levels": ["Jasa", "Taypi", "Ch’ama"],
@@ -59,7 +59,7 @@
   "medical": "Aka lurañanakaxa yanapt’akiwa, janiwa yatxatat jaqina rehabilitación lurawip lantïkiti. Kawkïr lurañasa, qhawqha ch’amasa walïspa uk yatxatatar jiskt’ma.",
   "about": "Draw Again pä ampara mayacht’añataki inaki luräwiwa. Familianakasa qullirinakasa munapki ukham imprimiñataki. Janiw qillqayasiñax wakiskiti. Yatiyäwinaka navegador ukan qhipari.",
   "rights": "Laphinakaxa CC BY-NC-SA 4.0 ukankiwa. Qullirinakaxa qullqit qullkasasa usutanakampi apnaqapxaspawa. Aljañataki mayampi aljañasa qullqi katuqañataki jaljañasa yaqha iyawsäwi muni. Programa PolyForm Noncommercial 1.0.0 ukankiwa.",
-  "contrib": "GitHub ukan copia lurma. geometry.ts ukar lurañ yapxatma jan ukax locales/en.json copiap yaqha arur jaqukipma. npm test ukat npm run build apnaqma, pull request apayma.",
+  "contrib": "GitHub ukan copia lurma. pictures.ts / geometry.ts ukar lurañ yapxatma jan ukax locales/en.json copiap yaqha arur jaqukipma. npm test ukat npm run build apnaqma, pull request apayma. Yant'anakax sapa dibujo rules.ts ukan ch'amäña kamachinakampiw uñakipi.",
   "repo": "GitHub luräwi",
   "license": "Laphinakan iyawsäwipa",
   "code": "Programa iyawsäwi",

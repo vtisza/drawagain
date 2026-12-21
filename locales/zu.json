@@ -21,14 +21,14 @@
     "objects": "Izinto"
   },
   "tips": {
-    "waves": "Landela amagagasi womabili kanyekanye usuka emaphethelweni uya phakathi.",
-    "spirals": "Landela imigqa yomibili ezungezayo usuka phakathi uya ngaphandle.",
-    "peaks": "Landela imigqa yomibili yeziqongo usuka emaphethelweni uya phakathi.",
-    "hearts": "Qala esikhaleni esiphezulu ulandele izinhliziyo zombili.",
-    "circles": "Qala phezulu uye ngaphakathi bese uqedela izindilinga zombili.",
+    "waves": "Landela amagagasi womabili kanyekanye usuka emaphethelweni uya phakathi. Landela imicibisholo.",
+    "spirals": "Landela imigqa yomibili ezungezayo usuka phakathi uya ngaphandle. Landela imicibisholo.",
+    "peaks": "Landela imigqa yomibili yeziqongo usuka emaphethelweni uya phakathi. Landela imicibisholo.",
+    "hearts": "Qala esikhaleni esiphezulu ulandele izinhliziyo zombili. Landela imicibisholo.",
+    "circles": "Qala phezulu uye ngaphakathi bese uqedela izindilinga zombili. Landela imicibisholo.",
     "dots": "Xhumanisa amachashazi alandelanayo ngezandla zombili usuka emaphethelweni uya phakathi.",
-    "pictures": "Qala emachashazini. Dweba izingxenye zombili zesithombe kanyekanye. Landela imicibisholo.",
-    "twins": "Qala emachashazini. Dweba isimo esifanayo ezinhlangothini zombili ngesikhathi esisodwa. Landela imicibisholo."
+    "pictures": "Qala emachashazini. Landela imicibisholo. Dweba izingxenye zombili zesithombe kanyekanye. Qala ngokudweba umugqa wangaphandle.",
+    "twins": "Qala emachashazini. Landela imicibisholo. Dweba isimo esifanayo ezinhlangothini zombili ngesikhathi esisodwa."
   },
   "level": "Izinga",
   "levels": ["Kulula", "Kuphakathi", "Kunzima"],
@@ -49,7 +49,7 @@
   "medical": "Lezi zivivinyo ziyisengezo kuphela. Azithathi indawo yokwelashwa ngochwepheshe. Buza uchwepheshe wokubuyisela amakhono ngezivivinyo nezinga elikufanele.",
   "about": "I-Draw Again iwuhlelo lwamahhala lokuqeqesha izandla ukuba zisebenze ndawonye. Imindeni nochwepheshe bangaphrinta ngokwesidingo. Akudingi ukubhalisa. Idatha ihlala kusiphequluli.",
   "rights": "Izinto zokusebenza zingaphansi kwe-CC BY-NC-SA 4.0. Abasebenzi bezempilo bangazisebenzisa neziguli ekwelashweni okukhokhelwayo. Ukuthengisa kabusha noma ukusabalalisa ngenzuzo kudinga imvume ehlukile. Isofthiwe ingaphansi kwe-PolyForm Noncommercial 1.0.0.",
-  "contrib": "Yenza ikhophi ku-GitHub. Engeza izivivinyo ku-geometry.ts noma uhumushe ikhophi ye-locales/en.json. Sebenzisa npm test no-npm run build bese uvula i-pull request.",
+  "contrib": "Yenza ikhophi ku-GitHub. Engeza izivivinyo ku-pictures.ts / geometry.ts noma uhumushe ikhophi ye-locales/en.json. Sebenzisa npm test no-npm run build bese uvula i-pull request. Izivivinyo zihlola umdwebo ngamunye ngokwemithetho yobunzima ku-rules.ts.",
   "repo": "Iphrojekthi ku-GitHub",
   "license": "Ilayisensi yezivivinyo",
   "code": "Ilayisensi yesofthiwe",
