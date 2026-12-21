@@ -374,7 +374,7 @@ function App() {
       ).save(
         "Draw-Again-" + lang + "-" + (single ? sheet.item : seed) + ".pdf",
       );
-      track("workbook_download", details);
+      track("workbook_download", { ...details, site_language: lang });
     } catch (e) {
       console.error(e);
       track("download_failed", details);
