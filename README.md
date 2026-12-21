@@ -6,13 +6,13 @@ Only the selected translation is fetched at startup. The browser keeps loaded di
 
 ## Local development
 
-Use Node.js 24 and npm. Run `npm ci`, then `npm run dev` and open the local address it prints. Run `npm test` for generator and PDF checks. Run `npm run build` for type checking and static output in dist. Use `npx vite preview` to serve the build over HTTP.
+Use Node.js 24 and npm. Run `npm ci`, then `npm run dev` and open the local address it prints. Run `npm test` for generator, difficulty rule, translation and PDF checks. Run `npm run build` for type checking and static output in dist. Use `npx vite preview` to serve the build over HTTP.
 
-Optional browser smoke test on Linux with Chromium installed at /usr/bin/chromium and Vite running on localhost port 5173: run `node check.mjs`. It writes a screenshot and sample PDFs to the system temporary directory.
+Optional browser smoke test with Chromium at /usr/bin/chromium (or set `CHROMIUM` to its path, as for the checks below) and Vite running on localhost port 5173: run `node check.mjs`. It writes a screenshot and sample PDFs to the system temporary directory.
 
 ## Regional language checks
 
-Start the production build with `npx vite preview --host 127.0.0.1 --port 4176` after building, then run `node regional-check.mjs` with Chromium installed. This checks localized mobile downloads for the 37 latest additions and the existing regional test set. Sample PDFs are saved under the system temporary directory. With the same preview running, use `node translation-check.mjs` to verify initial requests, caching, fallback, retry and PDF export with the HTTP cache disabled.
+Start the production build with `npx vite preview --host 127.0.0.1 --port 4176` after building, then run `node regional-check.mjs` with Chromium installed (set `CHROMIUM` if it is not at /usr/bin/chromium). This checks localized mobile downloads for the 37 latest additions and the existing regional test set. Sample PDFs are saved under the system temporary directory. With the same preview running, use `node translation-check.mjs` to verify initial requests, caching, fallback, retry and PDF export with the HTTP cache disabled.
 
 Arabic, Persian, Dari, Hebrew, Sorani Kurdish, Pashto, Urdu, Sindhi and Uyghur use right-to-left navigation while the exercise paths keep their original orientation. For the languages mapped in `scripts.ts`, the browser shapes text with bundled Noto fonts and prints the localized blocks as high-resolution images. These blocks cannot be selected as PDF text. The same instructions are available as accessible HTML on the website. The exercises remain vector drawings. Use a current browser with Intl.Segmenter support. Translations are drafts pending review by fluent speakers.
 
@@ -24,7 +24,7 @@ Put the contents of this folder at the root of a public GitHub repository. Selec
 
 ## Contributing
 
-Fork the repository, use a topic branch and submit a pull request with your test results. Read [the design decision](ARCHITECTURE.md). Exercises are grouped in `exercises.ts`: Lines, Shapes, Animals, Nature and Objects. Add a generated pattern in geometry.ts, assign it to a group in `exercises.ts`, add its name and short tip to each dictionary, and add coverage in test.ts. Group cards in the library are drawn from the exercises themselves.
+Fork the repository, use a topic branch and submit a pull request with your test results. Read [the design decision](ARCHITECTURE.md). Exercises are grouped in `exercises.ts`: Lines, Shapes, Animals, Nature and Objects. Add a generated pattern in geometry.ts, assign it to a group in `exercises.ts`, add its name and short tip to each dictionary, and add coverage in test.ts. The shared difficulty test checks every pattern against `rules.ts` automatically, so size and spacing must follow from those limits. Group cards in the library are drawn from the exercises themselves.
 
 ### Pictures and shapes
 

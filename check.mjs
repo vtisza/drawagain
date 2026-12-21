@@ -1,6 +1,6 @@
 import { chromium } from "playwright";
 const b = await chromium.launch({
-  executablePath: "/usr/bin/chromium",
+  executablePath: process.env.CHROMIUM || "/usr/bin/chromium",
   args: [],
 });
 try {

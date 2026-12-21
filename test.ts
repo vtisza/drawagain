@@ -11,6 +11,10 @@ import {
   sheetPaths,
   groupOf,
   isFamily,
+  arrow,
+  guideLine,
+  dotsOnly,
+  tip,
 } from "./exercises.ts";
 import { pictures, pictureIds, flatten, findPicture } from "./pictures.ts";
 import { check, limits, length, turns } from "./rules.ts";
@@ -82,6 +86,37 @@ test("every task follows the difficulty rules of its level", () => {
     assert(limits[0][key] < limits[1][key] && limits[1][key] < limits[2][key]);
   assert(limits[0].clearance > limits[1].clearance);
   assert(limits[1].clearance > limits[2].clearance);
+});
+test("arrows, guide lines and hand reminders support the instructions", () => {
+  // The arrowhead sits a few units along the stroke and points along it.
+  const [a, head, b] = arrow([
+    [10, 10],
+    [40, 10],
+  ]);
+  assert.deepEqual(head, [16, 10]);
+  assert(a[0] < head[0] && b[0] < head[0] && a[1] !== b[1]);
+  // It follows sparse lines like peaks instead of jumping to a corner.
+  assert.equal(
+    arrow([
+      [0, 0],
+      [0, 50],
+      [50, 50],
+    ])[1][0],
+    0,
+  );
+  // Only beginner connect-the-dots pages get a guide line.
+  const dots = { group: "lines", item: "dots" } as const;
+  assert(guideLine(dots, 0) && !guideLine(dots, 1) && dotsOnly(dots));
+  assert(!guideLine({ group: "lines", item: "waves" }, 0));
+  // Single sheets have no cover page, so they say which hand goes where.
+  for (const sheet of [
+    { group: "animals", item: "butterfly" },
+    { group: "shapes", item: "square" },
+    { group: "lines", item: "waves" },
+  ] as const) {
+    assert(!tip(en, sheet).includes(en.hands));
+    assert(tip(en, sheet, true).endsWith(en.hands));
+  }
 });
 test("pictures are mirrored, sized and placed for both hands", () => {
   assert.deepEqual(flatten("M0 0 L10 0 l0 10 H0 Z", 100), [
