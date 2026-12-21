@@ -1,10 +1,10 @@
 import { shapedText, type Script } from "./shaped.ts";
 import { jsPDF } from "jspdf";
-import { generate, type Family } from "./geometry.ts";
+import { sheetPaths, tipKey, type Sheet } from "./exercises.ts";
 import type en from "./locales/en.json";
 export function workbook(
   t: typeof en,
-  pages: Family[],
+  pages: Sheet[],
   level: number,
   seed: number,
   letter: boolean,
@@ -52,11 +52,12 @@ export function workbook(
     block(t.rights, y, 11);
     footer();
   }
-  pages.forEach((kind, i) => {
+  pages.forEach((sheet, i) => {
+    const kind = sheet.kind;
     if (i || !single) pdf.addPage();
     const start = block(t.names[kind], 22, 23);
     const end = block(
-      t.tips[kind],
+      t.tips[tipKey(kind)],
       draw ? start : Math.max(35, start - 4),
       large ? 19 : 15,
     );
@@ -68,7 +69,7 @@ export function workbook(
       .setLineJoin("round")
       .setLineWidth(bold ? 1.35 : 0.72)
       .setDrawColor(65);
-    for (const line of generate(kind, level, seed + i)) {
+    for (const line of sheetPaths(sheet, level, seed + i)) {
       const [x, y] = line[0];
       if (kind !== "dots") {
         pdf.setLineDashPattern([3, 3], 0);

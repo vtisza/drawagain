@@ -13,7 +13,11 @@
     "peaks": "Biergspëtzten",
     "hearts": "Gespigelt Häerzer",
     "circles": "Kreesser",
-    "dots": "Punkte verbannen"
+    "dots": "Punkte verbannen",
+    "pictures": "Biller",
+    "animals": "Déieren",
+    "nature": "Natur",
+    "objects": "Géigestänn"
   },
   "tips": {
     "waves": "Fuer béid Welle gläichzäiteg vun de baussenzege Punkten an d’Mëtt no.",
@@ -21,7 +25,8 @@
     "peaks": "Fuer béid Reie vu Biergspëtzte vum Rand an d’Mëtt no.",
     "hearts": "Fänk uewen an der Kerb un an zeechen déi zwee Häerzer no.",
     "circles": "Fänk uewen no bannen un a maach béid Kreesser fäerdeg.",
-    "dots": "Verbann d’Nopeschpunkte mat béiden Hänn vum Rand an d’Mëtt."
+    "dots": "Verbann d’Nopeschpunkte mat béiden Hänn vum Rand an d’Mëtt.",
+    "pictures": "Fänkt bei de Punkten un. Fuert béid Biller gläichzäiteg no, eng Linn no där anerer."
   },
   "level": "Schwieregkeet",
   "levels": ["Einfach", "Mëttel", "Schwéier"],

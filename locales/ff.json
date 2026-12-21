@@ -13,7 +13,11 @@
     "peaks": "Ko’e kaaƴe",
     "hearts": "Ɓerɗe ɗiɗi",
     "circles": "Mbiloodi",
-    "dots": "Jokku toɓɓe"
+    "dots": "Jokku toɓɓe",
+    "pictures": "Nataale",
+    "animals": "Kulle",
+    "nature": "Aduna",
+    "objects": "Kuuje"
   },
   "tips": {
     "waves": "Rew e ɓoggi ndiyam ɗiɗi ɗii e sahaa gooto gila e seraaji haa e hakkunde.",
@@ -21,7 +25,8 @@
     "peaks": "Rew e gorol kaaƴe kala gila e seraaji haa e hakkunde.",
     "hearts": "Fuɗɗo e woɗɗere dow ndee kadi rew e ɓerɗe ɗiɗi ɗee.",
     "circles": "Fuɗɗo dow faade nder kadi timmin mbiloodi ɗiɗi ɗii.",
-    "dots": "Huutoro juuɗe ɗiɗi ngam jokkude toɓɓe dennduɗe gila e seraaji haa e hakkunde."
+    "dots": "Huutoro juuɗe ɗiɗi ngam jokkude toɓɓe dennduɗe gila e seraaji haa e hakkunde.",
+    "pictures": "Fuɗɗo e toɓɓe ɗee. Rew e nataale ɗiɗi ɗee e sahaa gooto, diidol gooto e gooto."
   },
   "level": "Daraja",
   "levels": ["Hoyɗum", "Hakkunde", "Saɗtudum"],

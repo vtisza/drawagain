@@ -13,7 +13,11 @@
     "peaks": "Bjergtoppe",
     "hearts": "Spejlede hjerter",
     "circles": "Cirkler",
-    "dots": "Forbind prikker"
+    "dots": "Forbind prikker",
+    "pictures": "Billeder",
+    "animals": "Dyr",
+    "nature": "Natur",
+    "objects": "Ting"
   },
   "tips": {
     "waves": "Følg begge bølger samtidig fra kanterne mod midten.",
@@ -21,7 +25,8 @@
     "peaks": "Følg begge bjerglinjer fra kanterne mod midten.",
     "hearts": "Følg begge hjerter fra hakket øverst.",
     "circles": "Start øverst, gå indad og tegn begge cirkler færdige.",
-    "dots": "Forbind prikkerne i rækkefølge med begge hænder fra kanterne mod midten."
+    "dots": "Forbind prikkerne i rækkefølge med begge hænder fra kanterne mod midten.",
+    "pictures": "Start ved prikkerne. Følg begge billeder samtidig, én linje ad gangen."
   },
   "level": "Niveau",
   "levels": ["Begynder", "Mellem", "Øvet"],

@@ -13,7 +13,11 @@
     "peaks": "Mountain top",
     "hearts": "Two heart shapes",
     "circles": "Circle dem",
-    "dots": "Join di dots"
+    "dots": "Join di dots",
+    "pictures": "Picture dem",
+    "animals": "Animal dem",
+    "nature": "Nature",
+    "objects": "Tins"
   },
   "tips": {
     "waves": "Follow di two waves together from di outside dots go middle.",
@@ -21,7 +25,8 @@
     "peaks": "Follow di two rows of mountain top from side go middle.",
     "hearts": "Start for di small bend on top and trace di two heart shapes.",
     "circles": "Start from top, move inside and finish di two circles.",
-    "dots": "Use your two hands join di dots wey near each other from side go middle."
+    "dots": "Use your two hands join di dots wey near each other from side go middle.",
+    "pictures": "Start from di dots. Follow di two pictures together, one line at a time."
   },
   "level": "Level",
   "levels": ["Easy", "Middle", "Hard"],

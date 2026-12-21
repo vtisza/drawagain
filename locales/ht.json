@@ -13,7 +13,11 @@
     "peaks": "Tèt mòn",
     "hearts": "Kè simetrik",
     "circles": "Sèk",
-    "dots": "Konekte pwen yo"
+    "dots": "Konekte pwen yo",
+    "pictures": "Desen",
+    "animals": "Bèt",
+    "nature": "Lanati",
+    "objects": "Objè"
   },
   "tips": {
     "waves": "Swiv toude vag yo ansanm soti nan pwen deyò yo pou rive nan mitan.",
@@ -21,7 +25,8 @@
     "peaks": "Swiv de ranje tèt mòn yo soti sou kote pou rive nan mitan.",
     "hearts": "Kòmanse nan ti twou anlè a epi trase kontou toude kè yo.",
     "circles": "Kòmanse anlè, ale anndan epi fin trase toude sèk yo.",
-    "dots": "Konekte pwen youn bò lòt yo ak toude men soti sou kote pou rive nan mitan."
+    "dots": "Konekte pwen youn bò lòt yo ak toude men soti sou kote pou rive nan mitan.",
+    "pictures": "Kòmanse nan pwen yo. Swiv toude desen yo ansanm, yon liy apre lòt."
   },
   "level": "Nivo",
   "levels": ["Fasil", "Mwayen", "Difisil"],

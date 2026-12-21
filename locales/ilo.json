@@ -19,7 +19,11 @@
     "peaks": "Dagiti tuktok",
     "hearts": "Agsango a puso",
     "circles": "Dagiti sirkulo",
-    "dots": "Pagsilpoem dagiti punto"
+    "dots": "Pagsilpoem dagiti punto",
+    "pictures": "Dagiti ladawan",
+    "animals": "Dagiti animal",
+    "nature": "Nakaparsuaan",
+    "objects": "Dagiti banag"
   },
   "tips": {
     "waves": "Surotem a sangkamaysa dagiti dua a dalluyon manipud iti igid agingga iti tengnga.",
@@ -27,7 +31,8 @@
     "peaks": "Surotem dagiti dua a linia ti tuktok manipud iti igid agingga iti tengnga.",
     "hearts": "Surotem dagiti dua a puso manipud iti lungbo iti ngato.",
     "circles": "Mangrugika iti ngato nga agturong iti uneg ket kompletuem dagiti dua a sirkulo.",
-    "dots": "Pagsilpoem dagiti agsasaruno a punto babaen ti dua nga imam manipud iti igid agingga iti tengnga."
+    "dots": "Pagsilpoem dagiti agsasaruno a punto babaen ti dua nga imam manipud iti igid agingga iti tengnga.",
+    "pictures": "Mangrugi kadagiti punto. Surotem a sangkamaysa ti dua a ladawan, maysa a linia iti tunggal gundaway."
   },
   "level": "Antas",
   "levels": ["Nalaka", "Kalkalainganna", "Narigat"],

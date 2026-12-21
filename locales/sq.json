@@ -13,7 +13,11 @@
     "peaks": "Maja",
     "hearts": "Zemra simetrike",
     "circles": "Rrathë",
-    "dots": "Lidh pikat"
+    "dots": "Lidh pikat",
+    "pictures": "Figura",
+    "animals": "Kafshë",
+    "nature": "Natyrë",
+    "objects": "Objekte"
   },
   "tips": {
     "waves": "Ndiq të dyja valët njëkohësisht nga skajet drejt mesit.",
@@ -21,7 +25,8 @@
     "peaks": "Ndiq të dy rreshtat e majave nga skajet drejt mesit.",
     "hearts": "Vizato të dyja zemrat duke nisur nga zgavra sipër.",
     "circles": "Nis nga lart drejt brendësisë dhe plotëso të dy rrathët.",
-    "dots": "Lidh pikat fqinje me të dyja duart nga skajet drejt mesit."
+    "dots": "Lidh pikat fqinje me të dyja duart nga skajet drejt mesit.",
+    "pictures": "Fillo nga pikat. Ndiq të dyja figurat njëkohësisht, vijë pas vije."
   },
   "level": "Niveli",
   "levels": ["Fillestar", "Mesatar", "I avancuar"],

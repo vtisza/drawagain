@@ -13,7 +13,11 @@
     "peaks": "To tamewo",
     "hearts": "Dzi eve",
     "circles": "Gagãwo",
-    "dots": "Ƒo dzesiwo ƒu"
+    "dots": "Ƒo dzesiwo ƒu",
+    "pictures": "Nɔnɔmetatawo",
+    "animals": "Lãwo",
+    "nature": "Dzɔdzɔme",
+    "objects": "Nuwo"
   },
   "tips": {
     "waves": "Kplɔ ƒutsotso eveawo ɖo zi ɖeka tso axawo dzi yi titina.",
@@ -21,7 +25,8 @@
     "peaks": "Kplɔ to tame ƒe fli eveawo ɖo tso axawo dzi yi titina.",
     "hearts": "Dze egɔme le do si le dzi la me eye nàkplɔ dzi eveawo ɖo.",
     "circles": "Dze egɔme le dzi yi eme eye nàwu gagã eveawo nu.",
-    "dots": "Zã asi eveawo nàƒo dzesi siwo te ɖe wo nɔewo ŋu la ƒu tso axawo dzi yi titina."
+    "dots": "Zã asi eveawo nàƒo dzesi siwo te ɖe wo nɔewo ŋu la ƒu tso axawo dzi yi titina.",
+    "pictures": "Dze egɔme le dzesiawo gbɔ. Kplɔ nɔnɔmetata eveawo ɖo zi ɖeka, fli ɖeka ɖeka."
   },
   "level": "Ɖoƒe",
   "levels": ["Bɔbɔe", "Titina", "Sesẽ"],

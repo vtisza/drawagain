@@ -19,7 +19,11 @@
     "peaks": "Mga tuktok",
     "hearts": "Magkaharap na puso",
     "circles": "Mga bilog",
-    "dots": "Pagdugtungin ang mga tuldok"
+    "dots": "Pagdugtungin ang mga tuldok",
+    "pictures": "Mga larawan",
+    "animals": "Mga hayop",
+    "nature": "Kalikasan",
+    "objects": "Mga bagay"
   },
   "tips": {
     "waves": "Sabay na sundan ang dalawang alon mula sa gilid papagitna.",
@@ -27,7 +31,8 @@
     "peaks": "Sundan ang dalawang hanay ng mga tuktok mula sa gilid papagitna.",
     "hearts": "Bakatin ang dalawang puso mula sa uka sa itaas.",
     "circles": "Magsimula sa itaas papaloob at buuin ang dalawang bilog.",
-    "dots": "Gamit ang dalawang kamay, pagdugtungin ang magkatabing tuldok mula sa gilid papagitna."
+    "dots": "Gamit ang dalawang kamay, pagdugtungin ang magkatabing tuldok mula sa gilid papagitna.",
+    "pictures": "Magsimula sa mga tuldok. Sabay na sundan ang dalawang larawan, isang linya sa bawat pagkakataon."
   },
   "level": "Antas",
   "levels": ["Panimula", "Katamtaman", "Mahirap"],

@@ -13,7 +13,11 @@
     "peaks": "Qċaċet",
     "hearts": "Qlub riflessi",
     "circles": "Ċrieki",
-    "dots": "Għaqqad it-tikek"
+    "dots": "Għaqqad it-tikek",
+    "pictures": "Stampi",
+    "animals": "Annimali",
+    "nature": "Natura",
+    "objects": "Oġġetti"
   },
   "tips": {
     "waves": "Segwi ż-żewġ mewġiet flimkien mit-truf lejn in-nofs.",
@@ -21,7 +25,8 @@
     "peaks": "Segwi ż-żewġ ringieli ta’ qċaċet mit-truf lejn in-nofs.",
     "hearts": "Għaddi fuq iż-żewġ qlub mill-ħofra ta’ fuq.",
     "circles": "Ibda minn fuq lejn ġewwa u lesti ż-żewġ ċrieki.",
-    "dots": "Għaqqad it-tikek fl-ordni biż-żewġ idejn mit-truf lejn in-nofs."
+    "dots": "Għaqqad it-tikek fl-ordni biż-żewġ idejn mit-truf lejn in-nofs.",
+    "pictures": "Ibda mit-tikek. Segwi ż-żewġ stampi flimkien, linja waħda kull darba."
   },
   "level": "Livell",
   "levels": ["Bidu", "Intermedju", "Avvanzat"],

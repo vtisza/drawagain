@@ -13,7 +13,11 @@
     "peaks": "Beanna",
     "hearts": "Croíthe scáthánacha",
     "circles": "Ciorcail",
-    "dots": "Ceangail na poncanna"
+    "dots": "Ceangail na poncanna",
+    "pictures": "Pictiúir",
+    "animals": "Ainmhithe",
+    "nature": "Nádúr",
+    "objects": "Rudaí"
   },
   "tips": {
     "waves": "Lean an dá thonn le chéile ó na himill go dtí an lár.",
@@ -21,7 +25,8 @@
     "peaks": "Lean an dá shraith beann ó na himill go dtí an lár.",
     "hearts": "Rianaigh an dá chroí ón eang ag an mbarr.",
     "circles": "Tosaigh ag an mbarr, bog isteach agus críochnaigh an dá chiorcal.",
-    "dots": "Ceangail na poncanna in ord leis an dá lámh ó na himill go dtí an lár."
+    "dots": "Ceangail na poncanna in ord leis an dá lámh ó na himill go dtí an lár.",
+    "pictures": "Tosaigh ag na poncanna. Lean an dá phictiúr le chéile, líne amháin ag an am."
   },
   "level": "Leibhéal",
   "levels": ["Tosaitheoir", "Meánleibhéal", "Ardleibhéal"],

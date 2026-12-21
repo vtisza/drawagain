@@ -13,7 +13,11 @@
     "peaks": "Vrhovi",
     "hearts": "Simetrična srca",
     "circles": "Kružnice",
-    "dots": "Spoji tačke"
+    "dots": "Spoji tačke",
+    "pictures": "Slike",
+    "animals": "Životinje",
+    "nature": "Priroda",
+    "objects": "Predmeti"
   },
   "tips": {
     "waves": "Prati oba talasa istovremeno od ivica ka sredini.",
@@ -21,7 +25,8 @@
     "peaks": "Prati oba niza vrhova od ivica ka sredini.",
     "hearts": "Ocrtaj oba srca od gornjeg udubljenja.",
     "circles": "Kreni odozgo ka unutra i dovrši obje kružnice.",
-    "dots": "Spoji susjedne tačke objema rukama od ivica ka sredini."
+    "dots": "Spoji susjedne tačke objema rukama od ivica ka sredini.",
+    "pictures": "Počni od tačaka. Prati obje slike istovremeno, liniju po liniju."
   },
   "level": "Težina",
   "levels": ["Početna", "Srednja", "Napredna"],

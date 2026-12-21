@@ -13,7 +13,11 @@
     "peaks": "Bergstoppar",
     "hearts": "Spegelvända hjärtan",
     "circles": "Cirklar",
-    "dots": "Förbind punkter"
+    "dots": "Förbind punkter",
+    "pictures": "Bilder",
+    "animals": "Djur",
+    "nature": "Natur",
+    "objects": "Föremål"
   },
   "tips": {
     "waves": "Följ båda vågorna samtidigt från ytterkanterna mot mitten.",
@@ -21,7 +25,8 @@
     "peaks": "Följ båda bergslinjerna utifrån mot mitten.",
     "hearts": "Följ båda hjärtana från skåran upptill.",
     "circles": "Börja upptill, gå inåt och följ båda cirklarna runt.",
-    "dots": "Förbind punkterna i tur och ordning med båda händerna utifrån mot mitten."
+    "dots": "Förbind punkterna i tur och ordning med båda händerna utifrån mot mitten.",
+    "pictures": "Börja vid punkterna. Följ båda bilderna samtidigt, en linje i taget."
   },
   "level": "Nivå",
   "levels": ["Nybörjare", "Medel", "Avancerad"],

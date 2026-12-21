@@ -19,7 +19,11 @@
     "peaks": "Choʻqqilar",
     "hearts": "Simmetrik yuraklar",
     "circles": "Aylanalar",
-    "dots": "Nuqtalarni ulang"
+    "dots": "Nuqtalarni ulang",
+    "pictures": "Rasmlar",
+    "animals": "Hayvonlar",
+    "nature": "Tabiat",
+    "objects": "Buyumlar"
   },
   "tips": {
     "waves": "Ikki toʻlqin boʻylab bir vaqtda chetdan oʻrtaga chizing.",
@@ -27,7 +31,8 @@
     "peaks": "Ikki qoʻlda choʻqqilar boʻylab chetdan oʻrtaga chizing.",
     "hearts": "Yuqoridagi chuqurchadan boshlab ikkala yurakni chizib chiqing.",
     "circles": "Yuqoridan ichkariga yoʻnalib ikkala aylanani tugating.",
-    "dots": "Ikki qoʻlda yonma-yon nuqtalarni chetdan oʻrtaga ulang."
+    "dots": "Ikki qoʻlda yonma-yon nuqtalarni chetdan oʻrtaga ulang.",
+    "pictures": "Nuqtalardan boshlang. Ikki rasm boʻylab bir vaqtda, chiziqma-chiziq chizing."
   },
   "level": "Daraja",
   "levels": ["Oson", "Oʻrtacha", "Qiyin"],

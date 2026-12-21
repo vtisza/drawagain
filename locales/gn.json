@@ -19,7 +19,11 @@
     "peaks": "Yvyty ru’ã",
     "hearts": "Mokõi korasõ",
     "circles": "Kora",
-    "dots": "Embojoaju umi kyta"
+    "dots": "Embojoaju umi kyta",
+    "pictures": "Ta’ãngakuéra",
+    "animals": "Mymbakuéra",
+    "nature": "Ñande Yvy",
+    "objects": "Mba’ekuéra"
   },
   "tips": {
     "waves": "Ehapykueho mokõive y apeno oñondive ijykégui mbytépe.",
@@ -27,7 +31,8 @@
     "peaks": "Nde po mokõivépe ehapykueho yvyty ru’ã ijykégui mbytépe.",
     "hearts": "Eñepyrũ yvate ikarẽháme ha embojere mokõive korasõ.",
     "circles": "Eñepyrũ yvatégui hyepýpe ha emohu’ã mokõive kora.",
-    "dots": "Nde po mokõivépe embojoaju kyta ojoykéregua ijykégui mbytépe."
+    "dots": "Nde po mokõivépe embojoaju kyta ojoykéregua ijykégui mbytépe.",
+    "pictures": "Eñepyrũ kytágui. Ehapykueho mokõive ta’ãnga oñondive, peteĩteĩ."
   },
   "level": "Asta",
   "levels": ["Ndahasýi", "Mbyte", "Hasy"],

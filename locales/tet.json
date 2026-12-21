@@ -13,7 +13,11 @@
     "peaks": "Foho tutun",
     "hearts": "Fuan simétriku",
     "circles": "Sírkulu",
-    "dots": "Liga pontu sira"
+    "dots": "Liga pontu sira",
+    "pictures": "Imajen",
+    "animals": "Animál",
+    "nature": "Natureza",
+    "objects": "Sasán"
   },
   "tips": {
     "waves": "Tuir laloran rua hamutuk husi ninin ba klaran.",
@@ -21,7 +25,8 @@
     "peaks": "Tuir liña foho rua husi ninin ba klaran.",
     "hearts": "Dezeña fuan rua husi kle’an iha leten.",
     "circles": "Hahú iha leten ba laran no kompleta sírkulu rua.",
-    "dots": "Liga pontu besik malu ho liman rua husi ninin ba klaran."
+    "dots": "Liga pontu besik malu ho liman rua husi ninin ba klaran.",
+    "pictures": "Hahú husi pontu sira. Tuir imajen rua hamutuk, liña ida-idak."
   },
   "level": "Nivel",
   "levels": ["Fasil", "Médiu", "Difísil"],

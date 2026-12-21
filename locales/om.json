@@ -23,7 +23,11 @@
     "peaks": "Fiixee gaarotaa",
     "hearts": "Onnee lama",
     "circles": "Geengoo",
-    "dots": "Tuqaalee walitti hidhi"
+    "dots": "Tuqaalee walitti hidhi",
+    "pictures": "Suuraalee",
+    "animals": "Bineensota",
+    "nature": "Uumama",
+    "objects": "Meeshaalee"
   },
   "tips": {
     "waves": "Dambalii lamaan yeroo tokkotti qarqara irraa gara gidduutti hordofi.",
@@ -31,7 +35,8 @@
     "peaks": "Tarree gaarotaa lamaan qarqara irraa gara gidduutti hordofi.",
     "hearts": "Onnee lamaan boolla gubbaa irraa jalqabii hordofi.",
     "circles": "Gubbaa irraa gara keessaatti jalqabii geengoo lamaan xumuri.",
-    "dots": "Harka lamaan tuqaalee walitti aanan qarqara irraa gara gidduutti walitti hidhi."
+    "dots": "Harka lamaan tuqaalee walitti aanan qarqara irraa gara gidduutti walitti hidhi.",
+    "pictures": "Tuqaalee irraa jalqabi. Suuraalee lamaan yeroo tokkotti, sarara tokko tokkoon hordofi."
   },
   "level": "Sadarkaa",
   "levels": ["Salphaa", "Giddugaleessa", "Ulfaataa"],

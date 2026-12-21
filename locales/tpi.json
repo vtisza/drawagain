@@ -19,7 +19,11 @@
     "peaks": "Het bilong maunten",
     "hearts": "Tupela piksa bilong lewa",
     "circles": "Ol raunpela mak",
-    "dots": "Joinim ol dot"
+    "dots": "Joinim ol dot",
+    "pictures": "Ol piksa",
+    "animals": "Ol animal",
+    "nature": "Bus na graun",
+    "objects": "Ol samting"
   },
   "tips": {
     "waves": "Bihainim tupela wev wantaim stat long arere i kam long namel.",
@@ -27,7 +31,8 @@
     "peaks": "Bihainim tupela lain maunten long arere i kam long namel.",
     "hearts": "Bihainim tupela piksa bilong lewa stat long liklik hul antap.",
     "circles": "Stat antap i kam insait na pinisim tupela raunpela mak.",
-    "dots": "Yusim tupela han long joinim ol dot i stap klostu, long arere i kam long namel."
+    "dots": "Yusim tupela han long joinim ol dot i stap klostu, long arere i kam long namel.",
+    "pictures": "Stat long ol dot. Bihainim tupela piksa wantaim, wanpela lain long wanpela taim."
   },
   "level": "Level",
   "levels": ["Isi", "Namel", "Hat"],

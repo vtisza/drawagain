@@ -13,7 +13,11 @@
     "peaks": "Ol top blong hil",
     "hearts": "Tufala hat",
     "circles": "Ol sekol",
-    "dots": "Joenem ol poen"
+    "dots": "Joenem ol poen",
+    "pictures": "Ol pikja",
+    "animals": "Ol anamol",
+    "nature": "Natja",
+    "objects": "Ol samting"
   },
   "tips": {
     "waves": "Folem tufala wev wantaem stat long saed i kam long medel.",
@@ -21,7 +25,8 @@
     "peaks": "Folem tufala laen blong hil long saed i kam long medel.",
     "hearts": "Folem tufala hat stat long hol antap.",
     "circles": "Stat antap i kam insaed mo finisim tufala sekol.",
-    "dots": "Joenem ol poen we oli stap klosap wetem tufala han long saed i kam long medel."
+    "dots": "Joenem ol poen we oli stap klosap wetem tufala han long saed i kam long medel.",
+    "pictures": "Stat long ol poen. Folem tufala pikja wantaem, wan laen afta narawan."
   },
   "level": "Level",
   "levels": ["Isi", "Medel", "Had"],

@@ -17,7 +17,11 @@
     "peaks": "Nsonga za mapiri",
     "hearts": "Mitima iwiri",
     "circles": "Zozungulira",
-    "dots": "Lumikizani madontho"
+    "dots": "Lumikizani madontho",
+    "pictures": "Zithunzi",
+    "animals": "Nyama",
+    "nature": "Chilengedwe",
+    "objects": "Zinthu"
   },
   "tips": {
     "waves": "Tsatirani mafunde onse awiri nthawi imodzi kuchokera m’mbali kupita pakati.",
@@ -25,7 +29,8 @@
     "peaks": "Tsatirani mizere iwiri ya mapiri kuchokera m’mbali kupita pakati.",
     "hearts": "Yambani pamalo olowera pamwamba ndi kutsatira mitima iwiriyo.",
     "circles": "Yambani pamwamba kulowera mkati ndipo malizani zozungulira ziwiri.",
-    "dots": "Lumikizani madontho oyandikana ndi manja onse kuchokera m’mbali kupita pakati."
+    "dots": "Lumikizani madontho oyandikana ndi manja onse kuchokera m’mbali kupita pakati.",
+    "pictures": "Yambirani pa madontho. Tsatirani zithunzi zonse ziwiri nthawi imodzi, mzere umodzi pa nthawi."
   },
   "level": "Mulingo",
   "levels": ["Wosavuta", "Wapakati", "Wovuta"],

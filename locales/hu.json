@@ -19,7 +19,11 @@
     "peaks": "Hegycsúcsok",
     "hearts": "Tükrözött szívek",
     "circles": "Körök",
-    "dots": "Pontösszekötő"
+    "dots": "Pontösszekötő",
+    "pictures": "Képek",
+    "animals": "Állatok",
+    "nature": "Természet",
+    "objects": "Tárgyak"
   },
   "tips": {
     "waves": "Indulj a két szélső ponttól. Kövesd egyszerre a két hullámvonalat középre.",
@@ -27,7 +31,8 @@
     "peaks": "Indulj a szélső pontoktól. Mindkét kézzel egyszerre haladj fel és le a hegyeken középre.",
     "hearts": "Kezdd a felső mélyedésnél. Egyszerre rajzold körbe a két szívet a kiindulópontig.",
     "circles": "Kezdd a felső pontoknál. Először befelé indulj, majd rajzold körbe mindkét kört.",
-    "dots": "Indulj a szélső pontoktól. Mindkét kézzel kösd össze a szomszédos pontokat középre haladva."
+    "dots": "Indulj a szélső pontoktól. Mindkét kézzel kösd össze a szomszédos pontokat középre haladva.",
+    "pictures": "Indulj a pontoktól. Rajzold át egyszerre a két képet, vonalról vonalra."
   },
   "level": "Nehézség",
   "levels": ["Kezdő", "Középhaladó", "Haladó"],

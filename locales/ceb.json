@@ -19,7 +19,11 @@
     "peaks": "Mga tumoy",
     "hearts": "Mag-atbang nga kasingkasing",
     "circles": "Mga lingin",
-    "dots": "Isumpay ang mga tulbok"
+    "dots": "Isumpay ang mga tulbok",
+    "pictures": "Mga hulagway",
+    "animals": "Mga hayop",
+    "nature": "Kinaiyahan",
+    "objects": "Mga butang"
   },
   "tips": {
     "waves": "Sunda ang duha ka balod dungan gikan sa kilid paingon sa tunga.",
@@ -27,7 +31,8 @@
     "peaks": "Sunda ang duha ka han-ay sa mga tumoy gikan sa kilid paingon sa tunga.",
     "hearts": "Subaya ang duha ka kasingkasing gikan sa lungag sa ibabaw.",
     "circles": "Sugdi sa ibabaw pasulod ug kompletoha ang duha ka lingin.",
-    "dots": "Isumpay ang tapad nga mga tulbok gamit ang duha ka kamot gikan sa kilid paingon sa tunga."
+    "dots": "Isumpay ang tapad nga mga tulbok gamit ang duha ka kamot gikan sa kilid paingon sa tunga.",
+    "pictures": "Sugdi sa mga tulbok. Sunda ang duha ka hulagway dungan, usa ka linya matag higayon."
   },
   "level": "Lebel",
   "levels": ["Sayon", "Kasarangan", "Lisod"],

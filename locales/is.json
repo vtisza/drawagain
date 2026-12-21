@@ -13,7 +13,11 @@
     "peaks": "Fjallstindar",
     "hearts": "Speglaðar hjartamyndir",
     "circles": "Hringir",
-    "dots": "Tengdu punkta"
+    "dots": "Tengdu punkta",
+    "pictures": "Myndir",
+    "animals": "Dýr",
+    "nature": "Náttúra",
+    "objects": "Hlutir"
   },
   "tips": {
     "waves": "Fylgdu báðum bylgjunum samtímis frá jöðrunum að miðju.",
@@ -21,7 +25,8 @@
     "peaks": "Fylgdu báðum fjallaröðunum frá jöðrunum að miðju.",
     "hearts": "Rektu útlínur beggja hjartna frá skorunni efst.",
     "circles": "Byrjaðu efst, farðu inn á við og ljúktu báðum hringjunum.",
-    "dots": "Tengdu nærliggjandi punkta með báðum höndum frá jöðrunum að miðju."
+    "dots": "Tengdu nærliggjandi punkta með báðum höndum frá jöðrunum að miðju.",
+    "pictures": "Byrjaðu við punktana. Fylgdu báðum myndunum samtímis, eina línu í einu."
   },
   "level": "Þyngdarstig",
   "levels": ["Létt", "Miðlungs", "Erfitt"],

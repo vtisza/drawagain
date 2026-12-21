@@ -13,7 +13,11 @@
     "peaks": "Vrhovi",
     "hearts": "Zrcalna srca",
     "circles": "Krožnice",
-    "dots": "Poveži pike"
+    "dots": "Poveži pike",
+    "pictures": "Slike",
+    "animals": "Živali",
+    "nature": "Narava",
+    "objects": "Predmeti"
   },
   "tips": {
     "waves": "Sledi obema valovoma hkrati od robov proti sredini.",
@@ -21,7 +25,8 @@
     "peaks": "Sledi obema nizoma vrhov od robov proti sredini.",
     "hearts": "Obriši obe srci od zgornje vdolbine.",
     "circles": "Začni zgoraj proti notranjosti in dokončaj obe krožnici.",
-    "dots": "Poveži sosednje pike z obema rokama od robov proti sredini."
+    "dots": "Poveži sosednje pike z obema rokama od robov proti sredini.",
+    "pictures": "Začni pri pikah. Sledi obema slikama hkrati, črto za črto."
   },
   "level": "Težavnost",
   "levels": ["Začetna", "Srednja", "Napredna"],

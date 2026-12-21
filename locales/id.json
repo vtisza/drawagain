@@ -13,7 +13,11 @@
     "peaks": "Puncak gunung",
     "hearts": "Hati simetris",
     "circles": "Lingkaran",
-    "dots": "Hubungkan titik"
+    "dots": "Hubungkan titik",
+    "pictures": "Gambar",
+    "animals": "Hewan",
+    "nature": "Alam",
+    "objects": "Benda"
   },
   "tips": {
     "waves": "Ikuti kedua gelombang bersamaan dari titik luar ke tengah.",
@@ -21,7 +25,8 @@
     "peaks": "Ikuti kedua deret puncak dari tepi ke tengah.",
     "hearts": "Telusuri kedua hati dari lekukan atas.",
     "circles": "Mulai dari atas ke arah dalam dan selesaikan kedua lingkaran.",
-    "dots": "Hubungkan titik berurutan dengan kedua tangan dari tepi ke tengah."
+    "dots": "Hubungkan titik berurutan dengan kedua tangan dari tepi ke tengah.",
+    "pictures": "Mulai dari titik. Ikuti kedua gambar bersamaan, satu garis demi satu garis."
   },
   "level": "Kesulitan",
   "levels": ["Pemula", "Menengah", "Mahir"],

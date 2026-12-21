@@ -13,7 +13,11 @@
     "peaks": "Viršūnės",
     "hearts": "Veidrodinės širdys",
     "circles": "Apskritimai",
-    "dots": "Sujunkite taškus"
+    "dots": "Sujunkite taškus",
+    "pictures": "Paveikslėliai",
+    "animals": "Gyvūnai",
+    "nature": "Gamta",
+    "objects": "Daiktai"
   },
   "tips": {
     "waves": "Sekite abi bangas kartu nuo kraštų link vidurio.",
@@ -21,7 +25,8 @@
     "peaks": "Sekite abi viršūnių eiles nuo kraštų link vidurio.",
     "hearts": "Apveskite abi širdis nuo viršutinės įdubos.",
     "circles": "Pradėkite viršuje, judėkite į vidų ir apveskite abu apskritimus.",
-    "dots": "Abiem rankomis junkite gretimus taškus nuo kraštų link vidurio."
+    "dots": "Abiem rankomis junkite gretimus taškus nuo kraštų link vidurio.",
+    "pictures": "Pradėkite nuo taškų. Apveskite abu paveikslėlius kartu, liniją po linijos."
   },
   "level": "Sunkumas",
   "levels": ["Lengvas", "Vidutinis", "Sudėtingas"],

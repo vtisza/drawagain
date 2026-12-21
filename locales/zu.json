@@ -13,7 +13,11 @@
     "peaks": "Iziqongo zezintaba",
     "hearts": "Izinhliziyo ezimbili",
     "circles": "Izindilinga",
-    "dots": "Xhumanisa amachashazi"
+    "dots": "Xhumanisa amachashazi",
+    "pictures": "Izithombe",
+    "animals": "Izilwane",
+    "nature": "Imvelo",
+    "objects": "Izinto"
   },
   "tips": {
     "waves": "Landela amagagasi womabili kanyekanye usuka emaphethelweni uya phakathi.",
@@ -21,7 +25,8 @@
     "peaks": "Landela imigqa yomibili yeziqongo usuka emaphethelweni uya phakathi.",
     "hearts": "Qala esikhaleni esiphezulu ulandele izinhliziyo zombili.",
     "circles": "Qala phezulu uye ngaphakathi bese uqedela izindilinga zombili.",
-    "dots": "Xhumanisa amachashazi alandelanayo ngezandla zombili usuka emaphethelweni uya phakathi."
+    "dots": "Xhumanisa amachashazi alandelanayo ngezandla zombili usuka emaphethelweni uya phakathi.",
+    "pictures": "Qala emachashazini. Landela izithombe zombili kanyekanye, umugqa owodwa ngesikhathi."
   },
   "level": "Izinga",
   "levels": ["Kulula", "Kuphakathi", "Kunzima"],

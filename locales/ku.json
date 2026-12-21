@@ -13,7 +13,11 @@
     "peaks": "Serên çiyan",
     "hearts": "Dilên simetrîk",
     "circles": "Çember",
-    "dots": "Xalan bi hev ve girêde"
+    "dots": "Xalan bi hev ve girêde",
+    "pictures": "Wêne",
+    "animals": "Heywan",
+    "nature": "Xweza",
+    "objects": "Tişt"
   },
   "tips": {
     "waves": "Ji xalên derve dest pê bike û her du pêlan bi hev re ber bi navîn ve bişopîne.",
@@ -21,7 +25,8 @@
     "peaks": "Bi her du destan ser û binê çiyan ji kêlekên derve ber bi navîn ve bişopîne.",
     "hearts": "Ji kûrahiya jor dest pê bike û dorê li her du dilan bi hev re bigere.",
     "circles": "Ji xalên jor ber bi hundir ve dest pê bike û her du çemberan temam bike.",
-    "dots": "Bi her du destan xalên li kêleka hev ji derve ber bi navîn ve bi hev ve girêde."
+    "dots": "Bi her du destan xalên li kêleka hev ji derve ber bi navîn ve bi hev ve girêde.",
+    "pictures": "Ji xalan dest pê bike. Her du wêneyan bi hev re, xêz bi xêz bişopîne."
   },
   "level": "Ast",
   "levels": ["Destpêk", "Navîn", "Pêşketî"],

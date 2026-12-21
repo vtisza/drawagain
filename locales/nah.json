@@ -23,7 +23,11 @@
     "peaks": "Tepēyac",
     "hearts": "Ōme yōllōtl",
     "circles": "Yayahualtin",
-    "dots": "Xiquinnāmicti in puntos"
+    "dots": "Xiquinnāmicti in puntos",
+    "pictures": "Tlahcuilolli",
+    "animals": "Yolcameh",
+    "nature": "Cemanahuac",
+    "objects": "Tlamantli"
   },
   "tips": {
     "waves": "Xictepotztoca in ōme ātl īolīniyō īcnecoc hasta tlahco san cēppa.",
@@ -31,7 +35,8 @@
     "peaks": "Ica ōme momāhuān xictepotztoca in tepēyac īcnecoc hasta tlahco.",
     "hearts": "Xipēhua ahco ipan ītēnco, xicyehualo in ōme yōllōtl.",
     "circles": "Xipēhua ahco īhtic huan xictlamīltia in ōme yayahualtin.",
-    "dots": "Ica ōme momāhuān xiquinnāmicti in puntos tlen īnacastlan īcnecoc hasta tlahco."
+    "dots": "Ica ōme momāhuān xiquinnāmicti in puntos tlen īnacastlan īcnecoc hasta tlahco.",
+    "pictures": "Xipehua ipan in puntos. Xictepotztoca in ōme tlahcuilolli san cēppa, cecentetl."
   },
   "level": "Ohuiyōtl",
   "levels": ["Ahmo ohui", "Tlahco", "Ohui"],

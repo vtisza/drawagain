@@ -23,7 +23,11 @@
     "peaks": "Tupuai mouʼa",
     "hearts": "Nā māfatu e piti",
     "circles": "Menemene",
-    "dots": "Tūʼati i te mau poʼi"
+    "dots": "Tūʼati i te mau poʼi",
+    "pictures": "Mau hōhoʼa",
+    "animals": "Mau animala",
+    "nature": "Natura",
+    "objects": "Mau taoʼa"
   },
   "tips": {
     "waves": "Peʼe āmui i nā are e piti mai te hiti i te ropū.",
@@ -31,7 +35,8 @@
     "peaks": "Peʼe i nā tārona mouʼa mai te hiti i te ropū.",
     "hearts": "Peʼe i nā māfatu mai te ʼāpoʼo i niʼa.",
     "circles": "Haʼamata i niʼa i roto e faʼaoti i nā menemene.",
-    "dots": "Tūʼati i te mau poʼi piri mai te hiti i te ropū ma nā rima e piti."
+    "dots": "Tūʼati i te mau poʼi piri mai te hiti i te ropū ma nā rima e piti.",
+    "pictures": "Haʼamata i te mau poʼi. Peʼe āmui i nā hōhoʼa e piti, hoʼe rēni i te taime."
   },
   "level": "Fāito",
   "levels": ["ʼŌhie", "Ropū", "Fifi"],

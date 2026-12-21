@@ -13,7 +13,11 @@
     "peaks": "Cims",
     "hearts": "Cors simètrics",
     "circles": "Cercles",
-    "dots": "Uneix els punts"
+    "dots": "Uneix els punts",
+    "pictures": "Dibuixos",
+    "animals": "Animals",
+    "nature": "Natura",
+    "objects": "Objectes"
   },
   "tips": {
     "waves": "Segueix les dues ones alhora des dels extrems cap al mig.",
@@ -21,7 +25,8 @@
     "peaks": "Segueix les dues línies de cims des dels extrems cap al mig.",
     "hearts": "Ressegueix els dos cors des de l’entrant superior.",
     "circles": "Comença a dalt cap endins i completa els dos cercles.",
-    "dots": "Uneix els punts veïns amb les dues mans des dels extrems cap al mig."
+    "dots": "Uneix els punts veïns amb les dues mans des dels extrems cap al mig.",
+    "pictures": "Comença pels punts. Ressegueix els dos dibuixos alhora, línia a línia."
   },
   "level": "Dificultat",
   "levels": ["Inicial", "Intermedi", "Avançat"],

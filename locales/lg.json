@@ -17,7 +17,11 @@
     "peaks": "Entikko z’ensozi",
     "hearts": "Emitima ebiri",
     "circles": "Enkulungo",
-    "dots": "Gatta obutonnyeze"
+    "dots": "Gatta obutonnyeze",
+    "pictures": "Ebifaananyi",
+    "animals": "Ebisolo",
+    "nature": "Obutonde",
+    "objects": "Ebintu"
   },
   "tips": {
     "waves": "Goberera amayengo gombi omulundi gumu okuva ku njuyi okudda wakati.",
@@ -25,7 +29,8 @@
     "peaks": "Goberera ennyiriri z’ensozi zombi okuva ku njuyi okudda wakati.",
     "hearts": "Tandikira mu kawonvu waggulu ogoberere emitima gyombi.",
     "circles": "Tandikira waggulu odda munda omalirize enkulungo zombi.",
-    "dots": "Gatta obutonnyeze obuliraanaganye n’emikono gyombi okuva ku njuyi okudda wakati."
+    "dots": "Gatta obutonnyeze obuliraanaganye n’emikono gyombi okuva ku njuyi okudda wakati.",
+    "pictures": "Tandikira ku butonnyeze. Goberera ebifaananyi byombi omulundi gumu, olukoloboze lumu lumu."
   },
   "level": "Eddaala",
   "levels": ["Kyangu", "Wakati", "Kizibu"],

@@ -13,7 +13,11 @@
     "peaks": "Vuorenhuiput",
     "hearts": "Sydämet peilikuvina",
     "circles": "Ympyrät",
-    "dots": "Yhdistä pisteet"
+    "dots": "Yhdistä pisteet",
+    "pictures": "Kuvat",
+    "animals": "Eläimet",
+    "nature": "Luonto",
+    "objects": "Esineet"
   },
   "tips": {
     "waves": "Seuraa molempia aaltoja yhtä aikaa reunoilta keskelle.",
@@ -21,7 +25,8 @@
     "peaks": "Seuraa molempia vuorijonoja reunoilta keskelle.",
     "hearts": "Piirrä molemmat sydämet yläreunan lovesta alkaen.",
     "circles": "Aloita ylhäältä, liiku sisäänpäin ja kierrä molemmat ympyrät.",
-    "dots": "Yhdistä peräkkäiset pisteet molemmin käsin reunoilta keskelle."
+    "dots": "Yhdistä peräkkäiset pisteet molemmin käsin reunoilta keskelle.",
+    "pictures": "Aloita pisteistä. Seuraa molempia kuvia yhtä aikaa, viiva kerrallaan."
   },
   "level": "Vaikeustaso",
   "levels": ["Helppo", "Keskitaso", "Vaativa"],
