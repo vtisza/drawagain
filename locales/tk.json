@@ -33,8 +33,8 @@
     "hearts": "Ýokarky oýukdan başlap iki ýüregiň daşyny çyzyň.",
     "circles": "Ýokardan içe başlap iki töweregi tamamlaň.",
     "dots": "Iki eliňiz bilen goňşy nokatlary gyradan orta birleşdiriň.",
-    "pictures": "Nokatlardan başlaň. Suratyň iki ýarysyny bir wagtda çekiň.",
-    "twins": "Nokatlardan başlaň. Iki suraty bir wagtda, çyzyk-çyzyk çekiň."
+    "pictures": "Nokatlardan başlaň. Suratyň iki ýarysyny bir wagtda çekiň. Peýkamlara eýeriň.",
+    "twins": "Nokatlardan başlaň. Şol bir şekli iki tarapda hem bir wagtda çekiň. Peýkamlara eýeriň."
   },
   "level": "Dereje",
   "levels": ["Aňsat", "Orta", "Kyn"],
@@ -61,5 +61,6 @@
   "code": "Programma ygtyýarnamasy",
   "single": "Sahypany görmek we almak üçin maşk saýlaň.",
   "choose": "Iň az bir görnüş saýlaň.",
-  "close": "Yza dolan"
+  "close": "Yza dolan",
+  "hands": "Çep el çep tarapda, sag el sag tarapda."
 }

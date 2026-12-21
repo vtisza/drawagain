@@ -27,8 +27,8 @@
     "hearts": "Obtáhněte obě srdce od horního zářezu.",
     "circles": "Začněte nahoře směrem dovnitř a obtáhněte obě kružnice.",
     "dots": "Spojte sousední body oběma rukama od okrajů ke středu.",
-    "pictures": "Začněte u bodů. Kreslete obě poloviny obrázku současně.",
-    "twins": "Začněte u bodů. Obtahujte oba obrázky současně, čáru po čáře."
+    "pictures": "Začněte u bodů. Kreslete obě poloviny obrázku současně. Postupujte podle šipek.",
+    "twins": "Začněte u bodů. Kreslete stejný tvar na obou stranách současně. Postupujte podle šipek."
   },
   "level": "Obtížnost",
   "levels": ["Lehká", "Střední", "Pokročilá"],
@@ -55,5 +55,6 @@
   "code": "Licence softwaru",
   "single": "Výběrem cvičení zobrazíte a stáhnete list.",
   "choose": "Vyberte alespoň jeden druh cvičení.",
-  "close": "Zpět na cvičení"
+  "close": "Zpět na cvičení",
+  "hands": "Levá ruka na levé straně, pravá ruka na pravé straně."
 }

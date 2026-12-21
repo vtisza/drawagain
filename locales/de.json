@@ -27,8 +27,8 @@
     "hearts": "Zeichnen Sie beide Herzen von der oberen Kerbe aus nach.",
     "circles": "Beginnen Sie oben und folgen Sie beiden Kreisen zuerst nach innen.",
     "dots": "Verbinden Sie die benachbarten Punkte mit beiden Händen von außen zur Mitte.",
-    "pictures": "Beginnen Sie bei den Punkten. Zeichnen Sie beide Hälften des Bildes gleichzeitig.",
-    "twins": "Beginnen Sie bei den Punkten. Fahren Sie beide Bilder gleichzeitig nach, eine Linie nach der anderen."
+    "pictures": "Beginnen Sie bei den Punkten. Zeichnen Sie beide Hälften des Bildes gleichzeitig. Folgen Sie den Pfeilen.",
+    "twins": "Beginnen Sie bei den Punkten. Zeichnen Sie dieselbe Form gleichzeitig auf beiden Seiten. Folgen Sie den Pfeilen."
   },
   "level": "Schwierigkeit",
   "levels": ["Leicht", "Mittel", "Schwer"],
@@ -55,5 +55,6 @@
   "code": "Softwarelizenz",
   "single": "Wählen Sie eine Übung für Vorschau und Download.",
   "choose": "Wählen Sie mindestens eine Übungsart.",
-  "close": "Zurück zu den Übungen"
+  "close": "Zurück zu den Übungen",
+  "hands": "Linke Hand auf der linken Seite, rechte Hand auf der rechten Seite."
 }

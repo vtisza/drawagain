@@ -33,8 +33,8 @@
     "hearts": "Hasi goiko koskan eta marraztu bi bihotzen ertzak batera.",
     "circles": "Hasi goitik barrurantz eta osatu bi zirkuluak.",
     "dots": "Lotu ondoko puntuak bi eskuekin ertzetatik erdirantz.",
-    "pictures": "Hasi puntuetatik. Marraztu irudiaren bi erdiak batera.",
-    "twins": "Hasi puntuetatik. Jarraitu bi irudiei batera, marraz marra."
+    "pictures": "Hasi puntuetatik. Marraztu irudiaren bi erdiak batera. Jarraitu geziei.",
+    "twins": "Hasi puntuetatik. Marraztu forma bera bi aldeetan aldi berean. Jarraitu geziei."
   },
   "level": "Zailtasuna",
   "levels": ["Erraza", "Ertaina", "Zaila"],
@@ -61,5 +61,6 @@
   "code": "Softwarearen lizentzia",
   "single": "Hautatu ariketa bat orria ikusteko eta deskargatzeko.",
   "choose": "Hautatu gutxienez ariketa mota bat.",
-  "close": "Itzuli ariketetara"
+  "close": "Itzuli ariketetara",
+  "hands": "Ezkerreko eskua ezkerreko aldean, eskuineko eskua eskuineko aldean."
 }

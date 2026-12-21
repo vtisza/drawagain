@@ -27,8 +27,8 @@
     "hearts": "Tanga pakadzika nechepamusoro utevere mwoyo miviri.",
     "circles": "Tanga kumusoro uchienda mukati wopedzisa madenderedzwa ose ari maviri.",
     "dots": "Batanidza madonhwe ari pedyo nemaoko ose kubva kumativi kusvika pakati.",
-    "pictures": "Tangira pamadonhwe. Dhirowa hafu mbiri dzemufananidzo pamwe chete.",
-    "twins": "Tangira pamadonhwe. Tevera mifananidzo miviri pamwe chete, mutsetse mumwe panguva."
+    "pictures": "Tangira pamadonhwe. Dhirowa hafu mbiri dzemufananidzo pamwe chete. Teverai miseve.",
+    "twins": "Tangira pamadonhwe. Dhirowai chimiro chimwe chete kumativi ose ari maviri panguva imwe chete. Teverai miseve."
   },
   "level": "Danho",
   "levels": ["Nyore", "Pakati", "Zvakaoma"],
@@ -55,5 +55,6 @@
   "code": "Rezinesi resoftware",
   "single": "Sarudza chiitwa kuti uone uye utore peji.",
   "choose": "Sarudza rudzi rumwe chete kana kupfuura.",
-  "close": "Dzokera kuzviitwa"
+  "close": "Dzokera kuzviitwa",
+  "hands": "Ruoko rweruboshwe kurutivi rweruboshwe, rwerudyi kurutivi rwerudyi."
 }

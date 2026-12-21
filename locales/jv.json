@@ -27,8 +27,8 @@
     "hearts": "Tlusurana gambar ati loro saka cekungan ndhuwur.",
     "circles": "Wiwitana saka ndhuwur mlebu banjur rampungna bunderan loro.",
     "dots": "Sambungna titik jejer nganggo tangan loro saka pinggir menyang tengah.",
-    "pictures": "Wiwiti saka titik. Gambar loro separone gambar bebarengan.",
-    "twins": "Wiwiti saka titik. Tlusurana gambar loro bebarengan, siji-siji garis."
+    "pictures": "Wiwiti saka titik. Gambar loro separone gambar bebarengan. Tututi panah-panahé.",
+    "twins": "Wiwiti saka titik. Gambar wujud sing padha ing loro sisih bebarengan. Tututi panah-panahé."
   },
   "level": "Tingkat",
   "levels": ["Gampang", "Sedheng", "Angel"],
@@ -55,5 +55,6 @@
   "code": "Lisènsi piranti lunak",
   "single": "Pilih gladhen kanggo ndeleng lan ngundhuh lembaré.",
   "choose": "Pilih paling ora siji jinis gladhen.",
-  "close": "Bali menyang gladhen"
+  "close": "Bali menyang gladhen",
+  "hands": "Tangan kiwa ing sisih kiwa, tangan tengen ing sisih tengen."
 }

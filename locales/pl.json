@@ -27,8 +27,8 @@
     "hearts": "Obrysuj oba serca od górnego wgłębienia.",
     "circles": "Zacznij u góry, rusz do wewnątrz i obrysuj oba okręgi.",
     "dots": "Połącz kolejne kropki obiema rękami od brzegów do środka.",
-    "pictures": "Zacznij od kropek. Rysuj obie połowy obrazka jednocześnie.",
-    "twins": "Zacznij od kropek. Obrysuj oba obrazki jednocześnie, linia po linii."
+    "pictures": "Zacznij od kropek. Rysuj obie połowy obrazka jednocześnie. Podążaj za strzałkami.",
+    "twins": "Zacznij od kropek. Rysuj ten sam kształt po obu stronach jednocześnie. Podążaj za strzałkami."
   },
   "level": "Poziom",
   "levels": ["Łatwy", "Średni", "Zaawansowany"],
@@ -55,5 +55,6 @@
   "code": "Licencja programu",
   "single": "Wybierz ćwiczenie, aby zobaczyć i pobrać kartę.",
   "choose": "Wybierz co najmniej jeden rodzaj ćwiczeń.",
-  "close": "Wróć do ćwiczeń"
+  "close": "Wróć do ćwiczeń",
+  "hands": "Lewa ręka po lewej stronie, prawa ręka po prawej stronie."
 }

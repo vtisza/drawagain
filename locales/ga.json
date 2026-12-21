@@ -27,8 +27,8 @@
     "hearts": "Rianaigh an dá chroí ón eang ag an mbarr.",
     "circles": "Tosaigh ag an mbarr, bog isteach agus críochnaigh an dá chiorcal.",
     "dots": "Ceangail na poncanna in ord leis an dá lámh ó na himill go dtí an lár.",
-    "pictures": "Tosaigh ag na poncanna. Tarraing an dá leath den phictiúr le chéile.",
-    "twins": "Tosaigh ag na poncanna. Lean an dá phictiúr le chéile, líne amháin ag an am."
+    "pictures": "Tosaigh ag na poncanna. Tarraing an dá leath den phictiúr le chéile. Lean na saigheada.",
+    "twins": "Tosaigh ag na poncanna. Tarraing an cruth céanna ar an dá thaobh ag an am céanna. Lean na saigheada."
   },
   "level": "Leibhéal",
   "levels": ["Tosaitheoir", "Meánleibhéal", "Ardleibhéal"],
@@ -55,5 +55,6 @@
   "code": "Ceadúnas bogearraí",
   "single": "Roghnaigh cleachtadh chun an bhileog a fheiceáil agus a íoslódáil.",
   "choose": "Roghnaigh cineál cleachtaidh amháin ar a laghad.",
-  "close": "Ar ais chuig na cleachtaí"
+  "close": "Ar ais chuig na cleachtaí",
+  "hands": "Lámh chlé ar an taobh clé, lámh dheas ar an taobh deas."
 }

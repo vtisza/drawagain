@@ -27,8 +27,8 @@
     "hearts": "Trek beide harten vanaf de inkeping bovenaan over.",
     "circles": "Begin bovenaan, ga naar binnen en maak beide cirkels rond.",
     "dots": "Verbind de opeenvolgende stippen met beide handen van buiten naar het midden.",
-    "pictures": "Begin bij de stippen. Teken beide helften van de tekening tegelijk.",
-    "twins": "Begin bij de stippen. Volg beide tekeningen tegelijk, lijn voor lijn."
+    "pictures": "Begin bij de stippen. Teken beide helften van de tekening tegelijk. Volg de pijlen.",
+    "twins": "Begin bij de stippen. Teken dezelfde vorm tegelijk aan beide kanten. Volg de pijlen."
   },
   "level": "Niveau",
   "levels": ["Beginner", "Gemiddeld", "Gevorderd"],
@@ -55,5 +55,6 @@
   "code": "Softwarelicentie",
   "single": "Kies een oefening om het blad te bekijken en te downloaden.",
   "choose": "Kies ten minste één soort oefening.",
-  "close": "Terug naar oefeningen"
+  "close": "Terug naar oefeningen",
+  "hands": "Linkerhand aan de linkerkant, rechterhand aan de rechterkant."
 }

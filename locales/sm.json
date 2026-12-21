@@ -33,8 +33,8 @@
     "hearts": "Tusi faataamilo fatu e lua mai le vaega omo i luga.",
     "circles": "Amata i luga agaʻi i totonu ma faauma liʻo e lua.",
     "dots": "Sosoo togitogi felataʻi i lima uma mai pito i le ogatotonu.",
-    "pictures": "Amata i togitogi. Tusi faatasi ʻafa e lua o le ata.",
-    "twins": "Amata i togitogi. Mulimuli faatasi i ata e lua, tasi le laina i le taimi."
+    "pictures": "Amata i togitogi. Tusi faatasi ʻafa e lua o le ata. Mulimuli i aū faailo.",
+    "twins": "Amata i togitogi. Tusi le foliga tutusa i itu e lua i le taimi e tasi. Mulimuli i aū faailo."
   },
   "level": "Tulaga",
   "levels": ["Faigofie", "Feololo", "Faigatā"],
@@ -61,5 +61,6 @@
   "code": "Laisene o polokalame",
   "single": "Filifili se galuega e vaai ma laʻu mai ai le itulau.",
   "choose": "Filifili ia lē itiiti ifo ma le tasi se ituaiga galuega.",
-  "close": "Toe foʻi i galuega"
+  "close": "Toe foʻi i galuega",
+  "hands": "Lima tauagavale i le itu tauagavale, lima taumatau i le itu taumatau."
 }

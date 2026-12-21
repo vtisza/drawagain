@@ -27,8 +27,8 @@
     "hearts": "Fi ɔtokuru a ɛwɔ soro no, na di akoma abien no ho.",
     "circles": "Fi soro ba mu na wie nkuruwankuruwa abien no.",
     "dots": "Fa wo nsa abien no ka nsensanee a ɛbɛn ho no bom fi ano kɔ mfinimfini.",
-    "pictures": "Fi nsensanee no so hyɛ ase. Twerɛ mfonini no fa abien no bere koro mu.",
-    "twins": "Fi nsensanee no so hyɛ ase. Di mfonini abien no akyi bere koro mu, nsensan baako baako."
+    "pictures": "Fi nsensanee no so hyɛ ase. Twerɛ mfonini no fa abien no bere koro mu. Di agyan no akyi.",
+    "twins": "Fi nsensanee no so hyɛ ase. Twerɛ nsɛsoɔ korɔ no wɔ afa abien no nyinaa so bere koro mu. Di agyan no akyi."
   },
   "level": "Ɔfã",
   "levels": ["Mmerɛw", "Mfinimfini", "Den"],
@@ -55,5 +55,6 @@
   "code": "Softwea ho kwan",
   "single": "Paw nteɛso na hwɛ krataa no na twe.",
   "choose": "Paw nteɛso biako anaa nea ɛboro saa.",
-  "close": "San kɔ nteɛso no so"
+  "close": "San kɔ nteɛso no so",
+  "hands": "Benkum nsa wɔ benkum so, nifa nsa wɔ nifa so."
 }

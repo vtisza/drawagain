@@ -31,8 +31,8 @@
     "hearts": "Hera ku kinogo co hejuru ukurikire imitima yompi.",
     "circles": "Hera hejuru werekeza imbere uheze inziga zompi.",
     "dots": "Huza utudomo twegeranye n’amaboko yompi uva ku mpande uja hagati.",
-    "pictures": "Tangurira ku tudomo. Shushanya ibice bibiri vy’ishusho icarimwe.",
-    "twins": "Tangurira ku tudomo. Kurikira amashusho yompi icarimwe, umurongo umwe umwe."
+    "pictures": "Tangurira ku tudomo. Shushanya ibice bibiri vy’ishusho icarimwe. Kurikira imyampi.",
+    "twins": "Tangurira ku tudomo. Shushanya ishusho imwe ku mpande zombi icarimwe. Kurikira imyampi."
   },
   "level": "Urugero",
   "levels": ["Vyoroshe", "Hagati", "Bigoye"],
@@ -59,5 +59,6 @@
   "code": "Uruhusha rwa porogarama",
   "single": "Hitamwo umwimenyerezo urabe kandi umanure urupapuro.",
   "choose": "Hitamwo n’imiburiburi ubwoko bumwe.",
-  "close": "Subira ku myimenyerezo"
+  "close": "Subira ku myimenyerezo",
+  "hands": "Ukuboko kw'ibubamfu ku ruhande rw'ibubamfu, ukw'iburyo ku ruhande rw'iburyo."
 }

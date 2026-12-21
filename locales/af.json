@@ -27,8 +27,8 @@
     "hearts": "Trek albei harte vanaf die keep bo na.",
     "circles": "Begin bo, beweeg na binne en voltooi albei sirkels.",
     "dots": "Verbind die opeenvolgende kolletjies met albei hande van die kante na die middel.",
-    "pictures": "Begin by die kolletjies. Teken albei helftes van die prent gelyk.",
-    "twins": "Begin by die kolletjies. Volg albei prente gelyk, een lyn op ’n slag."
+    "pictures": "Begin by die kolletjies. Teken albei helftes van die prent gelyk. Volg die pyle.",
+    "twins": "Begin by die kolletjies. Teken dieselfde vorm gelyktydig aan albei kante. Volg die pyle."
   },
   "level": "Moeilikheidsgraad",
   "levels": ["Beginner", "Gemiddeld", "Gevorderd"],
@@ -55,5 +55,6 @@
   "code": "Sagtewarelisensie",
   "single": "Kies ’n oefening om die vel te sien en af te laai.",
   "choose": "Kies minstens een soort oefening.",
-  "close": "Terug na oefeninge"
+  "close": "Terug na oefeninge",
+  "hands": "Linkerhand aan die linkerkant, regterhand aan die regterkant."
 }

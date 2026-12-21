@@ -34,7 +34,17 @@ Drawn exercises live in `pictures.ts` and use one of three layouts:
 - **Twin**: a whole picture on the left and its mirror image on the right, for subjects that are not symmetric, such as a fish or a cup. Copies are smaller than halves, so twins start at intermediate.
 - **Rows**: a simple shape repeated in rows on both sides, like the circle pattern. There are 2 rows at beginner, 3 at intermediate and 4 at advanced. Shapes follow the order children usually learn to copy them: cross, then square and triangle, then diamond.
 
-Difficulty is set per item. `from` is the easiest level that shows it, and `more` adds large details at intermediate and advanced. Beginner pictures have one smooth outline stroke with at most two sharp corners. Intermediate entries allow at most four. Items without a good simple version only appear at harder levels. The tests check these rules, the centre gap and minimum stroke size. Adding a picture needs no translation, because pages show the group name and a shared tip for the layout. In a workbook, each selected group shuffles its items for the chosen level with the seed and shows every item once before repeating. In the library, a group page lets you browse the items for the chosen level and print one.
+Difficulty is set per item. `from` is the easiest level that shows it, and `more` adds large details at intermediate and advanced. Beginner pictures have one outline stroke. Items without a good simple version only appear at harder levels.
+
+Every task, generated or drawn, follows the same rules for its level. They are defined in `rules.ts` and checked by `npm test` for every item at every level, and for patterns over several seeds:
+
+| Level | Corners per stroke | Sharp turns back | Space between lines |
+| --- | --- | --- | --- |
+| Beginner | 2 | none | 12 mm |
+| Intermediate | 4 | 2 | 8 mm |
+| Advanced | 8 | any | 6 mm |
+
+A corner is a turn of more than 60 degrees within about 4 mm. A turn back is more than 140 degrees. Spacing is measured on the page, away from line ends and joins. Start dots keep 5 mm clear of other lines and line ends, unless the stroke starts on a line it continues from. Closed shapes drawn on both sides start toward the middle of the page. A small arrow after each start dot shows the direction. Connect-the-dots rows stay apart, so the next dot is always clearly the nearest, and beginners also get a faint guide line. The tests also check the centre gap and minimum stroke size. Adding a picture needs no translation, because pages show the group name and a shared tip for the layout. In a workbook, each selected group shuffles its items for the chosen level with the seed and shows every item once before repeating. In the library, a group page lets you browse the items for the chosen level and print one.
 
 New kinds of task go in `exercises.ts`. Add their items to a group, return the page paths from `sheetPaths`, and add any new names and tips to every dictionary. Keep drawings inside the 100 by 120 coordinate area. Reproduce a workbook with the same seed, ordered categories, difficulty and page count. The generator cycles through categories, starting with the first selected. Check both paper formats with enlarged text.
 

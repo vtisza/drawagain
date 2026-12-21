@@ -27,8 +27,8 @@
     "hearts": "Repasa ambos corazones desde la hendidura superior.",
     "circles": "Desde los puntos superiores, ve hacia dentro y completa ambos círculos.",
     "dots": "Une los puntos contiguos con ambas manos desde los extremos hacia el medio.",
-    "pictures": "Empieza en los puntos. Dibuja las dos mitades del dibujo a la vez.",
-    "twins": "Empieza en los puntos. Repasa ambos dibujos a la vez, línea por línea."
+    "pictures": "Empieza en los puntos. Dibuja las dos mitades del dibujo a la vez. Siga las flechas.",
+    "twins": "Empieza en los puntos. Dibuje la misma forma en ambos lados a la vez. Siga las flechas."
   },
   "level": "Dificultad",
   "levels": ["Inicial", "Intermedio", "Avanzado"],
@@ -55,5 +55,6 @@
   "code": "Licencia del software",
   "single": "Elige un ejercicio para ver y descargar la ficha.",
   "choose": "Elige al menos un tipo de ejercicio.",
-  "close": "Volver a los ejercicios"
+  "close": "Volver a los ejercicios",
+  "hands": "Mano izquierda en el lado izquierdo, mano derecha en el lado derecho."
 }

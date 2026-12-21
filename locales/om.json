@@ -37,8 +37,8 @@
     "hearts": "Onnee lamaan boolla gubbaa irraa jalqabii hordofi.",
     "circles": "Gubbaa irraa gara keessaatti jalqabii geengoo lamaan xumuri.",
     "dots": "Harka lamaan tuqaalee walitti aanan qarqara irraa gara gidduutti walitti hidhi.",
-    "pictures": "Tuqaalee irraa jalqabi. Walakkaa suuraa lamaan yeroo tokkotti kaasi.",
-    "twins": "Tuqaalee irraa jalqabi. Suuraalee lamaan yeroo tokkotti, sarara tokko tokkoon hordofi."
+    "pictures": "Tuqaalee irraa jalqabi. Walakkaa suuraa lamaan yeroo tokkotti kaasi. Xiyyoo hordofaa.",
+    "twins": "Tuqaalee irraa jalqabi. Boca tokkicha gama lamaanuu irratti yeroo tokkotti kaasaa. Xiyyoo hordofaa."
   },
   "level": "Sadarkaa",
   "levels": ["Salphaa", "Giddugaleessa", "Ulfaataa"],
@@ -65,5 +65,6 @@
   "code": "Hayyama sooftiweerii",
   "single": "Fuula ilaaluuf fi buufachuuf shaakala filadhu.",
   "choose": "Yoo xiqqaate gosa tokko filadhu.",
-  "close": "Gara shaakalaatti"
+  "close": "Gara shaakalaatti",
+  "hands": "Harka bitaa gama bitaatti, harka mirgaa gama mirgaatti."
 }

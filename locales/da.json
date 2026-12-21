@@ -27,8 +27,8 @@
     "hearts": "Følg begge hjerter fra hakket øverst.",
     "circles": "Start øverst, gå indad og tegn begge cirkler færdige.",
     "dots": "Forbind prikkerne i rækkefølge med begge hænder fra kanterne mod midten.",
-    "pictures": "Start ved prikkerne. Tegn begge halvdele af billedet samtidig.",
-    "twins": "Start ved prikkerne. Følg begge billeder samtidig, én linje ad gangen."
+    "pictures": "Start ved prikkerne. Tegn begge halvdele af billedet samtidig. Følg pilene.",
+    "twins": "Start ved prikkerne. Tegn den samme form på begge sider på samme tid. Følg pilene."
   },
   "level": "Niveau",
   "levels": ["Begynder", "Mellem", "Øvet"],
@@ -55,5 +55,6 @@
   "code": "Softwarelicens",
   "single": "Vælg en øvelse for at se og hente arket.",
   "choose": "Vælg mindst én øvelsestype.",
-  "close": "Tilbage til øvelser"
+  "close": "Tilbage til øvelser",
+  "hands": "Venstre hånd på venstre side, højre hånd på højre side."
 }

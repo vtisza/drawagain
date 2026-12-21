@@ -27,8 +27,8 @@
     "hearts": "Ripassa i due cuori partendo dall’incavo superiore.",
     "circles": "Parti dai punti in alto, vai verso l’interno e completa entrambi i cerchi.",
     "dots": "Unisci i punti vicini con entrambe le mani dai lati verso il centro.",
-    "pictures": "Inizia dai punti. Disegna insieme le due metà del disegno.",
-    "twins": "Inizia dai punti. Ripassa insieme i due disegni, una linea alla volta."
+    "pictures": "Inizia dai punti. Disegna insieme le due metà del disegno. Seguite le frecce.",
+    "twins": "Inizia dai punti. Disegnate la stessa forma su entrambi i lati contemporaneamente. Seguite le frecce."
   },
   "level": "Difficoltà",
   "levels": ["Base", "Intermedio", "Avanzato"],
@@ -55,5 +55,6 @@
   "code": "Licenza software",
   "single": "Scegli un esercizio per vedere e scaricare la scheda.",
   "choose": "Scegli almeno un tipo di esercizio.",
-  "close": "Torna agli esercizi"
+  "close": "Torna agli esercizi",
+  "hands": "Mano sinistra sul lato sinistro, mano destra sul lato destro."
 }

@@ -27,8 +27,8 @@
     "hearts": "Följ båda hjärtana från skåran upptill.",
     "circles": "Börja upptill, gå inåt och följ båda cirklarna runt.",
     "dots": "Förbind punkterna i tur och ordning med båda händerna utifrån mot mitten.",
-    "pictures": "Börja vid punkterna. Rita bildens båda halvor samtidigt.",
-    "twins": "Börja vid punkterna. Följ båda bilderna samtidigt, en linje i taget."
+    "pictures": "Börja vid punkterna. Rita bildens båda halvor samtidigt. Följ pilarna.",
+    "twins": "Börja vid punkterna. Rita samma form på båda sidor samtidigt. Följ pilarna."
   },
   "level": "Nivå",
   "levels": ["Nybörjare", "Medel", "Avancerad"],
@@ -55,5 +55,6 @@
   "code": "Programlicens",
   "single": "Välj en övning för att se och hämta bladet.",
   "choose": "Välj minst en övningstyp.",
-  "close": "Tillbaka till övningar"
+  "close": "Tillbaka till övningar",
+  "hands": "Vänster hand på vänster sida, höger hand på höger sida."
 }

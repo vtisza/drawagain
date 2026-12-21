@@ -37,8 +37,8 @@
     "hearts": "Peʼe i nā māfatu mai te ʼāpoʼo i niʼa.",
     "circles": "Haʼamata i niʼa i roto e faʼaoti i nā menemene.",
     "dots": "Tūʼati i te mau poʼi piri mai te hiti i te ropū ma nā rima e piti.",
-    "pictures": "Haʼamata i te mau poʼi. Pāpaʼi āmui i nā afa e piti o te hōhoʼa.",
-    "twins": "Haʼamata i te mau poʼi. Peʼe āmui i nā hōhoʼa e piti, hoʼe rēni i te taime."
+    "pictures": "Haʼamata i te mau poʼi. Pāpaʼi āmui i nā afa e piti o te hōhoʼa. A pe'e i te mau tāpa'o te'a.",
+    "twins": "Haʼamata i te mau poʼi. A pāpa'i i te hōho'a hō'ē ā i nā pae e piti i te taime hō'ē. A pe'e i te mau tāpa'o te'a."
   },
   "level": "Fāito",
   "levels": ["ʼŌhie", "Ropū", "Fifi"],
@@ -65,5 +65,6 @@
   "code": "Parau faʼatiʼa nō te faʼanahoraʼa",
   "single": "Māʼiti i te hōʼē faʼaineineraʼa nō te hiʼo e te faʼauta mai.",
   "choose": "Māʼiti hōʼē huru faʼaineineraʼa aore rā hau atu.",
-  "close": "Hoʼi i te mau faʼaineineraʼa"
+  "close": "Hoʼi i te mau faʼaineineraʼa",
+  "hands": "Te rima 'aui i te pae 'aui, te rima 'atau i te pae 'atau."
 }

@@ -27,8 +27,8 @@
     "hearts": "Folem tufala hat stat long hol antap.",
     "circles": "Stat antap i kam insaed mo finisim tufala sekol.",
     "dots": "Joenem ol poen we oli stap klosap wetem tufala han long saed i kam long medel.",
-    "pictures": "Stat long ol poen. Droem tufala haf blong pikja wantaem.",
-    "twins": "Stat long ol poen. Folem tufala pikja wantaem, wan laen afta narawan."
+    "pictures": "Stat long ol poen. Droem tufala haf blong pikja wantaem. Folem ol aro.",
+    "twins": "Stat long ol poen. Droem sem sep long tufala saed long sem taem. Folem ol aro."
   },
   "level": "Level",
   "levels": ["Isi", "Medel", "Had"],
@@ -55,5 +55,6 @@
   "code": "Laesens blong softwea",
   "single": "Jusum wan eksasaes blong luk mo daonlodem pej.",
   "choose": "Jusum wan kaen eksasaes o moa.",
-  "close": "Gobak long ol eksasaes"
+  "close": "Gobak long ol eksasaes",
+  "hands": "Lefhan long lef saed, raethan long raet saed."
 }

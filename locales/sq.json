@@ -27,8 +27,8 @@
     "hearts": "Vizato të dyja zemrat duke nisur nga zgavra sipër.",
     "circles": "Nis nga lart drejt brendësisë dhe plotëso të dy rrathët.",
     "dots": "Lidh pikat fqinje me të dyja duart nga skajet drejt mesit.",
-    "pictures": "Fillo nga pikat. Vizato të dyja gjysmat e figurës njëkohësisht.",
-    "twins": "Fillo nga pikat. Ndiq të dyja figurat njëkohësisht, vijë pas vije."
+    "pictures": "Fillo nga pikat. Vizato të dyja gjysmat e figurës njëkohësisht. Ndiqni shigjetat.",
+    "twins": "Fillo nga pikat. Vizatoni të njëjtën formë në të dyja anët njëkohësisht. Ndiqni shigjetat."
   },
   "level": "Niveli",
   "levels": ["Fillestar", "Mesatar", "I avancuar"],
@@ -55,5 +55,6 @@
   "code": "Licenca e programit",
   "single": "Zgjidh ushtrimin për të parë e shkarkuar fletën.",
   "choose": "Zgjidh të paktën një lloj ushtrimi.",
-  "close": "Kthehu tek ushtrimet"
+  "close": "Kthehu tek ushtrimet",
+  "hands": "Dora e majtë në anën e majtë, dora e djathtë në anën e djathtë."
 }

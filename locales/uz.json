@@ -33,8 +33,8 @@
     "hearts": "Yuqoridagi chuqurchadan boshlab ikkala yurakni chizib chiqing.",
     "circles": "Yuqoridan ichkariga yoʻnalib ikkala aylanani tugating.",
     "dots": "Ikki qoʻlda yonma-yon nuqtalarni chetdan oʻrtaga ulang.",
-    "pictures": "Nuqtalardan boshlang. Rasmning ikki yarmini bir vaqtda chizing.",
-    "twins": "Nuqtalardan boshlang. Ikki rasm boʻylab bir vaqtda, chiziqma-chiziq chizing."
+    "pictures": "Nuqtalardan boshlang. Rasmning ikki yarmini bir vaqtda chizing. Strelkalarga amal qiling.",
+    "twins": "Nuqtalardan boshlang. Bir xil shaklni ikkala tomonda bir vaqtda chizing. Strelkalarga amal qiling."
   },
   "level": "Daraja",
   "levels": ["Oson", "Oʻrtacha", "Qiyin"],
@@ -61,5 +61,6 @@
   "code": "Dastur litsenziyasi",
   "single": "Sahifani koʻrish va yuklash uchun mashq tanlang.",
   "choose": "Kamida bir tur tanlang.",
-  "close": "Mashqlarga qaytish"
+  "close": "Mashqlarga qaytish",
+  "hands": "Chap qo'l chap tomonda, o'ng qo'l o'ng tomonda."
 }

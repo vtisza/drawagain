@@ -27,8 +27,8 @@
     "hearts": "Fuɗɗo e woɗɗere dow ndee kadi rew e ɓerɗe ɗiɗi ɗee.",
     "circles": "Fuɗɗo dow faade nder kadi timmin mbiloodi ɗiɗi ɗii.",
     "dots": "Huutoro juuɗe ɗiɗi ngam jokkude toɓɓe dennduɗe gila e seraaji haa e hakkunde.",
-    "pictures": "Fuɗɗo e toɓɓe ɗee. Natto feccere ɗiɗi natal ngal e sahaa gooto.",
-    "twins": "Fuɗɗo e toɓɓe ɗee. Rew e nataale ɗiɗi ɗee e sahaa gooto, diidol gooto e gooto."
+    "pictures": "Fuɗɗo e toɓɓe ɗee. Natto feccere ɗiɗi natal ngal e sahaa gooto. Rewu tuggorɗe ɗee.",
+    "twins": "Fuɗɗo e toɓɓe ɗee. Natu mbaadi gooto e kombi ɗiɗi ɗii e sahaa gooto. Rewu tuggorɗe ɗee."
   },
   "level": "Daraja",
   "levels": ["Hoyɗum", "Hakkunde", "Saɗtudum"],
@@ -55,5 +55,6 @@
   "code": "Yamiroore topirde",
   "single": "Suɓo gollal ngam yiyde e aawtaade hello.",
   "choose": "Suɓo ko famɗi sifaa gooto.",
-  "close": "Rutto to golle"
+  "close": "Rutto to golle",
+  "hands": "Junngo nano e bange nano, junngo ñaamo e bange ñaamo."
 }

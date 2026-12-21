@@ -33,8 +33,8 @@
     "hearts": "Malite n’oghere dị n’elu ma soro ọdịdị obi abụọ.",
     "circles": "Malite n’elu banye n’ime ma mechaa okirikiri abụọ.",
     "dots": "Jiri aka abụọ jikọọ ntụpọ ndị dị nso site n’akụkụ ruo n’etiti.",
-    "pictures": "Malite na ntụpọ ndị ahụ. See ọkara abụọ nke ihe osise ahụ n’otu oge.",
-    "twins": "Malite na ntụpọ ndị ahụ. Soro ihe osise abụọ ahụ n’otu oge, otu ahịrị n’otu oge."
+    "pictures": "Malite na ntụpọ ndị ahụ. See ọkara abụọ nke ihe osise ahụ n’otu oge. Soro akụ ndị ahụ.",
+    "twins": "Malite na ntụpọ ndị ahụ. See otu ọdịdị ahụ n'akụkụ abụọ n'otu oge. Soro akụ ndị ahụ."
   },
   "level": "Ọkwa",
   "levels": ["Dị mfe", "N’etiti", "Siri ike"],
@@ -61,5 +61,6 @@
   "code": "Ikikere ngwanrọ",
   "single": "Họrọ mmega ka ị hụ ma budata peeji.",
   "choose": "Họrọ opekata mpe otu ụdị mmega.",
-  "close": "Laghachi na mmega"
+  "close": "Laghachi na mmega",
+  "hands": "Aka ekpe n'akụkụ ekpe, aka nri n'akụkụ nri."
 }

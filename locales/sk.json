@@ -27,8 +27,8 @@
     "hearts": "Obtiahnite obe srdcia od horného zárezu.",
     "circles": "Začnite hore smerom dovnútra a obkreslite obe kružnice.",
     "dots": "Spojte susedné body oboma rukami od okrajov do stredu.",
-    "pictures": "Začnite pri bodoch. Kreslite obe polovice obrázka súčasne.",
-    "twins": "Začnite pri bodoch. Obťahujte oba obrázky súčasne, čiaru po čiare."
+    "pictures": "Začnite pri bodoch. Kreslite obe polovice obrázka súčasne. Postupujte podľa šípok.",
+    "twins": "Začnite pri bodoch. Kreslite rovnaký tvar na oboch stranách súčasne. Postupujte podľa šípok."
   },
   "level": "Náročnosť",
   "levels": ["Ľahká", "Stredná", "Pokročilá"],
@@ -55,5 +55,6 @@
   "code": "Licencia softvéru",
   "single": "Vyberte cvičenie na zobrazenie a stiahnutie listu.",
   "choose": "Vyberte aspoň jeden druh cvičenia.",
-  "close": "Späť na cvičenia"
+  "close": "Späť na cvičenia",
+  "hands": "Ľavá ruka na ľavej strane, pravá ruka na pravej strane."
 }

@@ -1,4 +1,4 @@
-import { families, generate, type Family } from "./geometry.ts";
+import { families, generate, type Family, type Point } from "./geometry.ts";
 import { pictures, pictureIds, findPicture, picturePaths } from "./pictures.ts";
 import type en from "./locales/en.json";
 
@@ -44,11 +44,14 @@ export const groupOf = (item: string): Group =>
 type Dictionary = typeof en;
 export const title = (t: Dictionary, sheet: Sheet) =>
   isFamily(sheet.item) ? t.names[sheet.item] : t.names[sheet.group];
-export function tip(t: Dictionary, sheet: Sheet) {
-  if (isFamily(sheet.item)) return t.tips[sheet.item];
-  return (findPicture(sheet.item).layout ?? "half") === "half"
-    ? t.tips.pictures
-    : t.tips.twins;
+// Single sheets have no cover page, so they also say which hand goes where.
+export function tip(t: Dictionary, sheet: Sheet, single = false) {
+  const text = isFamily(sheet.item)
+    ? t.tips[sheet.item]
+    : (findPicture(sheet.item).layout ?? "half") === "half"
+      ? t.tips.pictures
+      : t.tips.twins;
+  return single ? text + " " + t.hands : text;
 }
 
 function rng(seed: number) {
@@ -118,3 +121,36 @@ export function sheetPaths(sheet: Sheet, level: number, seed: number) {
     : picturePaths(findPicture(sheet.item), level);
 }
 export { pictures };
+
+// Connect-the-dots pages show the dots alone; beginners also get a faint
+// guide line between them.
+export const dotsOnly = (sheet: Sheet) => sheet.item === "dots";
+export const guideLine = (sheet: Sheet, level: number) =>
+  dotsOnly(sheet) && level === 0;
+
+// A solid arrowhead a few units along a stroke, pointing the way to draw,
+// as three points: wing, tip, wing.
+export function arrow(line: Point[], size = 2.4, at = 6): Point[] {
+  // Point at a distance along the line, interpolated within its segment.
+  function along(d: number): Point {
+    for (let i = 1; i < line.length; i++) {
+      const [x0, y0] = line[i - 1],
+        [x1, y1] = line[i],
+        step = Math.hypot(x1 - x0, y1 - y0);
+      if (d <= step || i === line.length - 1) {
+        const t = step ? Math.min(1, d / step) : 0;
+        return [x0 + (x1 - x0) * t, y0 + (y1 - y0) * t];
+      }
+      d -= step;
+    }
+    return line[0];
+  }
+  const tip = along(at),
+    back = along(at - 1.5),
+    angle = Math.atan2(tip[1] - back[1], tip[0] - back[0]),
+    wing = (turn: number): Point => [
+      tip[0] - size * Math.cos(angle + turn),
+      tip[1] - size * Math.sin(angle + turn),
+    ];
+  return [wing(0.56), tip, wing(-0.56)];
+}

@@ -27,8 +27,8 @@
     "hearts": "Għaddi fuq iż-żewġ qlub mill-ħofra ta’ fuq.",
     "circles": "Ibda minn fuq lejn ġewwa u lesti ż-żewġ ċrieki.",
     "dots": "Għaqqad it-tikek fl-ordni biż-żewġ idejn mit-truf lejn in-nofs.",
-    "pictures": "Ibda mit-tikek. Pinġi ż-żewġ nofsijiet tal-istampa flimkien.",
-    "twins": "Ibda mit-tikek. Segwi ż-żewġ stampi flimkien, linja waħda kull darba."
+    "pictures": "Ibda mit-tikek. Pinġi ż-żewġ nofsijiet tal-istampa flimkien. Segwu l-vleġeġ.",
+    "twins": "Ibda mit-tikek. Pinġu l-istess forma fuq iż-żewġ naħat fl-istess ħin. Segwu l-vleġeġ."
   },
   "level": "Livell",
   "levels": ["Bidu", "Intermedju", "Avvanzat"],
@@ -55,5 +55,6 @@
   "code": "Liċenzja tas-software",
   "single": "Agħżel eżerċizzju biex tara u tniżżel il-folja.",
   "choose": "Agħżel mill-inqas tip wieħed ta’ eżerċizzju.",
-  "close": "Lura għall-eżerċizzji"
+  "close": "Lura għall-eżerċizzji",
+  "hands": "Id xellugija fuq in-naħa tax-xellug, id leminija fuq in-naħa tal-lemin."
 }

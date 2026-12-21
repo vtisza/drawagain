@@ -27,8 +27,8 @@
     "hearts": "Dezeña fuan rua husi kle’an iha leten.",
     "circles": "Hahú iha leten ba laran no kompleta sírkulu rua.",
     "dots": "Liga pontu besik malu ho liman rua husi ninin ba klaran.",
-    "pictures": "Hahú husi pontu sira. Halo imajen nia balun rua hamutuk.",
-    "twins": "Hahú husi pontu sira. Tuir imajen rua hamutuk, liña ida-idak."
+    "pictures": "Hahú husi pontu sira. Halo imajen nia balun rua hamutuk. Tuir rama sira.",
+    "twins": "Hahú husi pontu sira. Dezeña forma hanesan iha sorin rua iha tempu hanesan. Tuir rama sira."
   },
   "level": "Nivel",
   "levels": ["Fasil", "Médiu", "Difísil"],
@@ -55,5 +55,6 @@
   "code": "Lisensa software",
   "single": "Hili ezersísiu atu haree no hatún pájina.",
   "choose": "Hili pelumenus tipu ezersísiu ida.",
-  "close": "Fila ba ezersísiu"
+  "close": "Fila ba ezersísiu",
+  "hands": "Liman karuk iha sorin karuk, liman los iha sorin los."
 }

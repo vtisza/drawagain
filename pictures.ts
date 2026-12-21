@@ -46,9 +46,9 @@ export const pictures: Picture[] = [
     group: "animals",
     from: 0,
     outline: [
-      "M47 30 C40 6 6 2 6 26 C6 42 28 46 42 50 C24 56 10 68 16 84 C22 98 42 94 47 74",
+      "M47 30 C40 6 6 2 6 26 C6 42 26 46 38 50 C42 52 42 56 38 58 C22 62 12 72 16 84 C22 98 42 94 47 74",
     ],
-    more: { 1: ["M28 6 C36 10 42 18 45 26"], 2: [circle(24, 26, 8)] },
+    more: { 1: [circle(24, 26, 8)], 2: [circle(28, 76, 6)] },
   },
   {
     id: "ladybug",
@@ -108,7 +108,7 @@ export const pictures: Picture[] = [
     from: 0,
     outline: ["M47 24 C36 12 6 16 6 48 C6 78 28 98 47 90"],
     more: {
-      1: ["M46 20 C46 8 40 0 30 -4 C28 8 36 16 46 20 Z"],
+      1: ["M44 8 C38 -2 26 -4 18 0 C24 8 34 12 44 8 Z"],
       2: ["M16 42 C18 34 22 30 28 28"],
     },
   },
@@ -143,10 +143,9 @@ export const pictures: Picture[] = [
     group: "nature",
     from: 1,
     outline: [
-      "M47 10 L38 28 L24 10 C20 30 20 50 30 58 C36 62 42 64 47 64",
-      "M46 64 L46 98",
+      "M47 10 L38 28 L24 10 C20 30 20 50 30 58 C36 62 42 64 46 64 L46 98",
     ],
-    more: { 2: ["M46 90 C32 88 22 78 24 66 C38 70 46 78 46 90 Z"] },
+    more: { 2: ["M46 92 C32 92 20 82 20 68 C32 70 38 86 46 92 Z"] },
   },
   {
     id: "mushroom",
@@ -155,7 +154,7 @@ export const pictures: Picture[] = [
     outline: [
       "M47 14 C24 14 4 30 4 50 C4 54 8 56 30 56 C30 70 28 84 32 94 L47 94",
     ],
-    more: { 1: [circle(24, 34, 8)] },
+    more: { 1: [circle(28, 36, 7)] },
   },
   {
     id: "pine",
@@ -178,7 +177,7 @@ export const pictures: Picture[] = [
     group: "objects",
     from: 0,
     outline: ["M47 8 C20 8 8 30 12 50 C16 70 34 80 44 84 L40 92 L47 92"],
-    more: { 1: ["M22 30 C24 22 30 16 38 14"] },
+    more: { 1: ["M24 34 C26 26 32 20 40 18"] },
   },
   {
     id: "kite",
@@ -201,7 +200,7 @@ export const pictures: Picture[] = [
     group: "objects",
     from: 1,
     outline: ["M47 10 C34 10 26 20 24 36 C22 58 18 68 6 78 L47 78"],
-    more: { 1: ["M47 80 C40 80 36 84 36 88 C36 92 40 96 47 96"] },
+    more: { 1: ["M47 84 C40 84 36 87 36 91 C36 95 40 98 47 98"] },
   },
   {
     id: "rocket",
@@ -246,9 +245,9 @@ export const pictures: Picture[] = [
     from: 1,
     layout: "twin",
     outline: [
-      "M5 50 C20 22 56 20 72 44 L94 26 C88 42 88 58 94 74 L72 56 C56 80 20 78 5 50 Z",
+      "M5 50 C20 22 56 20 72 44 L94 26 L94 74 L72 56 C56 80 20 78 5 50 Z",
     ],
-    more: { 1: ["M38 32 C46 42 46 58 38 68"] },
+    more: { 1: ["M40 36 C46 44 46 56 40 64"] },
   },
   {
     id: "bird",
@@ -258,7 +257,7 @@ export const pictures: Picture[] = [
     outline: [
       "M4 34 L18 28 C20 12 40 10 46 26 C56 40 72 44 96 34 C88 56 78 70 56 76 C34 82 18 66 18 42 Z",
     ],
-    more: { 2: ["M38 50 C54 44 68 48 74 58 C62 66 48 62 38 50 Z"] },
+    more: { 2: ["M40 48 C54 42 66 46 72 54 C60 62 48 60 40 48 Z"] },
   },
   {
     id: "snail",
@@ -279,7 +278,7 @@ export const pictures: Picture[] = [
     from: 1,
     layout: "twin",
     outline: [
-      "M20 60 C4 60 4 38 20 38 C20 18 46 14 52 30 C60 16 86 20 82 40 C96 42 96 60 82 60 Z",
+      "M20 60 L82 60 C96 60 96 42 82 40 C86 20 60 16 52 30 C46 14 20 18 20 38 C4 38 4 60 20 60 Z",
     ],
     more: { 2: ["M32 70 L22 100", "M66 70 L56 100"] },
   },
@@ -298,7 +297,7 @@ export const pictures: Picture[] = [
     group: "objects",
     from: 2,
     layout: "twin",
-    outline: ["M4 62 L96 62 L80 88 L20 88 Z", "M54 54 L54 8 L88 54 Z"],
+    outline: ["M4 62 L96 62 L80 88 L20 88 Z", "M54 54 L88 54 L54 8 Z"],
   },
 ];
 

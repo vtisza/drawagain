@@ -27,8 +27,8 @@
     "hearts": "Qala esikhaleni esiphezulu ulandele izinhliziyo zombili.",
     "circles": "Qala phezulu uye ngaphakathi bese uqedela izindilinga zombili.",
     "dots": "Xhumanisa amachashazi alandelanayo ngezandla zombili usuka emaphethelweni uya phakathi.",
-    "pictures": "Qala emachashazini. Dweba izingxenye zombili zesithombe kanyekanye.",
-    "twins": "Qala emachashazini. Landela izithombe zombili kanyekanye, umugqa owodwa ngesikhathi."
+    "pictures": "Qala emachashazini. Dweba izingxenye zombili zesithombe kanyekanye. Landela imicibisholo.",
+    "twins": "Qala emachashazini. Dweba isimo esifanayo ezinhlangothini zombili ngesikhathi esisodwa. Landela imicibisholo."
   },
   "level": "Izinga",
   "levels": ["Kulula", "Kuphakathi", "Kunzima"],
@@ -55,5 +55,6 @@
   "code": "Ilayisensi yesofthiwe",
   "single": "Khetha isivivinyo ukuze ubuke futhi ulande ikhasi.",
   "choose": "Khetha okungenani uhlobo olulodwa.",
-  "close": "Buyela ezivivinyweni"
+  "close": "Buyela ezivivinyweni",
+  "hands": "Isandla sobunxele ohlangothini lwesobunxele, esokudla ohlangothini lwesokudla."
 }

@@ -27,8 +27,8 @@
     "hearts": "Tô theo hai trái tim từ chỗ lõm phía trên.",
     "circles": "Bắt đầu từ trên, đi hướng vào trong rồi hoàn thành cả hai đường tròn.",
     "dots": "Dùng hai tay nối các điểm liền kề từ hai bên vào giữa.",
-    "pictures": "Bắt đầu từ các điểm. Vẽ hai nửa của hình cùng lúc.",
-    "twins": "Bắt đầu từ các điểm. Tô theo hai hình cùng lúc, từng nét một."
+    "pictures": "Bắt đầu từ các điểm. Vẽ hai nửa của hình cùng lúc. Đi theo các mũi tên.",
+    "twins": "Bắt đầu từ các điểm. Vẽ cùng một hình ở cả hai bên cùng lúc. Đi theo các mũi tên."
   },
   "level": "Độ khó",
   "levels": ["Cơ bản", "Trung bình", "Nâng cao"],
@@ -55,5 +55,6 @@
   "code": "Giấy phép phần mềm",
   "single": "Chọn bài để xem và tải trang bài tập.",
   "choose": "Chọn ít nhất một loại bài tập.",
-  "close": "Trở về bài tập"
+  "close": "Trở về bài tập",
+  "hands": "Tay trái ở bên trái, tay phải ở bên phải."
 }

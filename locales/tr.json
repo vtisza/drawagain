@@ -33,8 +33,8 @@
     "hearts": "İki kalbi üstteki girintiden başlayarak çizin.",
     "circles": "Üstten içe doğru başlayıp iki çemberi tamamlayın.",
     "dots": "İki elinizle komşu noktaları dıştan ortaya doğru birleştirin.",
-    "pictures": "Noktalardan başlayın. Resmin iki yarısını aynı anda çizin.",
-    "twins": "Noktalardan başlayın. İki resmi aynı anda, çizgi çizgi izleyin."
+    "pictures": "Noktalardan başlayın. Resmin iki yarısını aynı anda çizin. Okları izleyin.",
+    "twins": "Noktalardan başlayın. Aynı şekli iki tarafa aynı anda çizin. Okları izleyin."
   },
   "level": "Zorluk",
   "levels": ["Başlangıç", "Orta", "İleri"],
@@ -61,5 +61,6 @@
   "code": "Yazılım lisansı",
   "single": "Sayfayı görmek ve indirmek için alıştırma seçin.",
   "choose": "En az bir alıştırma türü seçin.",
-  "close": "Alıştırmalara dön"
+  "close": "Alıştırmalara dön",
+  "hands": "Sol el sol tarafta, sağ el sağ tarafta."
 }

@@ -27,8 +27,8 @@
     "hearts": "Thoma mo lešobeng la ka godimo gomme o latele dipelo ka bobedi.",
     "circles": "Thoma godimo o lebile ka gare gomme o feleletše didiko ka bobedi.",
     "dots": "Kgokaganya marontho a go bapelana ka diatla ka bobedi go tšwa mathokong go ya gare.",
-    "pictures": "Thoma go marontho. Thala dikarolo tše pedi tša seswantšho ka nako e tee.",
-    "twins": "Thoma go marontho. Latela diswantšho ka bobedi ka nako e tee, mothaladi o tee ka o tee."
+    "pictures": "Thoma go marontho. Thala dikarolo tše pedi tša seswantšho ka nako e tee. Latela mesebe.",
+    "twins": "Thoma go marontho. Thala sebopego se se swanago mahlakoreng ka moka ka nako e tee. Latela mesebe."
   },
   "level": "Maemo",
   "levels": ["Bonolo", "Magareng", "Thata"],
@@ -55,5 +55,6 @@
   "code": "Laesense ya lenaneo",
   "single": "Kgetha boitšhidullo go bona le go laolla letlakala.",
   "choose": "Kgetha bonyane mohuta o tee.",
-  "close": "Boela boitšhidullong"
+  "close": "Boela boitšhidullong",
+  "hands": "Seatla sa nngele ka lehlakoreng la nngele, sa le letona ka lehlakoreng la le letona."
 }

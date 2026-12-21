@@ -33,8 +33,8 @@
     "hearts": "Bihainim tupela piksa bilong lewa stat long liklik hul antap.",
     "circles": "Stat antap i kam insait na pinisim tupela raunpela mak.",
     "dots": "Yusim tupela han long joinim ol dot i stap klostu, long arere i kam long namel.",
-    "pictures": "Stat long ol dot. Droim tupela hap bilong piksa wantaim.",
-    "twins": "Stat long ol dot. Bihainim tupela piksa wantaim, wanpela lain long wanpela taim."
+    "pictures": "Stat long ol dot. Droim tupela hap bilong piksa wantaim. Bihainim ol aro.",
+    "twins": "Stat long ol dot. Droim wankain sep long tupela sait long wankain taim. Bihainim ol aro."
   },
   "level": "Level",
   "levels": ["Isi", "Namel", "Hat"],
@@ -61,5 +61,6 @@
   "code": "Laisens bilong softwea",
   "single": "Makim eksasais bilong lukim na daunlodim pepa.",
   "choose": "Makim wanpela kain eksasais o moa.",
-  "close": "Go bek long ol eksasais"
+  "close": "Go bek long ol eksasais",
+  "hands": "Han kais long sait kais, han sut long sait sut."
 }

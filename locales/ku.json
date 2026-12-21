@@ -27,8 +27,8 @@
     "hearts": "Ji kûrahiya jor dest pê bike û dorê li her du dilan bi hev re bigere.",
     "circles": "Ji xalên jor ber bi hundir ve dest pê bike û her du çemberan temam bike.",
     "dots": "Bi her du destan xalên li kêleka hev ji derve ber bi navîn ve bi hev ve girêde.",
-    "pictures": "Ji xalan dest pê bike. Her du nîvên wêneyê bi hev re xêz bike.",
-    "twins": "Ji xalan dest pê bike. Her du wêneyan bi hev re, xêz bi xêz bişopîne."
+    "pictures": "Ji xalan dest pê bike. Her du nîvên wêneyê bi hev re xêz bike. Li pey tîran here.",
+    "twins": "Ji xalan dest pê bike. Heman şeklî di heman demê de li her du aliyan xêz bike. Li pey tîran here."
   },
   "level": "Ast",
   "levels": ["Destpêk", "Navîn", "Pêşketî"],
@@ -55,5 +55,6 @@
   "code": "Lîsansa nermalavê",
   "single": "Ji bo dîtin û daxistina rûpelekê rahênanekê hilbijêre.",
   "choose": "Herî kêm cureyekî rahênanê hilbijêre.",
-  "close": "Vegere rahênanan"
+  "close": "Vegere rahênanan",
+  "hands": "Destê çepê li aliyê çepê, destê rastê li aliyê rastê."
 }

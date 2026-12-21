@@ -27,8 +27,8 @@
     "hearts": "Fänk uewen an der Kerb un an zeechen déi zwee Häerzer no.",
     "circles": "Fänk uewen no bannen un a maach béid Kreesser fäerdeg.",
     "dots": "Verbann d’Nopeschpunkte mat béiden Hänn vum Rand an d’Mëtt.",
-    "pictures": "Fänkt bei de Punkten un. Zeechent béid Hällefte vum Bild gläichzäiteg.",
-    "twins": "Fänkt bei de Punkten un. Fuert béid Biller gläichzäiteg no, eng Linn no där anerer."
+    "pictures": "Fänkt bei de Punkten un. Zeechent béid Hällefte vum Bild gläichzäiteg. Follegt de Feiler.",
+    "twins": "Fänkt bei de Punkten un. Molt déiselwecht Form gläichzäiteg op béide Säiten. Follegt de Feiler."
   },
   "level": "Schwieregkeet",
   "levels": ["Einfach", "Mëttel", "Schwéier"],
@@ -55,5 +55,6 @@
   "code": "Softwarelizenz",
   "single": "Wiel eng Übung fir d’Blat ze gesinn an erofzelueden.",
   "choose": "Wiel op d’mannst eng Übungszort.",
-  "close": "Zeréck bei d’Übungen"
+  "close": "Zeréck bei d’Übungen",
+  "hands": "Lénks Hand op der lénker Säit, riets Hand op der rietser Säit."
 }

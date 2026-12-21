@@ -31,8 +31,8 @@
     "hearts": "Yambani pamalo olowera pamwamba ndi kutsatira mitima iwiriyo.",
     "circles": "Yambani pamwamba kulowera mkati ndipo malizani zozungulira ziwiri.",
     "dots": "Lumikizani madontho oyandikana ndi manja onse kuchokera m’mbali kupita pakati.",
-    "pictures": "Yambirani pa madontho. Jambulani mbali ziwiri za chithunzi nthawi imodzi.",
-    "twins": "Yambirani pa madontho. Tsatirani zithunzi zonse ziwiri nthawi imodzi, mzere umodzi pa nthawi."
+    "pictures": "Yambirani pa madontho. Jambulani mbali ziwiri za chithunzi nthawi imodzi. Tsatirani mivi.",
+    "twins": "Yambirani pa madontho. Jambulani mawonekedwe omwewo mbali zonse ziwiri nthawi imodzi. Tsatirani mivi."
   },
   "level": "Mulingo",
   "levels": ["Wosavuta", "Wapakati", "Wovuta"],
@@ -59,5 +59,6 @@
   "code": "Chilolezo cha pulogalamu",
   "single": "Sankhani chochita kuti muone ndi kutsitsa tsamba.",
   "choose": "Sankhani mtundu umodzi kapena kuposa.",
-  "close": "Bwererani ku zochita"
+  "close": "Bwererani ku zochita",
+  "hands": "Dzanja lamanzere kumanzere, dzanja lamanja kumanja."
 }

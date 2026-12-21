@@ -27,8 +27,8 @@
     "hearts": "Anzia kwenye bonyeo la juu na ufuate maumbo ya mioyo yote miwili.",
     "circles": "Anzia juu ukielekea ndani kisha ukamilishe duara zote mbili.",
     "dots": "Unganisha nukta zinazofuatana kwa mikono yote miwili kutoka pembeni kuelekea katikati.",
-    "pictures": "Anza kwenye nukta. Chora nusu zote mbili za picha kwa pamoja.",
-    "twins": "Anza kwenye nukta. Fuata picha zote mbili kwa pamoja, mstari mmoja kwa wakati."
+    "pictures": "Anza kwenye nukta. Chora nusu zote mbili za picha kwa pamoja. Fuata mishale.",
+    "twins": "Anza kwenye nukta. Chora umbo lilelile pande zote mbili kwa wakati mmoja. Fuata mishale."
   },
   "level": "Kiwango",
   "levels": ["Rahisi", "Wastani", "Kigumu"],
@@ -55,5 +55,6 @@
   "code": "Leseni ya programu",
   "single": "Chagua zoezi ili kuona na kupakua ukurasa.",
   "choose": "Chagua angalau aina moja ya mazoezi.",
-  "close": "Rudi kwenye mazoezi"
+  "close": "Rudi kwenye mazoezi",
+  "hands": "Mkono wa kushoto upande wa kushoto, mkono wa kulia upande wa kulia."
 }

@@ -27,8 +27,8 @@
     "hearts": "Conturează ambele inimi pornind din adâncitura de sus.",
     "circles": "Pornește de sus spre interior și închide ambele cercuri.",
     "dots": "Unește punctele vecine cu ambele mâini de la margini spre mijloc.",
-    "pictures": "Începe de la puncte. Desenează simultan ambele jumătăți ale imaginii.",
-    "twins": "Începe de la puncte. Urmează ambele imagini simultan, linie cu linie."
+    "pictures": "Începe de la puncte. Desenează simultan ambele jumătăți ale imaginii. Urmați săgețile.",
+    "twins": "Începe de la puncte. Desenați aceeași formă pe ambele părți în același timp. Urmați săgețile."
   },
   "level": "Dificultate",
   "levels": ["Începător", "Mediu", "Avansat"],
@@ -55,5 +55,6 @@
   "code": "Licența software",
   "single": "Alege un exercițiu pentru a vedea și descărca fișa.",
   "choose": "Alege cel puțin un tip de exercițiu.",
-  "close": "Înapoi la exerciții"
+  "close": "Înapoi la exerciții",
+  "hands": "Mâna stângă pe partea stângă, mâna dreaptă pe partea dreaptă."
 }

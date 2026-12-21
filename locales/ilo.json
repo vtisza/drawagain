@@ -33,8 +33,8 @@
     "hearts": "Surotem dagiti dua a puso manipud iti lungbo iti ngato.",
     "circles": "Mangrugika iti ngato nga agturong iti uneg ket kompletuem dagiti dua a sirkulo.",
     "dots": "Pagsilpoem dagiti agsasaruno a punto babaen ti dua nga imam manipud iti igid agingga iti tengnga.",
-    "pictures": "Mangrugi kadagiti punto. Iguhitmo a sangkamaysa ti dua a kagudua ti ladawan.",
-    "twins": "Mangrugi kadagiti punto. Surotem a sangkamaysa ti dua a ladawan, maysa a linia iti tunggal gundaway."
+    "pictures": "Mangrugi kadagiti punto. Iguhitmo a sangkamaysa ti dua a kagudua ti ladawan. Surotem dagiti pana.",
+    "twins": "Mangrugi kadagiti punto. Iburia ti agpada a porma iti agsumbangir a sikigan iti maymaysa a tiempo. Surotem dagiti pana."
   },
   "level": "Antas",
   "levels": ["Nalaka", "Kalkalainganna", "Narigat"],
@@ -61,5 +61,6 @@
   "code": "Lisensia ti software",
   "single": "Piliem ti ehersisio tapno makita ken ma-download ti panid.",
   "choose": "Piliem ti uray maysa a kita ti ehersisio.",
-  "close": "Agsubli kadagiti ehersisio"
+  "close": "Agsubli kadagiti ehersisio",
+  "hands": "Kanigid nga ima iti kanigid a sikigan, kannawan nga ima iti kannawan a sikigan."
 }

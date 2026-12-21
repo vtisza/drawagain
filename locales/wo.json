@@ -27,8 +27,8 @@
     "hearts": "Tàmbalil ci pax mi ci kaw te topp ñaari xol yi.",
     "circles": "Tàmbalil ci kaw jëm ci biir te jeexal ñaari wërëngal yi.",
     "dots": "Booleel tomb yi féete ak sa ñaari loxo jóge ci wet yi jëm ci digg bi.",
-    "pictures": "Tàmbalil ci tomb yi. Rëddal ñaari xaaj yu nataal bi benn yoon.",
-    "twins": "Tàmbalil ci tomb yi. Toppal ñaari nataal yi benn yoon, rëdd bu nekk ci boppam."
+    "pictures": "Tàmbalil ci tomb yi. Rëddal ñaari xaaj yu nataal bi benn yoon. Toppal fett yi.",
+    "twins": "Tàmbalil ci tomb yi. Natalal benn melo ci wet yu ñaar yi ci benn yoon. Toppal fett yi."
   },
   "level": "Tolluwaay",
   "levels": ["Yomb", "Digg-dóomu", "Jafe"],
@@ -55,5 +55,6 @@
   "code": "Ndigalu porogaraam",
   "single": "Tànnal tàggat ngir xool ak yebbi xët wi.",
   "choose": "Tànnal gën-gaa néew benn xeetu tàggat.",
-  "close": "Dellu ci tàggat yi"
+  "close": "Dellu ci tàggat yi",
+  "hands": "Loxo càmmooñ ci wet càmmooñ, loxo ndijoor ci wet ndijoor."
 }

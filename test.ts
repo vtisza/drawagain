@@ -12,7 +12,8 @@ import {
   groupOf,
   isFamily,
 } from "./exercises.ts";
-import { pictures, pictureIds, flatten } from "./pictures.ts";
+import { pictures, pictureIds, flatten, findPicture } from "./pictures.ts";
+import { check, limits, length, turns } from "./rules.ts";
 import en from "./locales/en.json" with { type: "json" };
 test("patterns are reproducible, mirrored and within margins", () => {
   for (const k of families)
@@ -30,45 +31,59 @@ test("patterns are reproducible, mirrored and within margins", () => {
       }
 });
 type Line = [number, number][];
-const length = (line: Line) =>
-  line
-    .slice(1)
-    .reduce(
-      (a, [x, y], i) => a + Math.hypot(x - line[i][0], y - line[i][1]),
-      0,
-    );
-// Sharp corners: places where the direction turns more than 60 degrees within
-// 2 units (about 4 mm on paper) on each side, like a bend of radius < 7 mm.
-function corners(line: Line) {
-  const at: number[] = [0];
-  for (let i = 1; i < line.length; i++)
-    at.push(
-      at[i - 1] +
-        Math.hypot(line[i][0] - line[i - 1][0], line[i][1] - line[i - 1][1]),
-    );
-  let count = 0,
-    inside = false;
-  for (let i = 1; i < line.length - 1; i++) {
-    let a = i,
-      b = i;
-    while (a > 0 && at[i] - at[a] < 2) a--;
-    while (b < line.length - 1 && at[b] - at[i] < 2) b++;
-    if (at[i] - at[a] < 2 || at[b] - at[i] < 2) continue;
-    const u = [line[i][0] - line[a][0], line[i][1] - line[a][1]],
-      v = [line[b][0] - line[i][0], line[b][1] - line[i][1]];
-    const cos =
-      (u[0] * v[0] + u[1] * v[1]) / Math.hypot(...u) / Math.hypot(...v);
-    const sharp = Math.acos(Math.max(-1, Math.min(1, cos))) > Math.PI / 3;
-    if (sharp && !inside) count++;
-    inside = sharp;
-  }
-  return count;
-}
-test("corner counter finds sharp turns but not smooth curves", () => {
-  assert.equal(corners(flatten("M0 0 L20 0 L20 20 L0 20", 0.5)[0]), 2);
-  assert.equal(corners(flatten("M0 0 C0 40 40 40 40 0", 0.5)[0]), 0);
+test("turn counter finds corners and turns back but not smooth curves", () => {
+  assert.equal(turns(flatten("M0 0 L20 0 L20 20 L0 20", 0.5)[0]), 2);
+  assert.equal(turns(flatten("M0 0 L20 0 L20 20 L0 20")[0], 140), 0);
+  assert.equal(
+    turns(
+      [
+        [0, 0],
+        [20, 0],
+        [0, 2],
+      ],
+      140,
+    ),
+    1,
+  );
+  assert.equal(turns(flatten("M0 0 C0 40 40 40 40 0", 0.5)[0]), 0);
 });
-test("pictures are mirrored, sized and graded for recovery practice", () => {
+// One set of rules for every task: patterns over several seeds, pictures and
+// shapes at every level they appear at. See rules.ts.
+test("every task follows the difficulty rules of its level", () => {
+  for (const group of groups)
+    for (const level of [0, 1, 2])
+      for (const item of items(group, level)) {
+        const seeds = isFamily(item) ? [0, 1, 7, 42, 123, 999, 31337] : [0];
+        const inward =
+          isFamily(item) || (findPicture(item).layout ?? "half") !== "half";
+        for (const seed of seeds) {
+          const paths = sheetPaths({ group, item }, level, seed);
+          assert.deepEqual(
+            check(paths, level, item === "dots", inward),
+            [],
+            `${item} at level ${level}, seed ${seed}`,
+          );
+          for (const line of paths) {
+            const xs = line.map((q) => q[0]),
+              ys = line.map((q) => q[1]);
+            const size = Math.max(
+              Math.max(...xs) - Math.min(...xs),
+              Math.max(...ys) - Math.min(...ys),
+            );
+            assert(
+              length(line) >= 12 && size >= 9,
+              item + " has a small stroke",
+            );
+          }
+        }
+      }
+  // The rules themselves grow with the level.
+  for (const key of ["corners", "reversals"] as const)
+    assert(limits[0][key] < limits[1][key] && limits[1][key] < limits[2][key]);
+  assert(limits[0].clearance > limits[1].clearance);
+  assert(limits[1].clearance > limits[2].clearance);
+});
+test("pictures are mirrored, sized and placed for both hands", () => {
   assert.deepEqual(flatten("M0 0 L10 0 l0 10 H0 Z", 100), [
     [
       [0, 0],
@@ -107,16 +122,6 @@ test("pictures are mirrored, sized and graded for recovery practice", () => {
           assert.deepEqual(paths[j + 1][i], [100 - x, y]);
         }),
       );
-      // Large, traceable strokes only: no specks or tiny loops.
-      for (const line of halves) {
-        const xs = line.map((q) => q[0]),
-          ys = line.map((q) => q[1]);
-        const size = Math.max(
-          Math.max(...xs) - Math.min(...xs),
-          Math.max(...ys) - Math.min(...ys),
-        );
-        assert(length(line) >= 12 && size >= 9, p.id + " has a small stroke");
-      }
       if (layout === "rows") {
         // Simple shapes repeated in more rows as difficulty rises.
         assert.equal(halves.length, p.outline.length * (2 + level), p.id);
@@ -126,12 +131,8 @@ test("pictures are mirrored, sized and graded for recovery practice", () => {
       // Halves start near the centre line so both hands begin together.
       if (layout === "half")
         for (const line of outline) assert(line[0][0] > 40, p.id + " start");
-      const bends = outline.reduce((a, line) => a + corners(line), 0);
-      if (level === 0) {
+      if (level === 0)
         assert.equal(halves.length, 1, p.id + " beginner has one stroke");
-        assert(bends <= 2, p.id + " beginner corners " + bends);
-      }
-      if (p.from === 1) assert(bends <= 4, p.id + " corners " + bends);
       assert(halves.length >= previous && halves.length <= 5, p.id);
       previous = halves.length;
     }

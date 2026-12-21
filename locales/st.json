@@ -27,8 +27,8 @@
     "hearts": "Qala sekoting se ka holimo ’me u latele lipelo ka bobeli.",
     "circles": "Qala holimo u lebe ka hare ’me u qete masakana ka bobeli.",
     "dots": "Kopanya matheba a bapileng ka matsoho ka bobeli ho tloha mathōkong ho ea bohareng.",
-    "pictures": "Qala ho matheba. Taka halofo tse peli tsa setšoantšo ka nako e le ’ngoe.",
-    "twins": "Qala ho matheba. Latela litšoantšo ka bobeli ka nako e le ’ngoe, mola o le mong ka nako."
+    "pictures": "Qala ho matheba. Taka halofo tse peli tsa setšoantšo ka nako e le ’ngoe. Latela metsu.",
+    "twins": "Qala ho matheba. Taka sebopeho se tshwanang mahlakoreng ka bobedi ka nako e le nngwe. Latela metsu."
   },
   "level": "Boemo",
   "levels": ["Bonolo", "Bohareng", "Thata"],
@@ -55,5 +55,6 @@
   "code": "Laesense ea lenaneo",
   "single": "Khetha boikoetliso ho sheba le ho khoasolla leqephe.",
   "choose": "Khetha bonyane mofuta o le mong.",
-  "close": "Khutlela boikoetlisong"
+  "close": "Khutlela boikoetlisong",
+  "hands": "Letsoho le letshehadi ka lehlakoreng le letshehadi, le letona ka lehlakoreng le letona."
 }

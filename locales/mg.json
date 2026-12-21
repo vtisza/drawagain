@@ -33,8 +33,8 @@
     "hearts": "Atombohy eo amin’ny lempona ambony ary araho ny fo roa.",
     "circles": "Atombohy eny ambony mankany anatiny ary fenoy ny faribolana roa.",
     "dots": "Ampifandraiso amin’ny tanana roa ny teboka mifanakaiky avy eny amin’ny sisiny mankany afovoany.",
-    "pictures": "Manomboha amin’ny teboka. Saory miaraka ny antsasany roa amin’ny sary.",
-    "twins": "Manomboha amin’ny teboka. Araho miaraka ny sary roa, tsipika iray isaky ny mandeha."
+    "pictures": "Manomboha amin’ny teboka. Saory miaraka ny antsasany roa amin’ny sary. Araho ireo zana-tsipìka.",
+    "twins": "Manomboha amin’ny teboka. Sario amin'ny andaniny roa miaraka ny endrika mitovy. Araho ireo zana-tsipìka."
   },
   "level": "Haavo",
   "levels": ["Mora", "Antonony", "Sarotra"],
@@ -61,5 +61,6 @@
   "code": "Fahazoan-dalana amin’ny rindranasa",
   "single": "Misafidiana fanazaran-tena hijerena sy hisintonana pejy.",
   "choose": "Misafidiana karazany iray farafahakeliny.",
-  "close": "Hiverina amin’ny fanazaran-tena"
+  "close": "Hiverina amin’ny fanazaran-tena",
+  "hands": "Tanana havia eo amin'ny ilany havia, tanana havanana eo amin'ny ilany havanana."
 }

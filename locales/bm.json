@@ -27,8 +27,8 @@
     "hearts": "Damini sanfɛ dingɛ la ka jusukun fila nɔ bɔ.",
     "circles": "Damini sanfɛ ka na kɔnɔna ka kɔlɔ fila dafa.",
     "dots": "I bolo fila kɛ ka tomisɛn surunw fara ɲɔgɔn kan ka bɔ fanw na ka taa cɛmancɛ la.",
-    "pictures": "I ka daminɛ tomisɛnw na. Ja tilan fila ja waati kelen na.",
-    "twins": "I ka daminɛ tomisɛnw na. Ja fila nɔ bɔ waati kelen na, cɛsira kelen kelen."
+    "pictures": "I ka daminɛ tomisɛnw na. Ja tilan fila ja waati kelen na. Bìnw tugu.",
+    "twins": "I ka daminɛ tomisɛnw na. Cogoya kelen ja kɛ fan fila bɛɛ la waati kelen na. Bìnw tugu."
   },
   "level": "Hakɛ",
   "levels": ["Nɔgɔn", "Cɛmancɛ", "Gɛlɛn"],
@@ -55,5 +55,6 @@
   "code": "Porogaramu yamaruya",
   "single": "Degeli sugandi ka sɛbɛn lajɛ ka a jigin.",
   "choose": "Degeli sugu kelen sugandi hali ni a dɔgɔyara.",
-  "close": "Segi degeliw kan"
+  "close": "Segi degeliw kan",
+  "hands": "Numanbolo numanfɛ, kininbolo kininfɛ."
 }

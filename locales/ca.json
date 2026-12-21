@@ -27,8 +27,8 @@
     "hearts": "Ressegueix els dos cors des de l’entrant superior.",
     "circles": "Comença a dalt cap endins i completa els dos cercles.",
     "dots": "Uneix els punts veïns amb les dues mans des dels extrems cap al mig.",
-    "pictures": "Comença pels punts. Dibuixa les dues meitats del dibuix alhora.",
-    "twins": "Comença pels punts. Ressegueix els dos dibuixos alhora, línia a línia."
+    "pictures": "Comença pels punts. Dibuixa les dues meitats del dibuix alhora. Seguiu les fletxes.",
+    "twins": "Comença pels punts. Dibuixeu la mateixa forma als dos costats alhora. Seguiu les fletxes."
   },
   "level": "Dificultat",
   "levels": ["Inicial", "Intermedi", "Avançat"],
@@ -55,5 +55,6 @@
   "code": "Llicència del programari",
   "single": "Tria un exercici per veure i baixar el full.",
   "choose": "Tria almenys un tipus d’exercici.",
-  "close": "Torna als exercicis"
+  "close": "Torna als exercicis",
+  "hands": "Mà esquerra al costat esquerre, mà dreta al costat dret."
 }

@@ -21,6 +21,9 @@ import {
   gallery,
   plan,
   sheetPaths,
+  arrow,
+  dotsOnly,
+  guideLine,
   title,
   tip,
   type Group,
@@ -613,7 +616,7 @@ function App() {
                     <article aria-live="polite">
                       <h2>{title(t, sheet)}</h2>
                       <p style={{ fontSize: large ? "1.25em" : "1em" }}>
-                        {tip(t, sheet)}
+                        {tip(t, sheet, single)}
                       </p>
                       <svg
                         role="img"
@@ -622,17 +625,32 @@ function App() {
                       >
                         {sheetPaths(sheet, level, +seed + i).map((line, j) => (
                           <g key={j}>
-                            {kind !== "dots" && (
+                            {guideLine(sheet, level) && (
                               <polyline
                                 points={line.join(" ")}
                                 fill="none"
-                                stroke="#333"
-                                strokeWidth={bold ? 0.85 : 0.45}
-                                strokeDasharray="1.8 1.8"
-                                strokeLinecap="round"
+                                stroke="#bbb"
+                                strokeWidth={0.25}
                               />
                             )}
-                            {(kind === "dots" ? line : [line[0]]).map(
+                            {!dotsOnly(sheet) && (
+                              <>
+                                <polyline
+                                  points={line.join(" ")}
+                                  fill="none"
+                                  stroke="#333"
+                                  strokeWidth={bold ? 0.85 : 0.45}
+                                  strokeDasharray="1.8 1.8"
+                                  strokeLinecap="round"
+                                />
+                                <polygon
+                                  points={arrow(line, bold ? 3 : 2.4).join(
+                                    " ",
+                                  )}
+                                />
+                              </>
+                            )}
+                            {(dotsOnly(sheet) ? line : [line[0]]).map(
                               ([x, y], a) => (
                                 <circle
                                   key={a}

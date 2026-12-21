@@ -33,8 +33,8 @@
     "hearts": "Eñepyrũ yvate ikarẽháme ha embojere mokõive korasõ.",
     "circles": "Eñepyrũ yvatégui hyepýpe ha emohu’ã mokõive kora.",
     "dots": "Nde po mokõivépe embojoaju kyta ojoykéregua ijykégui mbytépe.",
-    "pictures": "Eñepyrũ kytágui. Ejapo ta’ãnga mbytere mokõive oñondive.",
-    "twins": "Eñepyrũ kytágui. Ehapykueho mokõive ta’ãnga oñondive, peteĩteĩ."
+    "pictures": "Eñepyrũ kytágui. Ejapo ta’ãnga mbytere mokõive oñondive. Ehapykueho umi hu'ỹ.",
+    "twins": "Eñepyrũ kytágui. Ehai pe ra'ãnga peteĩchaguáva mokõive gotyo peteĩ jave. Ehapykueho umi hu'ỹ."
   },
   "level": "Asta",
   "levels": ["Ndahasýi", "Mbyte", "Hasy"],
@@ -61,5 +61,6 @@
   "code": "Software ñemoneĩ",
   "single": "Eiporavo tembiaporã rehecha ha remboguejy hag̃ua kuatia.",
   "choose": "Eiporavo peteĩichagua jepe.",
-  "close": "Ejevy tembiaporãme"
+  "close": "Ejevy tembiaporãme",
+  "hands": "Po asu asu gotyo, po akatúa akatúa gotyo."
 }

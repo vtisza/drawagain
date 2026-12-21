@@ -33,8 +33,8 @@
     "hearts": "Muria na yate ruarua mai na qara e cake.",
     "circles": "Tekivu mai cake ki loma ka vakaotia na mokimokiti ruarua.",
     "dots": "Semata na digo veitaravi ena liga ruarua mai na tutu ki lomadonu.",
-    "pictures": "Tekivu ena digo. Droinitaka vata na veimama ruarua ni ivakatakilakila.",
-    "twins": "Tekivu ena digo. Muria vata na ivakatakilakila ruarua, e dua na laini ena dua na gauna."
+    "pictures": "Tekivu ena digo. Droinitaka vata na veimama ruarua ni ivakatakilakila. Muria na vakatakilakila.",
+    "twins": "Tekivu ena digo. Droinitaka na ivakarau vata ga e na yasana ruarua e na gauna vata. Muria na vakatakilakila."
   },
   "level": "iVakatagedegede",
   "levels": ["Rawarawa", "Veimama", "Dredre"],
@@ -61,5 +61,6 @@
   "code": "Laiseni ni polokaramu",
   "single": "Digitaka e dua na vakatovotovo mo raica ka lavetaka.",
   "choose": "Digitaka e dua se sivia na mataqali vakatovotovo.",
-  "close": "Lesu ki na vakatovotovo"
+  "close": "Lesu ki na vakatovotovo",
+  "hands": "Liga mawi e na yasana mawi, liga matau e na yasana matau."
 }

@@ -33,8 +33,8 @@
     "hearts": "Bi siffofin zukata biyun daga gurbin saman kowace zuciya.",
     "circles": "Fara daga sama zuwa ciki sannan a kammala da’irorin biyu.",
     "dots": "Haɗa ɗigon da ke kusa da juna da hannaye biyu daga gefe zuwa tsakiya.",
-    "pictures": "Fara daga ɗigon. Zana rabin hoton biyu lokaci guda.",
-    "twins": "Fara daga ɗigon. Bi hotunan biyu lokaci guda, layi ɗaya bayan ɗaya."
+    "pictures": "Fara daga ɗigon. Zana rabin hoton biyu lokaci guda. Bi kibiyoyin.",
+    "twins": "Fara daga ɗigon. Zana siffa ɗaya a ɓangarorin biyu a lokaci guda. Bi kibiyoyin."
   },
   "level": "Matsayi",
   "levels": ["Mai sauƙi", "Matsakaici", "Mai wuya"],
@@ -61,5 +61,6 @@
   "code": "Lasisi na manhaja",
   "single": "Zaɓi atisaye don dubawa da sauke shafi.",
   "choose": "Zaɓi aƙalla nau’in atisaye ɗaya.",
-  "close": "Koma ga atisaye"
+  "close": "Koma ga atisaye",
+  "hands": "Hannun hagu a gefen hagu, hannun dama a gefen dama."
 }

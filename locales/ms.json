@@ -27,8 +27,8 @@
     "hearts": "Surih kedua-dua hati dari lekuk atas.",
     "circles": "Mulakan di atas ke arah dalam dan lengkapkan kedua-dua bulatan.",
     "dots": "Sambung titik bersebelahan dengan kedua-dua tangan dari tepi ke tengah.",
-    "pictures": "Mula dari titik. Lukis kedua-dua separuh gambar serentak.",
-    "twins": "Mula dari titik. Ikuti kedua-dua gambar serentak, satu garisan pada satu masa."
+    "pictures": "Mula dari titik. Lukis kedua-dua separuh gambar serentak. Ikut anak panah.",
+    "twins": "Mula dari titik. Lukis bentuk yang sama di kedua-dua belah serentak. Ikut anak panah."
   },
   "level": "Tahap",
   "levels": ["Pemula", "Pertengahan", "Lanjutan"],
@@ -55,5 +55,6 @@
   "code": "Lesen perisian",
   "single": "Pilih latihan untuk melihat dan memuat turun helaian.",
   "choose": "Pilih sekurang-kurangnya satu jenis latihan.",
-  "close": "Kembali ke latihan"
+  "close": "Kembali ke latihan",
+  "hands": "Tangan kiri di sebelah kiri, tangan kanan di sebelah kanan."
 }

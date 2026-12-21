@@ -27,8 +27,8 @@
     "hearts": "Kòmanse nan ti twou anlè a epi trase kontou toude kè yo.",
     "circles": "Kòmanse anlè, ale anndan epi fin trase toude sèk yo.",
     "dots": "Konekte pwen youn bò lòt yo ak toude men soti sou kote pou rive nan mitan.",
-    "pictures": "Kòmanse nan pwen yo. Desine de mwatye desen an ansanm.",
-    "twins": "Kòmanse nan pwen yo. Swiv toude desen yo ansanm, yon liy apre lòt."
+    "pictures": "Kòmanse nan pwen yo. Desine de mwatye desen an ansanm. Swiv flèch yo.",
+    "twins": "Kòmanse nan pwen yo. Desinen menm fòm nan sou de bò yo an menm tan. Swiv flèch yo."
   },
   "level": "Nivo",
   "levels": ["Fasil", "Mwayen", "Difisil"],
@@ -55,5 +55,6 @@
   "code": "Lisans lojisyèl",
   "single": "Chwazi yon egzèsis pou wè epi telechaje fèy la.",
   "choose": "Chwazi omwen yon kalite egzèsis.",
-  "close": "Retounen nan egzèsis yo"
+  "close": "Retounen nan egzèsis yo",
+  "hands": "Men gòch sou bò gòch, men dwat sou bò dwat."
 }

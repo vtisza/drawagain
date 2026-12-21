@@ -27,8 +27,8 @@
     "hearts": "Contorne os dois corações a partir da reentrância superior.",
     "circles": "Comece nos pontos superiores, avance para dentro e complete ambos os círculos.",
     "dots": "Una os pontos vizinhos com ambas as mãos das extremidades até ao meio.",
-    "pictures": "Comece nos pontos. Desenhe as duas metades do desenho ao mesmo tempo.",
-    "twins": "Comece nos pontos. Siga os dois desenhos ao mesmo tempo, uma linha de cada vez."
+    "pictures": "Comece nos pontos. Desenhe as duas metades do desenho ao mesmo tempo. Siga as setas.",
+    "twins": "Comece nos pontos. Desenhe a mesma forma dos dois lados ao mesmo tempo. Siga as setas."
   },
   "level": "Dificuldade",
   "levels": ["Inicial", "Intermédio", "Avançado"],
@@ -55,5 +55,6 @@
   "code": "Licença do software",
   "single": "Escolha um exercício para ver e descarregar a ficha.",
   "choose": "Escolha pelo menos um tipo de exercício.",
-  "close": "Voltar aos exercícios"
+  "close": "Voltar aos exercícios",
+  "hands": "Mão esquerda do lado esquerdo, mão direita do lado direito."
 }

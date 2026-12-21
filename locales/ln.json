@@ -27,8 +27,8 @@
     "hearts": "Bandá na libulu ya likoló mpe landá mitema mibale.",
     "circles": "Bandá likoló kende na kati mpe silisá bazingazinga mibale.",
     "dots": "Kangisá bapwɛ oyo elandani na mabɔkɔ mibale longwa na mipanzi tii na katikati.",
-    "pictures": "Bandá na bapwɛ. Benda ndambo mibale ya elili mbala moko.",
-    "twins": "Bandá na bapwɛ. Landá bilili mibale mbala moko, molɔngɔ moko moko."
+    "pictures": "Bandá na bapwɛ. Benda ndambo mibale ya elili mbala moko. Landa makonzi.",
+    "twins": "Bandá na bapwɛ. Salá elilingi moko na ngámbo nyonso mibale na mbala moko. Landa makonzi."
   },
   "level": "Nivo",
   "levels": ["Pɛtɛɛ", "Katikati", "Makasi"],
@@ -55,5 +55,6 @@
   "code": "Ndingisa ya programme",
   "single": "Poná komeka moko mpo na kotala mpe kozwa lokasa.",
   "choose": "Poná ata lolenge moko.",
-  "close": "Zongá na bamekano"
+  "close": "Zongá na bamekano",
+  "hands": "Lobɔkɔ ya mwasi na ngámbo ya mwasi, lobɔkɔ ya mobali na ngámbo ya mobali."
 }

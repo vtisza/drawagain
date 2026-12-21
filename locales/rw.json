@@ -33,8 +33,8 @@
     "hearts": "Hera ku mwobo wo hejuru ukurikire imitima yombi.",
     "circles": "Hera hejuru werekeza imbere urangize inziga zombi.",
     "dots": "Huza utudomo twegeranye n’amaboko yombi uva ku mpande ujya hagati.",
-    "pictures": "Tangirira ku tudomo. Shushanya ibice byombi by’ishusho icyarimwe.",
-    "twins": "Tangirira ku tudomo. Kurikira amashusho yombi icyarimwe, umurongo umwe umwe."
+    "pictures": "Tangirira ku tudomo. Shushanya ibice byombi by’ishusho icyarimwe. Kurikira imyambi.",
+    "twins": "Tangirira ku tudomo. Shushanya ishusho imwe ku mpande zombi icyarimwe. Kurikira imyambi."
   },
   "level": "Urwego",
   "levels": ["Byoroshye", "Hagati", "Bikomeye"],
@@ -61,5 +61,6 @@
   "code": "Uruhushya rwa porogaramu",
   "single": "Hitamo umwitozo urebe kandi umanure urupapuro.",
   "choose": "Hitamo nibura ubwoko bumwe.",
-  "close": "Subira ku myitozo"
+  "close": "Subira ku myitozo",
+  "hands": "Ukuboko kw'ibumoso ku ruhande rw'ibumoso, ukw'iburyo ku ruhande rw'iburyo."
 }

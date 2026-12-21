@@ -27,8 +27,8 @@
     "hearts": "Joonista mõlemad südamed üle, alustades ülemisest sälgust.",
     "circles": "Alusta ülalt, liigu sissepoole ja lõpeta mõlemad ringid.",
     "dots": "Ühenda kõrvuti punktid mõlema käega servadest keskele.",
-    "pictures": "Alusta punktidest. Joonista pildi mõlemad pooled korraga.",
-    "twins": "Alusta punktidest. Järgi mõlemat pilti korraga, joon joone haaval."
+    "pictures": "Alusta punktidest. Joonista pildi mõlemad pooled korraga. Järgige nooli.",
+    "twins": "Alusta punktidest. Joonistage sama kujund mõlemale poole korraga. Järgige nooli."
   },
   "level": "Raskusaste",
   "levels": ["Algaja", "Keskmine", "Edasijõudnu"],
@@ -55,5 +55,6 @@
   "code": "Tarkvara litsents",
   "single": "Vali harjutus lehe vaatamiseks ja allalaadimiseks.",
   "choose": "Vali vähemalt üks harjutuse liik.",
-  "close": "Tagasi harjutuste juurde"
+  "close": "Tagasi harjutuste juurde",
+  "hands": "Vasak käsi vasakul, parem käsi paremal."
 }

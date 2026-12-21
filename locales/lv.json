@@ -33,8 +33,8 @@
     "hearts": "Apvelc abas sirdis no augšējā iedobuma.",
     "circles": "Sāc augšā, virzies uz iekšu un apvelc abus apļus.",
     "dots": "Savieno blakus punktus ar abām rokām no malām uz vidu.",
-    "pictures": "Sāc no punktiem. Zīmē abas attēla puses reizē.",
-    "twins": "Sāc no punktiem. Velc pa abiem attēliem reizē, līniju pa līnijai."
+    "pictures": "Sāc no punktiem. Zīmē abas attēla puses reizē. Sekojiet bultiņām.",
+    "twins": "Sāc no punktiem. Zīmējiet vienu un to pašu formu abās pusēs vienlaikus. Sekojiet bultiņām."
   },
   "level": "Grūtība",
   "levels": ["Zema", "Vidēja", "Augsta"],
@@ -61,5 +61,6 @@
   "code": "Programmas licence",
   "single": "Izvēlies vingrinājumu lapas apskatei un lejupielādei.",
   "choose": "Izvēlies vismaz vienu vingrinājumu veidu.",
-  "close": "Atpakaļ pie vingrinājumiem"
+  "close": "Atpakaļ pie vingrinājumiem",
+  "hands": "Kreisā roka kreisajā pusē, labā roka labajā pusē."
 }

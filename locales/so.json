@@ -27,8 +27,8 @@
     "hearts": "Raac labada qalbi adigoo ka bilaabaya godka sare.",
     "circles": "Ka bilow korka oo gudaha u dhaqaaq, kadibna dhammaystir labada goobood.",
     "dots": "Labada gacmood ku xir dhibcaha isku xiga geesaha ilaa bartamaha.",
-    "pictures": "Ka bilow dhibcaha. Isku mar sawir labada bar ee sawirka.",
-    "twins": "Ka bilow dhibcaha. Labada sawir isku mar raac, xariiq xariiq."
+    "pictures": "Ka bilow dhibcaha. Isku mar sawir labada bar ee sawirka. Raac fallaadhaha.",
+    "twins": "Ka bilow dhibcaha. Isku mar ku sawir qaab isku mid ah labada dhinac. Raac fallaadhaha."
   },
   "level": "Heer",
   "levels": ["Fudud", "Dhexdhexaad", "Adag"],
@@ -55,5 +55,6 @@
   "code": "Ruqsadda barnaamijka",
   "single": "Dooro layli si aad u aragto una soo dejiso bogga.",
   "choose": "Dooro ugu yaraan hal nooc oo layli ah.",
-  "close": "Ku noqo layliyada"
+  "close": "Ku noqo layliyada",
+  "hands": "Gacanta bidix dhinaca bidix, gacanta midig dhinaca midig."
 }

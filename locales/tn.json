@@ -27,8 +27,8 @@
     "hearts": "Simolola mo khutineng e e kwa godimo mme o latele dipelo ka bobedi.",
     "circles": "Simolola kwa godimo o lebe kwa teng mme o feleletse didiko ka bobedi.",
     "dots": "Gokaganya dintlha tse di bapileng ka diatla ka bobedi go tswa mo matlhakoreng go ya fa gare.",
-    "pictures": "Simolola mo dintlheng. Taka dihalofo tse pedi tsa setshwantsho ka nako e le nngwe.",
-    "twins": "Simolola mo dintlheng. Latela ditshwantsho ka bobedi ka nako e le nngwe, mola o le mongwe ka nako."
+    "pictures": "Simolola mo dintlheng. Taka dihalofo tse pedi tsa setshwantsho ka nako e le nngwe. Latela metsu.",
+    "twins": "Simolola mo dintlheng. Taka sebopego se se tshwanang mo matlhakoreng a mabedi ka nako e le nngwe. Latela metsu."
   },
   "level": "Maemo",
   "levels": ["Bonolo", "Magareng", "Thata"],
@@ -55,5 +55,6 @@
   "code": "Laesense ya lenaneo",
   "single": "Tlhopha thutiso go bona le go laisolola tsebe.",
   "choose": "Tlhopha bobotlana mofuta o le mongwe.",
-  "close": "Boela kwa dithutisong"
+  "close": "Boela kwa dithutisong",
+  "hands": "Seatla sa molema mo lehlakoreng la molema, sa moja mo lehlakoreng la moja."
 }

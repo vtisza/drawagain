@@ -37,8 +37,8 @@
     "hearts": "Muimui ʻi he ongo foʻi mafu mei he kiʻi luo ʻi ʻolunga.",
     "circles": "Kamata mei ʻolunga ki loto pea fakaʻosi ʻa e ongo siakale.",
     "dots": "Fakahoko ʻa e ngaahi toti vāofi mei he tafaʻaki ki loto ʻaki ʻa e nima fakatouʻosi.",
-    "pictures": "Kamata ʻi he ngaahi toti. Tā fakataha ʻa e ongo konga ʻe ua ʻo e tā.",
-    "twins": "Kamata ʻi he ngaahi toti. Muimui fakataha ʻi he ongo tā, laine ʻe taha ʻi he taimi."
+    "pictures": "Kamata ʻi he ngaahi toti. Tā fakataha ʻa e ongo konga ʻe ua ʻo e tā. Muimui ki he ngaahi ngahau.",
+    "twins": "Kamata ʻi he ngaahi toti. Tā ʻa e fōtunga tatau ʻi he tafaʻaki ʻe ua ʻi he taimi tatau. Muimui ki he ngaahi ngahau."
   },
   "level": "Tuʻunga",
   "levels": ["Faingofua", "Lotoloto", "Faingataʻa"],
@@ -65,5 +65,6 @@
   "code": "Laiseni polokalama",
   "single": "Fili ha akoako ke vakai mo hiki mai ʻa e peesi.",
   "choose": "Fili ha faʻahinga akoako ʻe taha pe lahi ange.",
-  "close": "Foki ki he akoako"
+  "close": "Foki ki he akoako",
+  "hands": "Nima toʻohema ʻi he tafaʻaki toʻohema, nima toʻomataʻu ʻi he tafaʻaki toʻomataʻu."
 }

@@ -27,8 +27,8 @@
     "hearts": "Obriši obe srci od zgornje vdolbine.",
     "circles": "Začni zgoraj proti notranjosti in dokončaj obe krožnici.",
     "dots": "Poveži sosednje pike z obema rokama od robov proti sredini.",
-    "pictures": "Začni pri pikah. Riši obe polovici slike hkrati.",
-    "twins": "Začni pri pikah. Sledi obema slikama hkrati, črto za črto."
+    "pictures": "Začni pri pikah. Riši obe polovici slike hkrati. Sledite puščicam.",
+    "twins": "Začni pri pikah. Rišite isto obliko na obeh straneh hkrati. Sledite puščicam."
   },
   "level": "Težavnost",
   "levels": ["Začetna", "Srednja", "Napredna"],
@@ -55,5 +55,6 @@
   "code": "Licenca programa",
   "single": "Izberi vajo za ogled in prenos lista.",
   "choose": "Izberi vsaj eno vrsto vaj.",
-  "close": "Nazaj na vaje"
+  "close": "Nazaj na vaje",
+  "hands": "Leva roka na levi strani, desna roka na desni strani."
 }

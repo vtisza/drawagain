@@ -27,8 +27,8 @@
     "hearts": "Start for di small bend on top and trace di two heart shapes.",
     "circles": "Start from top, move inside and finish di two circles.",
     "dots": "Use your two hands join di dots wey near each other from side go middle.",
-    "pictures": "Start from di dots. Draw di two half of di picture together.",
-    "twins": "Start from di dots. Follow di two pictures together, one line at a time."
+    "pictures": "Start from di dots. Draw di two half of di picture together. Follow di arrow dem.",
+    "twins": "Start from di dots. Draw di same shape for both side at di same time. Follow di arrow dem."
   },
   "level": "Level",
   "levels": ["Easy", "Middle", "Hard"],
@@ -55,5 +55,6 @@
   "code": "Software licence",
   "single": "Pick exercise to see and download one sheet.",
   "choose": "Pick at least one kind of exercise.",
-  "close": "Go back to exercise dem"
+  "close": "Go back to exercise dem",
+  "hands": "Left hand for left side, right hand for right side."
 }

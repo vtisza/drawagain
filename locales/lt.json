@@ -27,8 +27,8 @@
     "hearts": "Apveskite abi širdis nuo viršutinės įdubos.",
     "circles": "Pradėkite viršuje, judėkite į vidų ir apveskite abu apskritimus.",
     "dots": "Abiem rankomis junkite gretimus taškus nuo kraštų link vidurio.",
-    "pictures": "Pradėkite nuo taškų. Pieškite abi paveikslėlio puses kartu.",
-    "twins": "Pradėkite nuo taškų. Apveskite abu paveikslėlius kartu, liniją po linijos."
+    "pictures": "Pradėkite nuo taškų. Pieškite abi paveikslėlio puses kartu. Sekite rodykles.",
+    "twins": "Pradėkite nuo taškų. Pieškite tą pačią figūrą abiejose pusėse vienu metu. Sekite rodykles."
   },
   "level": "Sunkumas",
   "levels": ["Lengvas", "Vidutinis", "Sudėtingas"],
@@ -55,5 +55,6 @@
   "code": "Programos licencija",
   "single": "Pasirinkite pratimą lapui peržiūrėti ir atsisiųsti.",
   "choose": "Pasirinkite bent vieną pratimų rūšį.",
-  "close": "Grįžti į pratimus"
+  "close": "Grįžti į pratimus",
+  "hands": "Kairė ranka kairėje pusėje, dešinė ranka dešinėje pusėje."
 }

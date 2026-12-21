@@ -27,8 +27,8 @@
     "hearts": "Repassez sur les deux cœurs en partant du creux du haut.",
     "circles": "Partez des points du haut vers l’intérieur et faites le tour des deux cercles.",
     "dots": "Reliez les points voisins des deux mains, des bords vers le milieu.",
-    "pictures": "Commencez aux points. Dessinez les deux moitiés de l’image en même temps.",
-    "twins": "Commencez aux points. Suivez les deux images en même temps, une ligne à la fois."
+    "pictures": "Commencez aux points. Dessinez les deux moitiés de l’image en même temps. Suivez les flèches.",
+    "twins": "Commencez aux points. Dessinez la même forme des deux côtés en même temps. Suivez les flèches."
   },
   "level": "Difficulté",
   "levels": ["Débutant", "Intermédiaire", "Avancé"],
@@ -55,5 +55,6 @@
   "code": "Licence du logiciel",
   "single": "Choisissez un exercice pour voir et télécharger sa fiche.",
   "choose": "Choisissez au moins un type d’exercice.",
-  "close": "Retour aux exercices"
+  "close": "Retour aux exercices",
+  "hands": "Main gauche du côté gauche, main droite du côté droit."
 }

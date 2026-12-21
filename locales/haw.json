@@ -27,8 +27,8 @@
     "hearts": "E hahai i nā puʻuwai ʻelua mai ka lua ma luna.",
     "circles": "E hoʻomaka ma luna i loko a hoʻopau i nā pōʻai ʻelua.",
     "dots": "E hoʻohui i nā kiko kokoke me nā lima ʻelua mai nā ʻaoʻao a i waena.",
-    "pictures": "E hoʻomaka ma nā kiko. E kahakiʻi pū i nā hapalua ʻelua o ke kiʻi.",
-    "twins": "E hoʻomaka ma nā kiko. E hahai pū i nā kiʻi ʻelua, hoʻokahi laina i ka manawa."
+    "pictures": "E hoʻomaka ma nā kiko. E kahakiʻi pū i nā hapalua ʻelua o ke kiʻi. E hahai i nā pua.",
+    "twins": "E hoʻomaka ma nā kiko. E kaha i ke ʻano like ma nā ʻaoʻao ʻelua i ka manawa hoʻokahi. E hahai i nā pua."
   },
   "level": "Pae",
   "levels": ["Maʻalahi", "Waena", "Paʻakikī"],
@@ -55,5 +55,6 @@
   "code": "Laikini polokalamu",
   "single": "E koho i haʻawina e nānā a hoʻoiho i ka ʻaoʻao.",
   "choose": "E koho i hoʻokahi ʻano haʻawina a ʻoi.",
-  "close": "Hoʻi i nā haʻawina"
+  "close": "Hoʻi i nā haʻawina",
+  "hands": "Ka lima hema ma ka ʻaoʻao hema, ka lima ʻākau ma ka ʻaoʻao ʻākau."
 }

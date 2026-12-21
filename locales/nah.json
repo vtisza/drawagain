@@ -37,8 +37,8 @@
     "hearts": "Xipēhua ahco ipan ītēnco, xicyehualo in ōme yōllōtl.",
     "circles": "Xipēhua ahco īhtic huan xictlamīltia in ōme yayahualtin.",
     "dots": "Ica ōme momāhuān xiquinnāmicti in puntos tlen īnacastlan īcnecoc hasta tlahco.",
-    "pictures": "Xipehua ipan in puntos. Xictlahcuilo in ōme tlahco tlahcuilolli san cēppa.",
-    "twins": "Xipehua ipan in puntos. Xictepotztoca in ōme tlahcuilolli san cēppa, cecentetl."
+    "pictures": "Xipehua ipan in puntos. Xictlahcuilo in ōme tlahco tlahcuilolli san cēppa. Xictoca in mitl.",
+    "twins": "Xipehua ipan in puntos. Xictlahcuilo ce nopa tlachiyalli ome tlacotlan san ihcuac. Xictoca in mitl."
   },
   "level": "Ohuiyōtl",
   "levels": ["Ahmo ohui", "Tlahco", "Ohui"],
@@ -65,5 +65,6 @@
   "code": "Software īlicencia",
   "single": "Xicpēhpena tlamachtīlli para tiquittas huan tictemohuis āmatl.",
   "choose": "Xicpēhpena mā cē tlamachtīlli.",
-  "close": "Ximocuepa tlamachtīlco"
+  "close": "Ximocuepa tlamachtīlco",
+  "hands": "Opochmaitl opochcopa, yecmaitl yecmacopa."
 }
