@@ -2,6 +2,7 @@
   "nav": ["Mwanzo", "Tengeneza kitabu", "Mazoezi", "Kuhusu", "Shiriki"],
   "title": ["Hatua ndogo.", "Miunganiko mipya.", "Chora tena."],
   "intro": "Mazoezi ya kuchora ya kuchapisha bila malipo kwa waliopona kiharusi na wanaojizoeza kusogeza vidole kwa ustadi. Tumia mikono yote miwili kwa kasi yako.",
+  "available": "Mazoezi, maelekezo na vitabu vya kuchapisha kwa lugha {n}. Chagua lugha yako:",
   "explore": "Vinjari mazoezi",
   "all": "Mazoezi yote",
   "language": "Lugha",

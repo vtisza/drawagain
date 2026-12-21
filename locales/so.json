@@ -2,6 +2,7 @@
   "nav": ["Bilow", "Samee buug", "Layliyo", "Nagu saabsan", "Ka qaybgal"],
   "title": ["Tallaabooyin yaryar.", "Xiriirro cusub.", "Mar kale sawir."],
   "intro": "Layliyo sawir oo bilaash ah oo la daabici karo istaroog ka dib ama si loo tababaro dhaqdhaqaaqa faraha. U adeegso labada gacmood xawaaraha kuu roon.",
+  "available": "Layliyo, tilmaamo iyo buugaag la daabici karo oo ku qoran {n} luqadood. Dooro luqaddaada:",
   "explore": "Eeg layliyada",
   "all": "Dhammaan layliyada",
   "language": "Luqad",

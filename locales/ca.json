@@ -2,6 +2,7 @@
   "nav": ["Inici", "Crea un quadern", "Exercicis", "El projecte", "Col·labora"],
   "title": ["Petits passos.", "Nous vincles.", "Torna a dibuixar."],
   "intro": "Exercicis de dibuix gratuïts per imprimir després d’un ictus o per practicar la motricitat fina. Fes servir les dues mans al teu ritme.",
+  "available": "Exercicis, instruccions i quaderns per imprimir en {n} llengües. Tria la teva:",
   "explore": "Explora els exercicis",
   "all": "Tots els exercicis",
   "language": "Llengua",

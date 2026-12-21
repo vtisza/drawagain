@@ -2,6 +2,7 @@
   "nav": ["Inísiu", "Kria livru", "Ezersísiu", "Kona-ba", "Partisipa"],
   "title": ["Pasu ki’ik.", "Ligasaun foun.", "Dezeña fali."],
   "intro": "Ezersísiu dezeñu grátis atu imprime depois de AVC ka atu treina movimentu finu. Uza liman rua tuir ita-nia ritmu.",
+  "available": "Ezersísiu, matadalan no livru ne’ebé bele imprime iha lian {n}. Hili ita-nia lian:",
   "explore": "Haree ezersísiu",
   "all": "Ezersísiu hotu",
   "language": "Lian",

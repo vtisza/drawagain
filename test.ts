@@ -279,6 +279,10 @@ test("all translation files have complete text and matching keys", () => {
   }
   for (const t of dictionaries) verify(t, en);
 });
+test("every language states the language count through one placeholder", () => {
+  for (const t of dictionaries)
+    assert.equal(t.available.split("{n}").length, 2, t.available);
+});
 import { normalize, direction } from "./language.ts";
 test("language variants select the matching script and direction", () => {
   for (const [tag, lang, dir] of [

@@ -2,6 +2,7 @@
   "nav": ["Utama", "Bina buku", "Latihan", "Tentang kami", "Sumbang"],
   "title": ["Langkah kecil.", "Hubungan baharu.", "Lukis semula."],
   "intro": "Latihan melukis percuma untuk dicetak selepas strok atau bagi melatih kemahiran motor halus. Gunakan kedua-dua tangan mengikut kemampuan anda.",
+  "available": "Latihan, arahan dan buku yang boleh dicetak dalam {n} bahasa. Pilih bahasa anda:",
   "explore": "Teroka latihan",
   "all": "Semua latihan",
   "language": "Bahasa",

@@ -2,6 +2,7 @@
   "nav": ["Gae", "Hlama puku", "Boitšhidullo", "Ka rena", "Tšea karolo"],
   "title": ["Dikgato tše nnyane.", "Dikgokagano tše mpsha.", "Thala gape."],
   "intro": "Boitšhidullo bja go thala bjo bo gatišwago mahala ka morago ga setorouku goba go tlwaetša mesepelo ya menwana. Diriša diatla ka bobedi ka lebelo leo le go swanetšego.",
+  "available": "Boitšhidullo, ditaelo le dipuku tše di ka gatišwago ka maleme a {n}. Kgetha la gago:",
   "explore": "Bona boitšhidullo",
   "all": "Boitšhidullo ka moka",
   "language": "Leleme",

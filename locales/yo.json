@@ -2,6 +2,7 @@
   "nav": ["Ìbẹ̀rẹ̀", "Ṣẹ̀dá ìwé", "Àwọn ìdárayá", "Nípa wa", "Kópa"],
   "title": ["Ìgbésẹ̀ kéékèèké.", "Ìsopọ̀ tuntun.", "Yàwòrán lẹ́ẹ̀kan sí i."],
   "intro": "Àwọn ìdárayá yíya àwòrán ọ̀fẹ́ fún ẹni tó ti ní àrùn rọpárọsẹ̀ àti ẹni tó fẹ́ mú ìṣíkiri ìka ọwọ́ sunwọ̀n sí i. Lo ọwọ́ méjèèjì bí ó ṣe rọrùn fún ọ.",
+  "available": "Àwọn ìdárayá, ìtọ́sọ́nà àti ìwé tí a lè tẹ̀ jáde ní èdè {n}. Yan tìrẹ:",
   "explore": "Wo àwọn ìdárayá",
   "all": "Gbogbo ìdárayá",
   "language": "Èdè",

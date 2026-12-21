@@ -2,6 +2,7 @@
   "nav": ["Acasă", "Creează caiet", "Exerciții", "Despre", "Contribuie"],
   "title": ["Pași mici.", "Legături noi.", "Desenează iar."],
   "intro": "Exerciții gratuite de desen de tipărit după un AVC sau pentru motricitatea fină. Folosește ambele mâini în ritmul tău.",
+  "available": "Exerciții, instrucțiuni și caiete de tipărit în {n} de limbi. Alege-o pe a ta:",
   "explore": "Descoperă exercițiile",
   "all": "Toate exercițiile",
   "language": "Limbă",

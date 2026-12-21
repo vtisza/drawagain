@@ -2,6 +2,7 @@
   "nav": ["Tepas", "Jieun buku", "Latihan", "Ngeunaan", "Ilubiung"],
   "title": ["Léngkah leutik.", "Patalina anyar.", "Ngagambar deui."],
   "intro": "Latihan ngagambar haratis pikeun dicitak sanggeus stroke atawa pikeun ngalatih motorik lemes. Paké dua leungeun luyu jeung kamampuh.",
+  "available": "Latihan, pituduh jeung buku nu bisa dicitak dina {n} basa. Pilih basa anjeun:",
   "explore": "Tingali latihan",
   "all": "Sadaya latihan",
   "language": "Basa",

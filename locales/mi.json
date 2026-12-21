@@ -2,6 +2,7 @@
   "nav": ["Kāinga", "Hanga pukapuka", "Ngā mahi", "Mō mātou", "Whai wāhi"],
   "title": ["He takahanga iti.", "He hononga hou.", "Tā anō."],
   "intro": "He mahi tā kore utu hei tā ki te pepa mā te hunga kua pāngia e te ikura roro, hei whakaharatau hoki i ngā nekehanga iti o te ringa. Whakamahia ngā ringa e rua ki tō ake tere.",
+  "available": "Ngā mahi, ngā tohutohu me ngā pukapuka tā i ngā reo e {n}. Kōwhiria tōu:",
   "explore": "Tirohia ngā mahi",
   "all": "Ngā mahi katoa",
   "language": "Reo",

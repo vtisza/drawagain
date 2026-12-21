@@ -2,6 +2,7 @@
   "nav": ["Start", "Heft erstellen", "Übungen", "Über uns", "Mitmachen"],
   "title": ["Kleine Schritte.", "Neue Verbindungen.", "Wieder zeichnen."],
   "intro": "Kostenlose Zeichenübungen zum Ausdrucken nach einem Schlaganfall und zum Üben der Feinmotorik. Üben Sie mit beiden Händen im eigenen Tempo.",
+  "available": "Übungen, Anleitungen und Hefte zum Ausdrucken in {n} Sprachen. Wählen Sie Ihre:",
   "explore": "Übungen entdecken",
   "all": "Alle Übungen",
   "language": "Sprache",

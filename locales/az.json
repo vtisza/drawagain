@@ -2,6 +2,7 @@
   "nav": ["Ana səhifə", "Dəftər yarat", "Məşqlər", "Haqqımızda", "Qoşul"],
   "title": ["Kiçik addımlar.", "Yeni əlaqələr.", "Yenidən çək."],
   "intro": "İnsult keçirmiş və ya incə motor bacarıqlarını məşq etdirmək istəyən insanlar üçün çap edilə bilən pulsuz rəsm tapşırıqları. Hər iki əlinizlə öz sürətinizdə məşq edin.",
+  "available": "Məşqlər, təlimatlar və çap edilə bilən dəftərlər {n} dildə. Öz dilinizi seçin:",
   "explore": "Məşqlərə baxın",
   "all": "Bütün məşqlər",
   "language": "Dil",

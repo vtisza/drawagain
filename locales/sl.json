@@ -2,6 +2,7 @@
   "nav": ["Domov", "Ustvari zvezek", "Vaje", "O nas", "Sodeluj"],
   "title": ["Majhni koraki.", "Nove povezave.", "Spet riši."],
   "intro": "Brezplačne vaje za tisk po možganski kapi in za fino motoriko. Riši z obema rokama v svojem ritmu.",
+  "available": "Vaje, navodila in zvezki za tiskanje v {n} jezikih. Izberite svojega:",
   "explore": "Razišči vaje",
   "all": "Vse vaje",
   "language": "Jezik",

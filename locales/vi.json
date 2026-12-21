@@ -2,6 +2,7 @@
   "nav": ["Trang chủ", "Tạo tập bài", "Bài tập", "Giới thiệu", "Đóng góp"],
   "title": ["Bước nhỏ.", "Kết nối mới.", "Vẽ lại."],
   "intro": "Bài tập vẽ miễn phí có thể in cho người sau đột quỵ và người muốn rèn vận động tinh. Dùng cả hai tay theo nhịp riêng.",
+  "available": "Bài tập, hướng dẫn và tập bài in được bằng {n} ngôn ngữ. Chọn ngôn ngữ của bạn:",
   "explore": "Khám phá bài tập",
   "all": "Tất cả bài tập",
   "language": "Ngôn ngữ",

@@ -2,6 +2,7 @@
   "nav": ["Ebandeli", "Salá buku", "Bamekano", "Mpo na biso", "Salisá"],
   "title": ["Matambe mike.", "Boyokani ya sika.", "Yemá lisusu."],
   "intro": "Bamekano ya koyema ya konyata ofele nsima ya AVC to mpo na komekisa misapi. Salelá mabɔkɔ mibale na mbangu oyo ebongi na yo.",
+  "available": "Bamekano, malako mpe babuku ya kobimisa na nkota {n}. Pona oyo na yo:",
   "explore": "Talá bamekano",
   "all": "Bamekano nyonso",
   "language": "Lokota",

@@ -2,6 +2,7 @@
   "nav": ["Hafan", "Creu llyfr", "Ymarferion", "Amdanom ni", "Cyfrannu"],
   "title": ["Camau bach.", "Cysylltiadau newydd.", "Tynnwch lun eto."],
   "intro": "Ymarferion lluniadu am ddim i’w hargraffu ar ôl strôc neu i ymarfer sgiliau echddygol manwl. Defnyddiwch y ddwy law ar eich cyflymder eich hun.",
+  "available": "Ymarferion, cyfarwyddiadau a llyfrau i’w hargraffu mewn {n} o ieithoedd. Dewiswch eich un chi:",
   "explore": "Pori ymarferion",
   "all": "Pob ymarfer",
   "language": "Iaith",

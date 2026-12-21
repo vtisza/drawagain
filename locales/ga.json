@@ -2,6 +2,7 @@
   "nav": ["Baile", "Cruthaigh leabhar", "Cleachtaí", "Fúinn", "Glac páirt"],
   "title": ["Céimeanna beaga.", "Naisc nua.", "Tarraing arís."],
   "intro": "Cleachtaí líníochta saor in aisce le priontáil tar éis stróc nó chun scileanna mínluaileacha a chleachtadh. Úsáid an dá lámh ar do luas féin.",
+  "available": "Cleachtaí, treoracha agus leabhair le priontáil i {n} teanga. Roghnaigh do theanga féin:",
   "explore": "Fiosraigh na cleachtaí",
   "all": "Gach cleachtadh",
   "language": "Teanga",

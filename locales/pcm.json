@@ -2,6 +2,7 @@
   "nav": ["Home", "Make workbook", "Exercise dem", "About us", "Join us"],
   "title": ["Small small step.", "New connection.", "Draw again."],
   "intro": "Free drawing exercise wey you fit print after stroke or to practise how to move your fingers. Use your two hands for the speed wey suit you.",
+  "available": "Exercise dem, instruction dem and workbook wey you fit print for {n} languages. Choose your own:",
   "explore": "Check exercise dem",
   "all": "All exercise dem",
   "language": "Language",

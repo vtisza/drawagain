@@ -2,6 +2,7 @@
   "nav": ["Avaleht", "Loo töövihik", "Harjutused", "Meist", "Aita kaasa"],
   "title": ["Väikesed sammud.", "Uued seosed.", "Joonista taas."],
   "intro": "Tasuta prinditavad harjutused pärast insulti ja peenmotoorika treenimiseks. Joonista mõlema käega omas tempos.",
+  "available": "Harjutused, juhised ja prinditavad töövihikud {n} keeles. Vali oma:",
   "explore": "Tutvu harjutustega",
   "all": "Kõik harjutused",
   "language": "Keel",

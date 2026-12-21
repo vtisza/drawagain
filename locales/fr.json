@@ -2,6 +2,7 @@
   "nav": ["Accueil", "Créer un cahier", "Exercices", "À propos", "Contribuer"],
   "title": ["Petits pas.", "Nouveaux liens.", "Dessinez à nouveau."],
   "intro": "Exercices de dessin gratuits à imprimer après un AVC ou pour travailler la motricité fine. Utilisez les deux mains à votre rythme.",
+  "available": "Exercices, consignes et cahiers à imprimer en {n} langues. Choisissez la vôtre :",
   "explore": "Découvrir les exercices",
   "all": "Tous les exercices",
   "language": "Langue",

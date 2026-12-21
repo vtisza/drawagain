@@ -2,6 +2,7 @@
   "nav": ["Inicio", "Crear cuaderno", "Ejercicios", "El proyecto", "Colaborar"],
   "title": ["Pequeños pasos.", "Nuevos vínculos.", "Vuelve a dibujar."],
   "intro": "Ejercicios de dibujo gratuitos para imprimir tras un ictus o para practicar la motricidad fina. Usa ambas manos a tu ritmo.",
+  "available": "Ejercicios, instrucciones y cuadernos para imprimir en {n} idiomas. Elige el tuyo:",
   "explore": "Explora los ejercicios",
   "all": "Ver todos",
   "language": "Idioma",

@@ -2,6 +2,7 @@
   "nav": ["Start", "Lav hæfte", "Øvelser", "Om os", "Bidrag"],
   "title": ["Små skridt.", "Nye forbindelser.", "Tegn igen."],
   "intro": "Gratis tegneøvelser til udskrift efter et slagtilfælde eller til træning af finmotorik. Brug begge hænder i dit eget tempo.",
+  "available": "Øvelser, vejledninger og hæfter til udskrift på {n} sprog. Vælg dit:",
   "explore": "Udforsk øvelser",
   "all": "Alle øvelser",
   "language": "Sprog",

@@ -2,6 +2,7 @@
   "nav": ["Hjem", "Lag hefte", "Øvelser", "Om oss", "Bidra"],
   "title": ["Små skritt.", "Nye forbindelser.", "Tegn igjen."],
   "intro": "Gratis tegneøvelser for utskrift etter hjerneslag eller for å trene finmotorikk. Bruk begge hender i eget tempo.",
+  "available": "Øvelser, veiledninger og hefter til utskrift på {n} språk. Velg ditt:",
   "explore": "Utforsk øvelser",
   "all": "Alle øvelser",
   "language": "Språk",

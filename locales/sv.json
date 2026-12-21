@@ -2,6 +2,7 @@
   "nav": ["Start", "Skapa häfte", "Övningar", "Om oss", "Bidra"],
   "title": ["Små steg.", "Nya kopplingar.", "Rita igen."],
   "intro": "Gratis ritövningar att skriva ut efter stroke eller för att träna finmotoriken. Använd båda händerna i egen takt.",
+  "available": "Övningar, instruktioner och häften att skriva ut på {n} språk. Välj ditt:",
   "explore": "Utforska övningar",
   "all": "Alla övningar",
   "language": "Språk",
