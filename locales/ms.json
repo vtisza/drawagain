@@ -14,7 +14,8 @@
     "hearts": "Hati simetri",
     "circles": "Bulatan",
     "dots": "Sambung titik",
-    "pictures": "Gambar",
+    "lines": "Garisan",
+    "shapes": "Bentuk",
     "animals": "Haiwan",
     "nature": "Alam semula jadi",
     "objects": "Objek"
@@ -26,7 +27,8 @@
     "hearts": "Surih kedua-dua hati dari lekuk atas.",
     "circles": "Mulakan di atas ke arah dalam dan lengkapkan kedua-dua bulatan.",
     "dots": "Sambung titik bersebelahan dengan kedua-dua tangan dari tepi ke tengah.",
-    "pictures": "Mula dari titik. Lukis kedua-dua separuh gambar serentak."
+    "pictures": "Mula dari titik. Lukis kedua-dua separuh gambar serentak.",
+    "twins": "Mula dari titik. Ikuti kedua-dua gambar serentak, satu garisan pada satu masa."
   },
   "level": "Tahap",
   "levels": ["Pemula", "Pertengahan", "Lanjutan"],

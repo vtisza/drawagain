@@ -14,7 +14,8 @@
     "hearts": "Ñaari xol",
     "circles": "Wërëngal yi",
     "dots": "Booleel tomb yi",
-    "pictures": "Nataal",
+    "lines": "Rëdd",
+    "shapes": "Melo",
     "animals": "Rab",
     "nature": "Mbindeef",
     "objects": "Yëf"
@@ -26,7 +27,8 @@
     "hearts": "Tàmbalil ci pax mi ci kaw te topp ñaari xol yi.",
     "circles": "Tàmbalil ci kaw jëm ci biir te jeexal ñaari wërëngal yi.",
     "dots": "Booleel tomb yi féete ak sa ñaari loxo jóge ci wet yi jëm ci digg bi.",
-    "pictures": "Tàmbalil ci tomb yi. Rëddal ñaari xaaj yu nataal bi benn yoon."
+    "pictures": "Tàmbalil ci tomb yi. Rëddal ñaari xaaj yu nataal bi benn yoon.",
+    "twins": "Tàmbalil ci tomb yi. Toppal ñaari nataal yi benn yoon, rëdd bu nekk ci boppam."
   },
   "level": "Tolluwaay",
   "levels": ["Yomb", "Digg-dóomu", "Jafe"],

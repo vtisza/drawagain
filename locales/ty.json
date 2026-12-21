@@ -24,7 +24,8 @@
     "hearts": "Nā māfatu e piti",
     "circles": "Menemene",
     "dots": "Tūʼati i te mau poʼi",
-    "pictures": "Mau hōhoʼa",
+    "lines": "Mau rēni",
+    "shapes": "Mau huru",
     "animals": "Mau animala",
     "nature": "Natura",
     "objects": "Mau taoʼa"
@@ -36,7 +37,8 @@
     "hearts": "Peʼe i nā māfatu mai te ʼāpoʼo i niʼa.",
     "circles": "Haʼamata i niʼa i roto e faʼaoti i nā menemene.",
     "dots": "Tūʼati i te mau poʼi piri mai te hiti i te ropū ma nā rima e piti.",
-    "pictures": "Haʼamata i te mau poʼi. Pāpaʼi āmui i nā afa e piti o te hōhoʼa."
+    "pictures": "Haʼamata i te mau poʼi. Pāpaʼi āmui i nā afa e piti o te hōhoʼa.",
+    "twins": "Haʼamata i te mau poʼi. Peʼe āmui i nā hōhoʼa e piti, hoʼe rēni i te taime."
   },
   "level": "Fāito",
   "levels": ["ʼŌhie", "Ropū", "Fifi"],

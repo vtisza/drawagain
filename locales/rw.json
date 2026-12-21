@@ -20,7 +20,8 @@
     "hearts": "Imitima ibiri",
     "circles": "Inziga",
     "dots": "Huza utudomo",
-    "pictures": "Amashusho",
+    "lines": "Imirongo",
+    "shapes": "Imiterere",
     "animals": "Inyamaswa",
     "nature": "Ibidukikije",
     "objects": "Ibintu"
@@ -32,7 +33,8 @@
     "hearts": "Hera ku mwobo wo hejuru ukurikire imitima yombi.",
     "circles": "Hera hejuru werekeza imbere urangize inziga zombi.",
     "dots": "Huza utudomo twegeranye n’amaboko yombi uva ku mpande ujya hagati.",
-    "pictures": "Tangirira ku tudomo. Shushanya ibice byombi by’ishusho icyarimwe."
+    "pictures": "Tangirira ku tudomo. Shushanya ibice byombi by’ishusho icyarimwe.",
+    "twins": "Tangirira ku tudomo. Kurikira amashusho yombi icyarimwe, umurongo umwe umwe."
   },
   "level": "Urwego",
   "levels": ["Byoroshye", "Hagati", "Bikomeye"],

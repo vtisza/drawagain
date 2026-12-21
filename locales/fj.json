@@ -20,7 +20,8 @@
     "hearts": "Yate veibasai",
     "circles": "Mokimokiti",
     "dots": "Semata na digo",
-    "pictures": "Ivakatakilakila",
+    "lines": "Laini",
+    "shapes": "Ivakarau",
     "animals": "Manumanu",
     "nature": "Veibulibuli",
     "objects": "Iyaya"
@@ -32,7 +33,8 @@
     "hearts": "Muria na yate ruarua mai na qara e cake.",
     "circles": "Tekivu mai cake ki loma ka vakaotia na mokimokiti ruarua.",
     "dots": "Semata na digo veitaravi ena liga ruarua mai na tutu ki lomadonu.",
-    "pictures": "Tekivu ena digo. Droinitaka vata na veimama ruarua ni ivakatakilakila."
+    "pictures": "Tekivu ena digo. Droinitaka vata na veimama ruarua ni ivakatakilakila.",
+    "twins": "Tekivu ena digo. Muria vata na ivakatakilakila ruarua, e dua na laini ena dua na gauna."
   },
   "level": "iVakatagedegede",
   "levels": ["Rawarawa", "Veimama", "Dredre"],

@@ -20,7 +20,8 @@
     "hearts": "Mag-atbang nga kasingkasing",
     "circles": "Mga lingin",
     "dots": "Isumpay ang mga tulbok",
-    "pictures": "Mga hulagway",
+    "lines": "Mga linya",
+    "shapes": "Mga porma",
     "animals": "Mga hayop",
     "nature": "Kinaiyahan",
     "objects": "Mga butang"
@@ -32,7 +33,8 @@
     "hearts": "Subaya ang duha ka kasingkasing gikan sa lungag sa ibabaw.",
     "circles": "Sugdi sa ibabaw pasulod ug kompletoha ang duha ka lingin.",
     "dots": "Isumpay ang tapad nga mga tulbok gamit ang duha ka kamot gikan sa kilid paingon sa tunga.",
-    "pictures": "Sugdi sa mga tulbok. Idrowing dungan ang duha ka tunga sa hulagway."
+    "pictures": "Sugdi sa mga tulbok. Idrowing dungan ang duha ka tunga sa hulagway.",
+    "twins": "Sugdi sa mga tulbok. Sunda ang duha ka hulagway dungan, usa ka linya matag higayon."
   },
   "level": "Lebel",
   "levels": ["Sayon", "Kasarangan", "Lisod"],

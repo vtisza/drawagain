@@ -14,7 +14,8 @@
     "hearts": "Cœurs en miroir",
     "circles": "Cercles",
     "dots": "Points à relier",
-    "pictures": "Images",
+    "lines": "Lignes",
+    "shapes": "Formes",
     "animals": "Animaux",
     "nature": "Nature",
     "objects": "Objets"
@@ -26,7 +27,8 @@
     "hearts": "Repassez sur les deux cœurs en partant du creux du haut.",
     "circles": "Partez des points du haut vers l’intérieur et faites le tour des deux cercles.",
     "dots": "Reliez les points voisins des deux mains, des bords vers le milieu.",
-    "pictures": "Commencez aux points. Dessinez les deux moitiés de l’image en même temps."
+    "pictures": "Commencez aux points. Dessinez les deux moitiés de l’image en même temps.",
+    "twins": "Commencez aux points. Suivez les deux images en même temps, une ligne à la fois."
   },
   "level": "Difficulté",
   "levels": ["Débutant", "Intermédiaire", "Avancé"],

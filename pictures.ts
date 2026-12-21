@@ -1,24 +1,29 @@
 import type { Point } from "./geometry.ts";
 
-// Symmetric pictures drawn as two halves at the same time.
+// Hand-drawn pictures and shapes for drawing with both hands at once.
 //
-// Each picture stores only its left half, in a box whose centre line is
-// x = 50. The right half is its mirror image. Keep every point at x <= 47 so
-// a small gap stays between the halves for both pencils. Start outline strokes
-// near the centre line at the top, so both hands begin together, move outward
-// and meet again at the bottom.
+// Layouts:
+// - "half" (default): one large symmetric picture. Only its left half is
+//   stored, in a box whose centre line is x = 50; the right half is its mirror
+//   image. Keep every point at x <= 47 so a gap stays for both pencils, and
+//   start outline strokes near the centre line at the top.
+// - "twin": a whole picture on the left and its mirror image on the right,
+//   for subjects that are not symmetric. Copies are smaller than halves, so
+//   twins start at intermediate.
+// - "rows": a simple shape repeated in rows on both sides, like the circle
+//   pattern: 2 rows at beginner, 3 at intermediate and 4 at advanced.
 //
 // `from` is the easiest difficulty that shows the picture. Beginner pictures
 // have one smooth outline stroke with at most two sharp corners. `more` adds
 // large details at the intermediate (1) and advanced (2) levels. Strokes are
 // SVG path data (M, L, H, V, C, Q and Z, absolute or relative). Tests in
 // test.ts enforce these rules, minimum detail size and the centre gap.
-export const groups = ["animals", "nature", "objects"] as const;
-export type Group = (typeof groups)[number];
+export type PictureGroup = "shapes" | "animals" | "nature" | "objects";
 export type Picture = {
   id: string;
-  group: Group;
+  group: PictureGroup;
   from: 0 | 1 | 2;
+  layout?: "half" | "twin" | "rows";
   outline: string[];
   more?: { 1?: string[]; 2?: string[] };
 };
@@ -205,10 +210,100 @@ export const pictures: Picture[] = [
     outline: ["M47 4 C38 12 30 26 30 42 L30 76 L14 92 L30 92 L32 86 L47 86"],
     more: { 2: ["M47 34 C38 34 34 40 34 46 C34 52 38 58 47 58"] },
   },
+  // Shapes in rows, in the order children usually learn to copy them.
+  {
+    id: "cross",
+    group: "shapes",
+    from: 0,
+    layout: "rows",
+    outline: ["M50 0 L50 100", "M0 50 L100 50"],
+  },
+  {
+    id: "square",
+    group: "shapes",
+    from: 1,
+    layout: "rows",
+    outline: ["M0 0 L100 0 L100 100 L0 100 Z"],
+  },
+  {
+    id: "triangle",
+    group: "shapes",
+    from: 1,
+    layout: "rows",
+    outline: ["M50 0 L100 90 L0 90 Z"],
+  },
+  {
+    id: "diamond",
+    group: "shapes",
+    from: 2,
+    layout: "rows",
+    outline: ["M50 0 L80 50 L50 100 L20 50 Z"],
+  },
+  // One-sided subjects, drawn as a picture and its mirror image.
+  {
+    id: "fish",
+    group: "animals",
+    from: 1,
+    layout: "twin",
+    outline: [
+      "M5 50 C20 22 56 20 72 44 L94 26 C88 42 88 58 94 74 L72 56 C56 80 20 78 5 50 Z",
+    ],
+    more: { 1: ["M38 32 C46 42 46 58 38 68"] },
+  },
+  {
+    id: "bird",
+    group: "animals",
+    from: 1,
+    layout: "twin",
+    outline: [
+      "M4 34 L18 28 C20 12 40 10 46 26 C56 40 72 44 96 34 C88 56 78 70 56 76 C34 82 18 66 18 42 Z",
+    ],
+    more: { 2: ["M38 50 C54 44 68 48 74 58 C62 66 48 62 38 50 Z"] },
+  },
+  {
+    id: "snail",
+    group: "animals",
+    from: 2,
+    layout: "twin",
+    outline: [
+      "M60 12 C78 12 92 26 92 42 C92 58 78 70 60 70 C42 70 28 58 28 42 C28 26 42 12 60 12 Z",
+      "M4 84 C4 70 16 64 24 72 L28 78 L90 78 C96 78 96 88 90 88 L10 88 C6 88 4 87 4 84 Z",
+    ],
+    more: {
+      2: ["M60 42 C66 38 70 46 64 50 C54 56 46 44 52 34 C62 20 82 30 80 46"],
+    },
+  },
+  {
+    id: "cloud",
+    group: "nature",
+    from: 1,
+    layout: "twin",
+    outline: [
+      "M20 60 C4 60 4 38 20 38 C20 18 46 14 52 30 C60 16 86 20 82 40 C96 42 96 60 82 60 Z",
+    ],
+    more: { 2: ["M32 70 L22 100", "M66 70 L56 100"] },
+  },
+  {
+    id: "cup",
+    group: "objects",
+    from: 1,
+    layout: "twin",
+    outline: [
+      "M14 30 L80 30 L74 86 C73 92 68 96 62 96 L32 96 C26 96 21 92 20 86 Z",
+    ],
+    more: { 1: ["M78 44 C98 44 98 74 75 74"] },
+  },
+  {
+    id: "boat",
+    group: "objects",
+    from: 2,
+    layout: "twin",
+    outline: ["M4 62 L96 62 L80 88 L20 88 Z", "M54 54 L54 8 L88 54 Z"],
+  },
 ];
 
 // Pictures of a group available at a difficulty level.
-export const pictureIds = (group: Group, level = 2) =>
+export const pictureIds = (group: string, level = 2) =>
   pictures.filter((p) => p.group === group && p.from <= level).map((p) => p.id);
 export const findPicture = (id: string) => pictures.find((p) => p.id === id)!;
 
@@ -295,20 +390,36 @@ export function flatten(d: string, step = 1): Point[][] {
 }
 
 export type Box = { x: number; y: number; w: number; h: number };
-// Left-half strokes of a picture at a difficulty level, with their mirror
-// images, scaled to fill the box around its vertical centre line. Each level
-// is fitted on its own so beginner outlines are as large as possible.
-export function fitPicture(picture: Picture, level: number, box: Box) {
-  const strokes = [
-    ...picture.outline,
-    ...(level >= 1 ? (picture.more?.[1] ?? []) : []),
-    ...(level >= 2 ? (picture.more?.[2] ?? []) : []),
-  ];
+const strokesAt = (picture: Picture, level: number) =>
+  picture.layout === "rows"
+    ? picture.outline
+    : [
+        ...picture.outline,
+        ...(level >= 1 ? (picture.more?.[1] ?? []) : []),
+        ...(level >= 2 ? (picture.more?.[2] ?? []) : []),
+      ];
+function bounds(strokes: string[]) {
   const all = strokes.flatMap((d) => flatten(d)).flat();
-  const ys = all.map((p) => p[1]);
-  const x0 = Math.min(...all.map((p) => p[0])),
-    y0 = Math.min(...ys),
-    y1 = Math.max(...ys);
+  const xs = all.map((p) => p[0]),
+    ys = all.map((p) => p[1]);
+  return [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
+}
+// Whole strokes scaled to fit a box, centred, keeping their proportions.
+function fitWhole(strokes: string[], box: Box) {
+  const [x0, x1, y0, y1] = bounds(strokes);
+  const s = Math.min(box.w / (x1 - x0), box.h / (y1 - y0)),
+    dx = box.x + (box.w - (x1 - x0) * s) / 2 - x0 * s,
+    dy = box.y + (box.h - (y1 - y0) * s) / 2 - y0 * s;
+  return strokes
+    .flatMap((d) => flatten(d, 0.6 / s))
+    .map((line) => line.map(([px, py]): Point => [dx + px * s, dy + py * s]));
+}
+// Left-half strokes of a symmetric picture, with their mirror images, scaled
+// to fill the box around its vertical centre line. Each level is fitted on
+// its own so beginner outlines are as large as possible.
+export function fitPicture(picture: Picture, level: number, box: Box) {
+  const strokes = strokesAt(picture, level);
+  const [x0, , y0, y1] = bounds(strokes);
   const s = Math.min(box.w / 2 / (50 - x0), box.h / (y1 - y0)),
     mid = box.x + box.w / 2,
     top = box.y + (box.h - (y1 - y0) * s) / 2;
@@ -321,4 +432,27 @@ export function fitPicture(picture: Picture, level: number, box: Box) {
       ]);
       return [left, left.map(([x, y]): Point => [2 * mid - x, y])];
     });
+}
+// Paired left and mirrored right paths on the 100 by 120 page area.
+export function picturePaths(picture: Picture, level: number): Point[][] {
+  const left =
+    picture.layout === "twin"
+      ? fitWhole(strokesAt(picture, level), { x: 6, y: 12, w: 38, h: 96 })
+      : picture.layout === "rows"
+        ? Array.from({ length: 2 + level }, (_, r) => {
+            const h = 120 / (2 + level);
+            return fitWhole(picture.outline, {
+              x: 9,
+              y: r * h + h * 0.14,
+              w: 32,
+              h: h * 0.72,
+            });
+          }).flat()
+        : null;
+  if (!left)
+    return fitPicture(picture, level, { x: 7, y: 8, w: 86, h: 104 }).flat();
+  return left.flatMap((line) => [
+    line,
+    line.map(([x, y]): Point => [100 - x, y]),
+  ]);
 }

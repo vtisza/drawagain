@@ -24,7 +24,8 @@
     "hearts": "Ōme yōllōtl",
     "circles": "Yayahualtin",
     "dots": "Xiquinnāmicti in puntos",
-    "pictures": "Tlahcuilolli",
+    "lines": "Tlahcuilolmeh",
+    "shapes": "Tlachiyaliztli",
     "animals": "Yolcameh",
     "nature": "Cemanahuac",
     "objects": "Tlamantli"
@@ -36,7 +37,8 @@
     "hearts": "Xipēhua ahco ipan ītēnco, xicyehualo in ōme yōllōtl.",
     "circles": "Xipēhua ahco īhtic huan xictlamīltia in ōme yayahualtin.",
     "dots": "Ica ōme momāhuān xiquinnāmicti in puntos tlen īnacastlan īcnecoc hasta tlahco.",
-    "pictures": "Xipehua ipan in puntos. Xictlahcuilo in ōme tlahco tlahcuilolli san cēppa."
+    "pictures": "Xipehua ipan in puntos. Xictlahcuilo in ōme tlahco tlahcuilolli san cēppa.",
+    "twins": "Xipehua ipan in puntos. Xictepotztoca in ōme tlahcuilolli san cēppa, cecentetl."
   },
   "level": "Ohuiyōtl",
   "levels": ["Ahmo ohui", "Tlahco", "Ohui"],

@@ -14,7 +14,8 @@
     "hearts": "Fuan simétriku",
     "circles": "Sírkulu",
     "dots": "Liga pontu sira",
-    "pictures": "Imajen",
+    "lines": "Liña",
+    "shapes": "Forma",
     "animals": "Animál",
     "nature": "Natureza",
     "objects": "Sasán"
@@ -26,7 +27,8 @@
     "hearts": "Dezeña fuan rua husi kle’an iha leten.",
     "circles": "Hahú iha leten ba laran no kompleta sírkulu rua.",
     "dots": "Liga pontu besik malu ho liman rua husi ninin ba klaran.",
-    "pictures": "Hahú husi pontu sira. Halo imajen nia balun rua hamutuk."
+    "pictures": "Hahú husi pontu sira. Halo imajen nia balun rua hamutuk.",
+    "twins": "Hahú husi pontu sira. Tuir imajen rua hamutuk, liña ida-idak."
   },
   "level": "Nivel",
   "levels": ["Fasil", "Médiu", "Difísil"],

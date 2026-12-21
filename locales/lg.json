@@ -18,7 +18,8 @@
     "hearts": "Emitima ebiri",
     "circles": "Enkulungo",
     "dots": "Gatta obutonnyeze",
-    "pictures": "Ebifaananyi",
+    "lines": "Ennyiriri",
+    "shapes": "Ebifaananyi by’enkula",
     "animals": "Ebisolo",
     "nature": "Obutonde",
     "objects": "Ebintu"
@@ -30,7 +31,8 @@
     "hearts": "Tandikira mu kawonvu waggulu ogoberere emitima gyombi.",
     "circles": "Tandikira waggulu odda munda omalirize enkulungo zombi.",
     "dots": "Gatta obutonnyeze obuliraanaganye n’emikono gyombi okuva ku njuyi okudda wakati.",
-    "pictures": "Tandikira ku butonnyeze. Kuba ebitundu byombi eby’ekifaananyi omulundi gumu."
+    "pictures": "Tandikira ku butonnyeze. Kuba ebitundu byombi eby’ekifaananyi omulundi gumu.",
+    "twins": "Tandikira ku butonnyeze. Goberera ebifaananyi byombi omulundi gumu, olukoloboze lumu lumu."
   },
   "level": "Eddaala",
   "levels": ["Kyangu", "Wakati", "Kizibu"],

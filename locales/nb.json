@@ -14,7 +14,8 @@
     "hearts": "Speilvendte hjerter",
     "circles": "Sirkler",
     "dots": "Forbind prikker",
-    "pictures": "Bilder",
+    "lines": "Linjer",
+    "shapes": "Former",
     "animals": "Dyr",
     "nature": "Natur",
     "objects": "Ting"
@@ -26,7 +27,8 @@
     "hearts": "Følg begge hjertene fra hakket øverst.",
     "circles": "Start øverst, gå innover og fullfør begge sirklene.",
     "dots": "Forbind prikkene i rekkefølge med begge hender fra kantene mot midten.",
-    "pictures": "Start ved prikkene. Tegn begge halvdelene av bildet samtidig."
+    "pictures": "Start ved prikkene. Tegn begge halvdelene av bildet samtidig.",
+    "twins": "Start ved prikkene. Følg begge bildene samtidig, én linje om gangen."
   },
   "level": "Nivå",
   "levels": ["Nybegynner", "Middels", "Avansert"],

@@ -20,7 +20,8 @@
     "hearts": "Cridheachan co-chothromach",
     "circles": "Cearcallan",
     "dots": "Ceangail na dotagan",
-    "pictures": "Dealbhan",
+    "lines": "Loidhnichean",
+    "shapes": "Cumaidhean",
     "animals": "Beathaichean",
     "nature": "Nàdar",
     "objects": "Rudan"
@@ -32,7 +33,8 @@
     "hearts": "Tòisich san eag aig a’ mhullach agus lean an dà chridhe.",
     "circles": "Tòisich aig a’ mhullach a-steach agus cuir crìoch air an dà chearcall.",
     "dots": "Ceangail na dotagan ri taobh a chèile leis an dà làimh bho na h-oirean dhan mheadhan.",
-    "pictures": "Tòisich aig na dotagan. Tarraing an dà leth den dealbh còmhla."
+    "pictures": "Tòisich aig na dotagan. Tarraing an dà leth den dealbh còmhla.",
+    "twins": "Tòisich aig na dotagan. Lean an dà dhealbh còmhla, loidhne air loidhne."
   },
   "level": "Ìre",
   "levels": ["Furasta", "Meadhanach", "Doirbh"],

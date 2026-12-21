@@ -14,7 +14,8 @@
     "hearts": "Gespiegelte Herzen",
     "circles": "Kreise",
     "dots": "Punkte verbinden",
-    "pictures": "Bilder",
+    "lines": "Linien",
+    "shapes": "Formen",
     "animals": "Tiere",
     "nature": "Natur",
     "objects": "Gegenstände"
@@ -26,7 +27,8 @@
     "hearts": "Zeichnen Sie beide Herzen von der oberen Kerbe aus nach.",
     "circles": "Beginnen Sie oben und folgen Sie beiden Kreisen zuerst nach innen.",
     "dots": "Verbinden Sie die benachbarten Punkte mit beiden Händen von außen zur Mitte.",
-    "pictures": "Beginnen Sie bei den Punkten. Zeichnen Sie beide Hälften des Bildes gleichzeitig."
+    "pictures": "Beginnen Sie bei den Punkten. Zeichnen Sie beide Hälften des Bildes gleichzeitig.",
+    "twins": "Beginnen Sie bei den Punkten. Fahren Sie beide Bilder gleichzeitig nach, eine Linie nach der anderen."
   },
   "level": "Schwierigkeit",
   "levels": ["Leicht", "Mittel", "Schwer"],

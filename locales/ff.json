@@ -14,7 +14,8 @@
     "hearts": "Ɓerɗe ɗiɗi",
     "circles": "Mbiloodi",
     "dots": "Jokku toɓɓe",
-    "pictures": "Nataale",
+    "lines": "Diidi",
+    "shapes": "Mbaadiiji",
     "animals": "Kulle",
     "nature": "Aduna",
     "objects": "Kuuje"
@@ -26,7 +27,8 @@
     "hearts": "Fuɗɗo e woɗɗere dow ndee kadi rew e ɓerɗe ɗiɗi ɗee.",
     "circles": "Fuɗɗo dow faade nder kadi timmin mbiloodi ɗiɗi ɗii.",
     "dots": "Huutoro juuɗe ɗiɗi ngam jokkude toɓɓe dennduɗe gila e seraaji haa e hakkunde.",
-    "pictures": "Fuɗɗo e toɓɓe ɗee. Natto feccere ɗiɗi natal ngal e sahaa gooto."
+    "pictures": "Fuɗɗo e toɓɓe ɗee. Natto feccere ɗiɗi natal ngal e sahaa gooto.",
+    "twins": "Fuɗɗo e toɓɓe ɗee. Rew e nataale ɗiɗi ɗee e sahaa gooto, diidol gooto e gooto."
   },
   "level": "Daraja",
   "levels": ["Hoyɗum", "Hakkunde", "Saɗtudum"],

@@ -14,7 +14,8 @@
     "hearts": "Simmetrik ürəklər",
     "circles": "Çevrələr",
     "dots": "Nöqtələri birləşdirin",
-    "pictures": "Şəkillər",
+    "lines": "Xətlər",
+    "shapes": "Fiqurlar",
     "animals": "Heyvanlar",
     "nature": "Təbiət",
     "objects": "Əşyalar"
@@ -26,7 +27,8 @@
     "hearts": "Yuxarıdakı oyuqdan başlayıb hər iki ürəyin konturunu eyni anda çəkin.",
     "circles": "Yuxarı nöqtələrdən içəriyə doğru başlayıb hər iki çevrəni tamamlayın.",
     "dots": "Hər iki əlinizlə qonşu nöqtələri kənarlardan ortaya doğru birləşdirin.",
-    "pictures": "Nöqtələrdən başlayın. Şəklin hər iki yarısını eyni anda çəkin."
+    "pictures": "Nöqtələrdən başlayın. Şəklin hər iki yarısını eyni anda çəkin.",
+    "twins": "Nöqtələrdən başlayın. Hər iki şəkli eyni anda, xətt-xətt izləyin."
   },
   "level": "Çətinlik",
   "levels": ["Başlanğıc", "Orta", "Yüksək"],

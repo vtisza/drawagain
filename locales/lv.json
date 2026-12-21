@@ -20,7 +20,8 @@
     "hearts": "Sirdis spoguļattēlā",
     "circles": "Apļi",
     "dots": "Savieno punktus",
-    "pictures": "Attēli",
+    "lines": "Līnijas",
+    "shapes": "Figūras",
     "animals": "Dzīvnieki",
     "nature": "Daba",
     "objects": "Priekšmeti"
@@ -32,7 +33,8 @@
     "hearts": "Apvelc abas sirdis no augšējā iedobuma.",
     "circles": "Sāc augšā, virzies uz iekšu un apvelc abus apļus.",
     "dots": "Savieno blakus punktus ar abām rokām no malām uz vidu.",
-    "pictures": "Sāc no punktiem. Zīmē abas attēla puses reizē."
+    "pictures": "Sāc no punktiem. Zīmē abas attēla puses reizē.",
+    "twins": "Sāc no punktiem. Velc pa abiem attēliem reizē, līniju pa līnijai."
   },
   "level": "Grūtība",
   "levels": ["Zema", "Vidēja", "Augsta"],

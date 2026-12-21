@@ -14,7 +14,8 @@
     "hearts": "Two heart shapes",
     "circles": "Circle dem",
     "dots": "Join di dots",
-    "pictures": "Picture dem",
+    "lines": "Line dem",
+    "shapes": "Shape dem",
     "animals": "Animal dem",
     "nature": "Nature",
     "objects": "Tins"
@@ -26,7 +27,8 @@
     "hearts": "Start for di small bend on top and trace di two heart shapes.",
     "circles": "Start from top, move inside and finish di two circles.",
     "dots": "Use your two hands join di dots wey near each other from side go middle.",
-    "pictures": "Start from di dots. Draw di two half of di picture together."
+    "pictures": "Start from di dots. Draw di two half of di picture together.",
+    "twins": "Start from di dots. Follow di two pictures together, one line at a time."
   },
   "level": "Level",
   "levels": ["Easy", "Middle", "Hard"],

@@ -14,7 +14,8 @@
     "hearts": "Kè simetrik",
     "circles": "Sèk",
     "dots": "Konekte pwen yo",
-    "pictures": "Desen",
+    "lines": "Liy",
+    "shapes": "Fòm",
     "animals": "Bèt",
     "nature": "Lanati",
     "objects": "Objè"
@@ -26,7 +27,8 @@
     "hearts": "Kòmanse nan ti twou anlè a epi trase kontou toude kè yo.",
     "circles": "Kòmanse anlè, ale anndan epi fin trase toude sèk yo.",
     "dots": "Konekte pwen youn bò lòt yo ak toude men soti sou kote pou rive nan mitan.",
-    "pictures": "Kòmanse nan pwen yo. Desine de mwatye desen an ansanm."
+    "pictures": "Kòmanse nan pwen yo. Desine de mwatye desen an ansanm.",
+    "twins": "Kòmanse nan pwen yo. Swiv toude desen yo ansanm, yon liy apre lòt."
   },
   "level": "Nivo",
   "levels": ["Fasil", "Mwayen", "Difisil"],

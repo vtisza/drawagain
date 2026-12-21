@@ -14,7 +14,8 @@
     "hearts": "Ọkàn méjì",
     "circles": "Àwọn àyíká",
     "dots": "So àwọn àmì pọ̀",
-    "pictures": "Àwòrán",
+    "lines": "Ìlà",
+    "shapes": "Àwòrán ìrísí",
     "animals": "Ẹranko",
     "nature": "Àdáyébá",
     "objects": "Nǹkan"
@@ -26,7 +27,8 @@
     "hearts": "Bẹ̀rẹ̀ ní kòtò òkè kí o sì tẹ̀ lé àwòrán ọkàn méjèèjì.",
     "circles": "Bẹ̀rẹ̀ lókè sí inú kí o sì parí àyíká méjèèjì.",
     "dots": "Fi ọwọ́ méjèèjì so àwọn àmì tó sún mọ́ra pọ̀ láti ẹ̀gbẹ́ sí àárín.",
-    "pictures": "Bẹ̀rẹ̀ láti àwọn àmì. Ya ìdajì méjèèjì àwòrán náà lẹ́ẹ̀kan náà."
+    "pictures": "Bẹ̀rẹ̀ láti àwọn àmì. Ya ìdajì méjèèjì àwòrán náà lẹ́ẹ̀kan náà.",
+    "twins": "Bẹ̀rẹ̀ láti àwọn àmì. Tẹ̀ lé àwòrán méjèèjì lẹ́ẹ̀kan náà, ìlà kan ní àkókò kan."
   },
   "level": "Ìpele",
   "levels": ["Rọrùn", "Àárín", "Líle"],

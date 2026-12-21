@@ -1,27 +1,55 @@
 import { families, generate, type Family } from "./geometry.ts";
-import {
-  groups,
-  pictureIds,
-  findPicture,
-  fitPicture,
-  type Group,
-} from "./pictures.ts";
+import { pictures, pictureIds, findPicture, picturePaths } from "./pictures.ts";
+import type en from "./locales/en.json";
 
-// Catalog of everything a workbook page can show. Generated patterns and
-// picture groups share one list so the form, library and PDF treat them
-// alike. To add a new kind of task, add its keys here, return its paths from
-// sheetPaths, and add a name and tip to every dictionary.
-export { families, groups };
-export type Kind = Family | Group;
-export const kinds: Kind[] = [...families, ...groups];
-export const isGroup = (kind: string): kind is Group =>
-  (groups as readonly string[]).includes(kind);
-export const isKind = (kind: string): kind is Kind =>
-  (kinds as string[]).includes(kind);
-// Dictionary key of the instruction shown on a page.
-export const tipKey = (kind: Kind) => (isGroup(kind) ? "pictures" : kind);
+// Catalog of everything a workbook page can show, in groups. Line patterns
+// and some shapes are generated in geometry.ts; the other items are drawn
+// pictures from pictures.ts. The form, library, preview and PDF all use this
+// catalog. To add a kind of task, add its items to a group here and return
+// their paths from sheetPaths.
+export const groups = [
+  "lines",
+  "shapes",
+  "animals",
+  "nature",
+  "objects",
+] as const;
+export type Group = (typeof groups)[number];
+const patternGroups: Record<Family, Group> = {
+  waves: "lines",
+  peaks: "lines",
+  spirals: "lines",
+  dots: "lines",
+  circles: "shapes",
+  hearts: "shapes",
+};
+export { families };
+export const isGroup = (id: string): id is Group =>
+  (groups as readonly string[]).includes(id);
+export const isFamily = (id: string): id is Family =>
+  (families as readonly string[]).includes(id);
 
-export type Sheet = { kind: Kind; picture?: string };
+// Items of a group available at a difficulty level, patterns first.
+export const items = (group: Group, level: number) => [
+  ...families.filter((f) => patternGroups[f] === group),
+  ...pictureIds(group, level),
+];
+
+export type Sheet = { group: Group; item: string };
+export const groupOf = (item: string): Group =>
+  isFamily(item) ? patternGroups[item] : findPicture(item).group;
+
+// Page heading and instruction. Patterns keep their own names and tips;
+// pictures use the group name and a tip for their layout.
+type Dictionary = typeof en;
+export const title = (t: Dictionary, sheet: Sheet) =>
+  isFamily(sheet.item) ? t.names[sheet.item] : t.names[sheet.group];
+export function tip(t: Dictionary, sheet: Sheet) {
+  if (isFamily(sheet.item)) return t.tips[sheet.item];
+  return (findPicture(sheet.item).layout ?? "half") === "half"
+    ? t.tips.pictures
+    : t.tips.twins;
+}
 
 function rng(seed: number) {
   let state = Math.imul(seed ^ (seed >>> 16), 0x9e3779b1) >>> 0;
@@ -49,12 +77,12 @@ export function deck<T>(pool: readonly T[], seed: number, n: number): T[] {
   return out.slice(0, n);
 }
 
-// Workbook pages: cycle through the selected kinds in order. Each picture
-// group draws its pictures from its own seeded deck of the pictures available
-// at the difficulty level, so a new seed gives a different selection and order
-// while the same seed and level reproduce the workbook.
+// Workbook pages: cycle through the selected groups in order. Each group
+// draws its items from its own seeded deck of what suits the difficulty
+// level, so a new seed gives a different selection and order while the same
+// seed and level reproduce the workbook.
 export function plan(
-  selected: Kind[],
+  selected: Group[],
   count: number,
   seed: number,
   level: number,
@@ -63,35 +91,30 @@ export function plan(
   const used = new Map<Group, number>(),
     decks = new Map<Group, string[]>();
   return Array.from({ length: count }, (_, j) => {
-    const kind = selected[j % selected.length];
-    if (!isGroup(kind)) return { kind };
-    const k = used.get(kind) ?? 0;
-    used.set(kind, k + 1);
-    if (!decks.has(kind))
+    const group = selected[j % selected.length];
+    const k = used.get(group) ?? 0;
+    used.set(group, k + 1);
+    if (!decks.has(group))
       decks.set(
-        kind,
+        group,
         deck(
-          pictureIds(kind, level),
-          seed + 7919 * (groups.indexOf(kind) + 1),
+          items(group, level),
+          seed + 7919 * (groups.indexOf(group) + 1),
           Math.ceil(count / selected.length),
         ),
       );
-    return { kind, picture: decks.get(kind)![k] };
+    return { group, item: decks.get(group)![k] };
   });
 }
 
-// Pictures of a group at a level in catalog order, for the library.
+// Items of a group at a level in catalog order, for the library.
 export const gallery = (group: Group, level: number): Sheet[] =>
-  pictureIds(group, level).map((picture) => ({ kind: group, picture }));
+  items(group, level).map((item) => ({ group, item }));
 
-// Paired left and mirrored right paths in the 100 by 120 page area. A
-// picture fills the width; its two halves are drawn at the same time.
+// Paired left and mirrored right paths in the 100 by 120 page area.
 export function sheetPaths(sheet: Sheet, level: number, seed: number) {
-  if (!isGroup(sheet.kind)) return generate(sheet.kind, level, seed);
-  return fitPicture(findPicture(sheet.picture!), level, {
-    x: 7,
-    y: 8,
-    w: 86,
-    h: 104,
-  }).flat();
+  return isFamily(sheet.item)
+    ? generate(sheet.item, level, seed)
+    : picturePaths(findPicture(sheet.item), level);
 }
+export { pictures };

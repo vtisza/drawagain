@@ -20,7 +20,8 @@
     "hearts": "Obi abụọ",
     "circles": "Okirikiri",
     "dots": "Jikọọ ntụpọ",
-    "pictures": "Ihe osise",
+    "lines": "Ahịrị",
+    "shapes": "Ọdịdị",
     "animals": "Anụmanụ",
     "nature": "Okike",
     "objects": "Ihe"
@@ -32,7 +33,8 @@
     "hearts": "Malite n’oghere dị n’elu ma soro ọdịdị obi abụọ.",
     "circles": "Malite n’elu banye n’ime ma mechaa okirikiri abụọ.",
     "dots": "Jiri aka abụọ jikọọ ntụpọ ndị dị nso site n’akụkụ ruo n’etiti.",
-    "pictures": "Malite na ntụpọ ndị ahụ. See ọkara abụọ nke ihe osise ahụ n’otu oge."
+    "pictures": "Malite na ntụpọ ndị ahụ. See ọkara abụọ nke ihe osise ahụ n’otu oge.",
+    "twins": "Malite na ntụpọ ndị ahụ. Soro ihe osise abụọ ahụ n’otu oge, otu ahịrị n’otu oge."
   },
   "level": "Ọkwa",
   "levels": ["Dị mfe", "N’etiti", "Siri ike"],

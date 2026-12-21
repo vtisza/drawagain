@@ -14,7 +14,8 @@
     "hearts": "Peegelpildis südamed",
     "circles": "Ringid",
     "dots": "Ühenda punktid",
-    "pictures": "Pildid",
+    "lines": "Jooned",
+    "shapes": "Kujundid",
     "animals": "Loomad",
     "nature": "Loodus",
     "objects": "Esemed"
@@ -26,7 +27,8 @@
     "hearts": "Joonista mõlemad südamed üle, alustades ülemisest sälgust.",
     "circles": "Alusta ülalt, liigu sissepoole ja lõpeta mõlemad ringid.",
     "dots": "Ühenda kõrvuti punktid mõlema käega servadest keskele.",
-    "pictures": "Alusta punktidest. Joonista pildi mõlemad pooled korraga."
+    "pictures": "Alusta punktidest. Joonista pildi mõlemad pooled korraga.",
+    "twins": "Alusta punktidest. Järgi mõlemat pilti korraga, joon joone haaval."
   },
   "level": "Raskusaste",
   "levels": ["Algaja", "Keskmine", "Edasijõudnu"],

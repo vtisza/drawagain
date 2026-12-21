@@ -14,7 +14,8 @@
     "hearts": "Spieëlbeeldharte",
     "circles": "Sirkels",
     "dots": "Verbind die kolletjies",
-    "pictures": "Prente",
+    "lines": "Lyne",
+    "shapes": "Vorms",
     "animals": "Diere",
     "nature": "Natuur",
     "objects": "Voorwerpe"
@@ -26,7 +27,8 @@
     "hearts": "Trek albei harte vanaf die keep bo na.",
     "circles": "Begin bo, beweeg na binne en voltooi albei sirkels.",
     "dots": "Verbind die opeenvolgende kolletjies met albei hande van die kante na die middel.",
-    "pictures": "Begin by die kolletjies. Teken albei helftes van die prent gelyk."
+    "pictures": "Begin by die kolletjies. Teken albei helftes van die prent gelyk.",
+    "twins": "Begin by die kolletjies. Volg albei prente gelyk, een lyn op ’n slag."
   },
   "level": "Moeilikheidsgraad",
   "levels": ["Beginner", "Gemiddeld", "Gevorderd"],

@@ -14,7 +14,8 @@
     "hearts": "Lustrzane serca",
     "circles": "Okręgi",
     "dots": "Połącz kropki",
-    "pictures": "Obrazki",
+    "lines": "Linie",
+    "shapes": "Kształty",
     "animals": "Zwierzęta",
     "nature": "Przyroda",
     "objects": "Przedmioty"
@@ -26,7 +27,8 @@
     "hearts": "Obrysuj oba serca od górnego wgłębienia.",
     "circles": "Zacznij u góry, rusz do wewnątrz i obrysuj oba okręgi.",
     "dots": "Połącz kolejne kropki obiema rękami od brzegów do środka.",
-    "pictures": "Zacznij od kropek. Rysuj obie połowy obrazka jednocześnie."
+    "pictures": "Zacznij od kropek. Rysuj obie połowy obrazka jednocześnie.",
+    "twins": "Zacznij od kropek. Obrysuj oba obrazki jednocześnie, linia po linii."
   },
   "level": "Poziom",
   "levels": ["Łatwy", "Średni", "Zaawansowany"],

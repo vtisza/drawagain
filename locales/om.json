@@ -24,7 +24,8 @@
     "hearts": "Onnee lama",
     "circles": "Geengoo",
     "dots": "Tuqaalee walitti hidhi",
-    "pictures": "Suuraalee",
+    "lines": "Sararoota",
+    "shapes": "Bocawwan",
     "animals": "Bineensota",
     "nature": "Uumama",
     "objects": "Meeshaalee"
@@ -36,7 +37,8 @@
     "hearts": "Onnee lamaan boolla gubbaa irraa jalqabii hordofi.",
     "circles": "Gubbaa irraa gara keessaatti jalqabii geengoo lamaan xumuri.",
     "dots": "Harka lamaan tuqaalee walitti aanan qarqara irraa gara gidduutti walitti hidhi.",
-    "pictures": "Tuqaalee irraa jalqabi. Walakkaa suuraa lamaan yeroo tokkotti kaasi."
+    "pictures": "Tuqaalee irraa jalqabi. Walakkaa suuraa lamaan yeroo tokkotti kaasi.",
+    "twins": "Tuqaalee irraa jalqabi. Suuraalee lamaan yeroo tokkotti, sarara tokko tokkoon hordofi."
   },
   "level": "Sadarkaa",
   "levels": ["Salphaa", "Giddugaleessa", "Ulfaataa"],

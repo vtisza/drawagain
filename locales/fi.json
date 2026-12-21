@@ -14,7 +14,8 @@
     "hearts": "Sydämet peilikuvina",
     "circles": "Ympyrät",
     "dots": "Yhdistä pisteet",
-    "pictures": "Kuvat",
+    "lines": "Viivat",
+    "shapes": "Muodot",
     "animals": "Eläimet",
     "nature": "Luonto",
     "objects": "Esineet"
@@ -26,7 +27,8 @@
     "hearts": "Piirrä molemmat sydämet yläreunan lovesta alkaen.",
     "circles": "Aloita ylhäältä, liiku sisäänpäin ja kierrä molemmat ympyrät.",
     "dots": "Yhdistä peräkkäiset pisteet molemmin käsin reunoilta keskelle.",
-    "pictures": "Aloita pisteistä. Piirrä kuvan molemmat puolikkaat yhtä aikaa."
+    "pictures": "Aloita pisteistä. Piirrä kuvan molemmat puolikkaat yhtä aikaa.",
+    "twins": "Aloita pisteistä. Seuraa molempia kuvia yhtä aikaa, viiva kerrallaan."
   },
   "level": "Vaikeustaso",
   "levels": ["Helppo", "Keskitaso", "Vaativa"],

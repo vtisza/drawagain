@@ -14,7 +14,8 @@
     "hearts": "Zrkadlové srdcia",
     "circles": "Kružnice",
     "dots": "Spojte body",
-    "pictures": "Obrázky",
+    "lines": "Čiary",
+    "shapes": "Tvary",
     "animals": "Zvieratá",
     "nature": "Príroda",
     "objects": "Predmety"
@@ -26,7 +27,8 @@
     "hearts": "Obtiahnite obe srdcia od horného zárezu.",
     "circles": "Začnite hore smerom dovnútra a obkreslite obe kružnice.",
     "dots": "Spojte susedné body oboma rukami od okrajov do stredu.",
-    "pictures": "Začnite pri bodoch. Kreslite obe polovice obrázka súčasne."
+    "pictures": "Začnite pri bodoch. Kreslite obe polovice obrázka súčasne.",
+    "twins": "Začnite pri bodoch. Obťahujte oba obrázky súčasne, čiaru po čiare."
   },
   "level": "Náročnosť",
   "levels": ["Ľahká", "Stredná", "Pokročilá"],

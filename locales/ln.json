@@ -14,7 +14,8 @@
     "hearts": "Mitema mibale",
     "circles": "Bazingazinga",
     "dots": "Kangisá bapwɛ",
-    "pictures": "Bilili",
+    "lines": "Milɔngɔ",
+    "shapes": "Maponami",
     "animals": "Banyama",
     "nature": "Bozalisi",
     "objects": "Biloko"
@@ -26,7 +27,8 @@
     "hearts": "Bandá na libulu ya likoló mpe landá mitema mibale.",
     "circles": "Bandá likoló kende na kati mpe silisá bazingazinga mibale.",
     "dots": "Kangisá bapwɛ oyo elandani na mabɔkɔ mibale longwa na mipanzi tii na katikati.",
-    "pictures": "Bandá na bapwɛ. Benda ndambo mibale ya elili mbala moko."
+    "pictures": "Bandá na bapwɛ. Benda ndambo mibale ya elili mbala moko.",
+    "twins": "Bandá na bapwɛ. Landá bilili mibale mbala moko, molɔngɔ moko moko."
   },
   "level": "Nivo",
   "levels": ["Pɛtɛɛ", "Katikati", "Makasi"],

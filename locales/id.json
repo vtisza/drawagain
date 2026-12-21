@@ -14,7 +14,8 @@
     "hearts": "Hati simetris",
     "circles": "Lingkaran",
     "dots": "Hubungkan titik",
-    "pictures": "Gambar",
+    "lines": "Garis",
+    "shapes": "Bentuk",
     "animals": "Hewan",
     "nature": "Alam",
     "objects": "Benda"
@@ -26,7 +27,8 @@
     "hearts": "Telusuri kedua hati dari lekukan atas.",
     "circles": "Mulai dari atas ke arah dalam dan selesaikan kedua lingkaran.",
     "dots": "Hubungkan titik berurutan dengan kedua tangan dari tepi ke tengah.",
-    "pictures": "Mulai dari titik. Gambar kedua belahan gambar secara bersamaan."
+    "pictures": "Mulai dari titik. Gambar kedua belahan gambar secara bersamaan.",
+    "twins": "Mulai dari titik. Ikuti kedua gambar bersamaan, satu garis demi satu garis."
   },
   "level": "Kesulitan",
   "levels": ["Pemula", "Menengah", "Mahir"],

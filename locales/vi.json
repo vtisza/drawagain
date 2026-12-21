@@ -14,7 +14,8 @@
     "hearts": "Trái tim đối xứng",
     "circles": "Đường tròn",
     "dots": "Nối các điểm",
-    "pictures": "Hình vẽ",
+    "lines": "Đường nét",
+    "shapes": "Hình khối",
     "animals": "Động vật",
     "nature": "Thiên nhiên",
     "objects": "Đồ vật"
@@ -26,7 +27,8 @@
     "hearts": "Tô theo hai trái tim từ chỗ lõm phía trên.",
     "circles": "Bắt đầu từ trên, đi hướng vào trong rồi hoàn thành cả hai đường tròn.",
     "dots": "Dùng hai tay nối các điểm liền kề từ hai bên vào giữa.",
-    "pictures": "Bắt đầu từ các điểm. Vẽ hai nửa của hình cùng lúc."
+    "pictures": "Bắt đầu từ các điểm. Vẽ hai nửa của hình cùng lúc.",
+    "twins": "Bắt đầu từ các điểm. Tô theo hai hình cùng lúc, từng nét một."
   },
   "level": "Độ khó",
   "levels": ["Cơ bản", "Trung bình", "Nâng cao"],

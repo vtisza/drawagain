@@ -14,7 +14,8 @@
     "hearts": "Mwoyo miviri",
     "circles": "Madenderedzwa",
     "dots": "Batanidza madonhwe",
-    "pictures": "Mifananidzo",
+    "lines": "Mitsetse",
+    "shapes": "Maumbirwo",
     "animals": "Mhuka",
     "nature": "Zvisikwa",
     "objects": "Zvinhu"
@@ -26,7 +27,8 @@
     "hearts": "Tanga pakadzika nechepamusoro utevere mwoyo miviri.",
     "circles": "Tanga kumusoro uchienda mukati wopedzisa madenderedzwa ose ari maviri.",
     "dots": "Batanidza madonhwe ari pedyo nemaoko ose kubva kumativi kusvika pakati.",
-    "pictures": "Tangira pamadonhwe. Dhirowa hafu mbiri dzemufananidzo pamwe chete."
+    "pictures": "Tangira pamadonhwe. Dhirowa hafu mbiri dzemufananidzo pamwe chete.",
+    "twins": "Tangira pamadonhwe. Tevera mifananidzo miviri pamwe chete, mutsetse mumwe panguva."
   },
   "level": "Danho",
   "levels": ["Nyore", "Pakati", "Zvakaoma"],

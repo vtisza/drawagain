@@ -18,7 +18,8 @@
     "hearts": "Imitima ibiri",
     "circles": "Inziga",
     "dots": "Huza utudomo",
-    "pictures": "Amashusho",
+    "lines": "Imirongo",
+    "shapes": "Ishusho",
     "animals": "Ibikoko",
     "nature": "Ivyaremwe",
     "objects": "Ibintu"
@@ -30,7 +31,8 @@
     "hearts": "Hera ku kinogo co hejuru ukurikire imitima yompi.",
     "circles": "Hera hejuru werekeza imbere uheze inziga zompi.",
     "dots": "Huza utudomo twegeranye n’amaboko yompi uva ku mpande uja hagati.",
-    "pictures": "Tangurira ku tudomo. Shushanya ibice bibiri vy’ishusho icarimwe."
+    "pictures": "Tangurira ku tudomo. Shushanya ibice bibiri vy’ishusho icarimwe.",
+    "twins": "Tangurira ku tudomo. Kurikira amashusho yompi icarimwe, umurongo umwe umwe."
   },
   "level": "Urugero",
   "levels": ["Vyoroshe", "Hagati", "Bigoye"],

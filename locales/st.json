@@ -14,7 +14,8 @@
     "hearts": "Lipelo tse peli",
     "circles": "Masakana",
     "dots": "Kopanya matheba",
-    "pictures": "Litšoantšo",
+    "lines": "Mela",
+    "shapes": "Libopeho",
     "animals": "Liphoofolo",
     "nature": "Tlhaho",
     "objects": "Lintho"
@@ -26,7 +27,8 @@
     "hearts": "Qala sekoting se ka holimo ’me u latele lipelo ka bobeli.",
     "circles": "Qala holimo u lebe ka hare ’me u qete masakana ka bobeli.",
     "dots": "Kopanya matheba a bapileng ka matsoho ka bobeli ho tloha mathōkong ho ea bohareng.",
-    "pictures": "Qala ho matheba. Taka halofo tse peli tsa setšoantšo ka nako e le ’ngoe."
+    "pictures": "Qala ho matheba. Taka halofo tse peli tsa setšoantšo ka nako e le ’ngoe.",
+    "twins": "Qala ho matheba. Latela litšoantšo ka bobeli ka nako e le ’ngoe, mola o le mong ka nako."
   },
   "level": "Boemo",
   "levels": ["Bonolo", "Bohareng", "Thata"],

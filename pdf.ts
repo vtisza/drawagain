@@ -1,6 +1,6 @@
 import { shapedText, type Script } from "./shaped.ts";
 import { jsPDF } from "jspdf";
-import { sheetPaths, tipKey, type Sheet } from "./exercises.ts";
+import { sheetPaths, title, tip, type Sheet } from "./exercises.ts";
 import type en from "./locales/en.json";
 export function workbook(
   t: typeof en,
@@ -53,11 +53,11 @@ export function workbook(
     footer();
   }
   pages.forEach((sheet, i) => {
-    const kind = sheet.kind;
+    const kind = sheet.item;
     if (i || !single) pdf.addPage();
-    const start = block(t.names[kind], 22, 23);
+    const start = block(title(t, sheet), 22, 23);
     const end = block(
-      t.tips[tipKey(kind)],
+      tip(t, sheet),
       draw ? start : Math.max(35, start - 4),
       large ? 19 : 15,
     );

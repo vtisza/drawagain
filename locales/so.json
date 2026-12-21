@@ -14,7 +14,8 @@
     "hearts": "Laba qalbi",
     "circles": "Goobo",
     "dots": "Isku xir dhibcaha",
-    "pictures": "Sawirro",
+    "lines": "Xariiqyo",
+    "shapes": "Qaabab",
     "animals": "Xayawaan",
     "nature": "Dabiici",
     "objects": "Alaab"
@@ -26,7 +27,8 @@
     "hearts": "Raac labada qalbi adigoo ka bilaabaya godka sare.",
     "circles": "Ka bilow korka oo gudaha u dhaqaaq, kadibna dhammaystir labada goobood.",
     "dots": "Labada gacmood ku xir dhibcaha isku xiga geesaha ilaa bartamaha.",
-    "pictures": "Ka bilow dhibcaha. Isku mar sawir labada bar ee sawirka."
+    "pictures": "Ka bilow dhibcaha. Isku mar sawir labada bar ee sawirka.",
+    "twins": "Ka bilow dhibcaha. Labada sawir isku mar raac, xariiq xariiq."
   },
   "level": "Heer",
   "levels": ["Fudud", "Dhexdhexaad", "Adag"],

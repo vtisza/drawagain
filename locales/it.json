@@ -14,7 +14,8 @@
     "hearts": "Cuori speculari",
     "circles": "Cerchi",
     "dots": "Unisci i punti",
-    "pictures": "Disegni",
+    "lines": "Linee",
+    "shapes": "Forme",
     "animals": "Animali",
     "nature": "Natura",
     "objects": "Oggetti"
@@ -26,7 +27,8 @@
     "hearts": "Ripassa i due cuori partendo dall’incavo superiore.",
     "circles": "Parti dai punti in alto, vai verso l’interno e completa entrambi i cerchi.",
     "dots": "Unisci i punti vicini con entrambe le mani dai lati verso il centro.",
-    "pictures": "Inizia dai punti. Disegna insieme le due metà del disegno."
+    "pictures": "Inizia dai punti. Disegna insieme le due metà del disegno.",
+    "twins": "Inizia dai punti. Ripassa insieme i due disegni, una linea alla volta."
   },
   "level": "Difficoltà",
   "levels": ["Base", "Intermedio", "Avanzato"],

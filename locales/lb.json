@@ -14,7 +14,8 @@
     "hearts": "Gespigelt Häerzer",
     "circles": "Kreesser",
     "dots": "Punkte verbannen",
-    "pictures": "Biller",
+    "lines": "Linnen",
+    "shapes": "Formen",
     "animals": "Déieren",
     "nature": "Natur",
     "objects": "Géigestänn"
@@ -26,7 +27,8 @@
     "hearts": "Fänk uewen an der Kerb un an zeechen déi zwee Häerzer no.",
     "circles": "Fänk uewen no bannen un a maach béid Kreesser fäerdeg.",
     "dots": "Verbann d’Nopeschpunkte mat béiden Hänn vum Rand an d’Mëtt.",
-    "pictures": "Fänkt bei de Punkten un. Zeechent béid Hällefte vum Bild gläichzäiteg."
+    "pictures": "Fänkt bei de Punkten un. Zeechent béid Hällefte vum Bild gläichzäiteg.",
+    "twins": "Fänkt bei de Punkten un. Fuert béid Biller gläichzäiteg no, eng Linn no där anerer."
   },
   "level": "Schwieregkeet",
   "levels": ["Einfach", "Mëttel", "Schwéier"],

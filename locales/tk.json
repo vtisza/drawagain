@@ -20,7 +20,8 @@
     "hearts": "Iki ýürek",
     "circles": "Töwerekler",
     "dots": "Nokatlary birleşdiriň",
-    "pictures": "Suratlar",
+    "lines": "Çyzyklar",
+    "shapes": "Şekiller",
     "animals": "Haýwanlar",
     "nature": "Tebigat",
     "objects": "Zatlar"
@@ -32,7 +33,8 @@
     "hearts": "Ýokarky oýukdan başlap iki ýüregiň daşyny çyzyň.",
     "circles": "Ýokardan içe başlap iki töweregi tamamlaň.",
     "dots": "Iki eliňiz bilen goňşy nokatlary gyradan orta birleşdiriň.",
-    "pictures": "Nokatlardan başlaň. Suratyň iki ýarysyny bir wagtda çekiň."
+    "pictures": "Nokatlardan başlaň. Suratyň iki ýarysyny bir wagtda çekiň.",
+    "twins": "Nokatlardan başlaň. Iki suraty bir wagtda, çyzyk-çyzyk çekiň."
   },
   "level": "Dereje",
   "levels": ["Aňsat", "Orta", "Kyn"],

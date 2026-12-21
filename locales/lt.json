@@ -14,7 +14,8 @@
     "hearts": "Veidrodinės širdys",
     "circles": "Apskritimai",
     "dots": "Sujunkite taškus",
-    "pictures": "Paveikslėliai",
+    "lines": "Linijos",
+    "shapes": "Figūros",
     "animals": "Gyvūnai",
     "nature": "Gamta",
     "objects": "Daiktai"
@@ -26,7 +27,8 @@
     "hearts": "Apveskite abi širdis nuo viršutinės įdubos.",
     "circles": "Pradėkite viršuje, judėkite į vidų ir apveskite abu apskritimus.",
     "dots": "Abiem rankomis junkite gretimus taškus nuo kraštų link vidurio.",
-    "pictures": "Pradėkite nuo taškų. Pieškite abi paveikslėlio puses kartu."
+    "pictures": "Pradėkite nuo taškų. Pieškite abi paveikslėlio puses kartu.",
+    "twins": "Pradėkite nuo taškų. Apveskite abu paveikslėlius kartu, liniją po linijos."
   },
   "level": "Sunkumas",
   "levels": ["Lengvas", "Vidutinis", "Sudėtingas"],

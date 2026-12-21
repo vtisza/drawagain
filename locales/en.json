@@ -20,7 +20,8 @@
     "hearts": "Mirrored hearts",
     "circles": "Circles",
     "dots": "Connect the dots",
-    "pictures": "Pictures",
+    "lines": "Lines",
+    "shapes": "Shapes",
     "animals": "Animals",
     "nature": "Nature",
     "objects": "Objects"
@@ -32,7 +33,8 @@
     "hearts": "Start at the top notch. Trace both hearts together and return to the dots.",
     "circles": "Start at the top dots. Move both hands toward the middle, then around each circle.",
     "dots": "Start at the outer dots. Join neighboring dots toward the middle with both hands.",
-    "pictures": "Start at the dots. Draw both halves of the picture at the same time."
+    "pictures": "Start at the dots. Draw both halves of the picture at the same time.",
+    "twins": "Start at the dots. Trace both pictures at the same time, one line at a time."
   },
   "level": "Difficulty",
   "levels": ["Beginner", "Intermediate", "Advanced"],

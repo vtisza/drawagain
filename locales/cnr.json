@@ -14,7 +14,8 @@
     "hearts": "Simetrična srca",
     "circles": "Kružnice",
     "dots": "Spoji tačke",
-    "pictures": "Slike",
+    "lines": "Linije",
+    "shapes": "Oblici",
     "animals": "Životinje",
     "nature": "Priroda",
     "objects": "Predmeti"
@@ -26,7 +27,8 @@
     "hearts": "Ocrtaj oba srca od gornjeg udubljenja.",
     "circles": "Kreni odozgo ka unutra i dovrši obje kružnice.",
     "dots": "Spoji susjedne tačke objema rukama od ivica ka sredini.",
-    "pictures": "Počni od tačaka. Crtaj obje polovine slike istovremeno."
+    "pictures": "Počni od tačaka. Crtaj obje polovine slike istovremeno.",
+    "twins": "Počni od tačaka. Prati obje slike istovremeno, liniju po liniju."
   },
   "level": "Težina",
   "levels": ["Početna", "Srednja", "Napredna"],

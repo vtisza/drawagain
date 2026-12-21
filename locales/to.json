@@ -24,7 +24,8 @@
     "hearts": "Ongo foʻi mafu",
     "circles": "Ngaahi siakale",
     "dots": "Fakahoko ʻa e ngaahi toti",
-    "pictures": "Ngaahi tā",
+    "lines": "Ngaahi laine",
+    "shapes": "Ngaahi fōtunga",
     "animals": "Ngaahi monumanu",
     "nature": "Natula",
     "objects": "Ngaahi meʻa"
@@ -36,7 +37,8 @@
     "hearts": "Muimui ʻi he ongo foʻi mafu mei he kiʻi luo ʻi ʻolunga.",
     "circles": "Kamata mei ʻolunga ki loto pea fakaʻosi ʻa e ongo siakale.",
     "dots": "Fakahoko ʻa e ngaahi toti vāofi mei he tafaʻaki ki loto ʻaki ʻa e nima fakatouʻosi.",
-    "pictures": "Kamata ʻi he ngaahi toti. Tā fakataha ʻa e ongo konga ʻe ua ʻo e tā."
+    "pictures": "Kamata ʻi he ngaahi toti. Tā fakataha ʻa e ongo konga ʻe ua ʻo e tā.",
+    "twins": "Kamata ʻi he ngaahi toti. Muimui fakataha ʻi he ongo tā, laine ʻe taha ʻi he taimi."
   },
   "level": "Tuʻunga",
   "levels": ["Faingofua", "Lotoloto", "Faingataʻa"],

@@ -14,7 +14,8 @@
     "hearts": "Spegelvända hjärtan",
     "circles": "Cirklar",
     "dots": "Förbind punkter",
-    "pictures": "Bilder",
+    "lines": "Linjer",
+    "shapes": "Former",
     "animals": "Djur",
     "nature": "Natur",
     "objects": "Föremål"
@@ -26,7 +27,8 @@
     "hearts": "Följ båda hjärtana från skåran upptill.",
     "circles": "Börja upptill, gå inåt och följ båda cirklarna runt.",
     "dots": "Förbind punkterna i tur och ordning med båda händerna utifrån mot mitten.",
-    "pictures": "Börja vid punkterna. Rita bildens båda halvor samtidigt."
+    "pictures": "Börja vid punkterna. Rita bildens båda halvor samtidigt.",
+    "twins": "Börja vid punkterna. Följ båda bilderna samtidigt, en linje i taget."
   },
   "level": "Nivå",
   "levels": ["Nybörjare", "Medel", "Avancerad"],

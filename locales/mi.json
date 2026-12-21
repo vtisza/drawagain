@@ -14,7 +14,8 @@
     "hearts": "Ngā manawa whakaata",
     "circles": "Ngā porowhita",
     "dots": "Honoa ngā ira",
-    "pictures": "Ngā pikitia",
+    "lines": "Ngā rārangi",
+    "shapes": "Ngā āhua",
     "animals": "Ngā kararehe",
     "nature": "Te taiao",
     "objects": "Ngā mea"
@@ -26,7 +27,8 @@
     "hearts": "Whāia ngā manawa e rua mai i te nuku o runga.",
     "circles": "Tīmata i runga, neke whakaroto, whakaotia ngā porowhita e rua.",
     "dots": "Honoa ngā ira pātata ki ngā ringa e rua mai i ngā tapa ki waenganui.",
-    "pictures": "Tīmata i ngā ira. Tuhia ngātahitia ngā haurua e rua o te pikitia."
+    "pictures": "Tīmata i ngā ira. Tuhia ngātahitia ngā haurua e rua o te pikitia.",
+    "twins": "Tīmata i ngā ira. Whāia ngātahitia ngā pikitia e rua, kotahi te rārangi i te wā kotahi."
   },
   "level": "Taumata",
   "levels": ["Māmā", "Waenga", "Uaua"],

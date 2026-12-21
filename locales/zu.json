@@ -14,7 +14,8 @@
     "hearts": "Izinhliziyo ezimbili",
     "circles": "Izindilinga",
     "dots": "Xhumanisa amachashazi",
-    "pictures": "Izithombe",
+    "lines": "Imigqa",
+    "shapes": "Izimo",
     "animals": "Izilwane",
     "nature": "Imvelo",
     "objects": "Izinto"
@@ -26,7 +27,8 @@
     "hearts": "Qala esikhaleni esiphezulu ulandele izinhliziyo zombili.",
     "circles": "Qala phezulu uye ngaphakathi bese uqedela izindilinga zombili.",
     "dots": "Xhumanisa amachashazi alandelanayo ngezandla zombili usuka emaphethelweni uya phakathi.",
-    "pictures": "Qala emachashazini. Dweba izingxenye zombili zesithombe kanyekanye."
+    "pictures": "Qala emachashazini. Dweba izingxenye zombili zesithombe kanyekanye.",
+    "twins": "Qala emachashazini. Landela izithombe zombili kanyekanye, umugqa owodwa ngesikhathi."
   },
   "level": "Izinga",
   "levels": ["Kulula", "Kuphakathi", "Kunzima"],

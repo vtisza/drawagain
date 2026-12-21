@@ -18,7 +18,8 @@
     "hearts": "Iintliziyo ezimbini",
     "circles": "Izangqa",
     "dots": "Dibanisa amachaphaza",
-    "pictures": "Imifanekiso",
+    "lines": "Imigca",
+    "shapes": "Iimilo",
     "animals": "Izilwanyana",
     "nature": "Indalo",
     "objects": "Izinto"
@@ -30,7 +31,8 @@
     "hearts": "Qala kwisifotho esiphezulu ulandele iintliziyo zombini.",
     "circles": "Qala phezulu uye ngaphakathi uze ugqibezele izangqa zozibini.",
     "dots": "Dibanisa amachaphaza alandelelanayo ngezandla zozibini ukusuka emacaleni ukuya embindini.",
-    "pictures": "Qala kumachaphaza. Zoba iziqingatha zombini zomfanekiso ngaxeshanye."
+    "pictures": "Qala kumachaphaza. Zoba iziqingatha zombini zomfanekiso ngaxeshanye.",
+    "twins": "Qala kumachaphaza. Landela imifanekiso yomibini ngaxeshanye, umgca omnye ngexesha."
   },
   "level": "Inqanaba",
   "levels": ["Lula", "Phakathi", "Nzima"],

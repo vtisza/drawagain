@@ -20,7 +20,8 @@
     "hearts": "Tükrözött szívek",
     "circles": "Körök",
     "dots": "Pontösszekötő",
-    "pictures": "Képek",
+    "lines": "Vonalak",
+    "shapes": "Formák",
     "animals": "Állatok",
     "nature": "Természet",
     "objects": "Tárgyak"
@@ -32,7 +33,8 @@
     "hearts": "Kezdd a felső mélyedésnél. Egyszerre rajzold körbe a két szívet a kiindulópontig.",
     "circles": "Kezdd a felső pontoknál. Először befelé indulj, majd rajzold körbe mindkét kört.",
     "dots": "Indulj a szélső pontoktól. Mindkét kézzel kösd össze a szomszédos pontokat középre haladva.",
-    "pictures": "Indulj a pontoktól. Rajzold egyszerre a kép két felét."
+    "pictures": "Indulj a pontoktól. Rajzold egyszerre a kép két felét.",
+    "twins": "Indulj a pontoktól. Rajzold át egyszerre a két képet, vonalról vonalra."
   },
   "level": "Nehézség",
   "levels": ["Kezdő", "Középhaladó", "Haladó"],

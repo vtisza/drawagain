@@ -14,7 +14,8 @@
     "hearts": "Ati simetris",
     "circles": "Bunderan",
     "dots": "Sambung titik",
-    "pictures": "Gambar",
+    "lines": "Garis",
+    "shapes": "Wangun",
     "animals": "Kewan",
     "nature": "Alam",
     "objects": "Barang"
@@ -26,7 +27,8 @@
     "hearts": "Tlusurana gambar ati loro saka cekungan ndhuwur.",
     "circles": "Wiwitana saka ndhuwur mlebu banjur rampungna bunderan loro.",
     "dots": "Sambungna titik jejer nganggo tangan loro saka pinggir menyang tengah.",
-    "pictures": "Wiwiti saka titik. Gambar loro separone gambar bebarengan."
+    "pictures": "Wiwiti saka titik. Gambar loro separone gambar bebarengan.",
+    "twins": "Wiwiti saka titik. Tlusurana gambar loro bebarengan, siji-siji garis."
   },
   "level": "Tingkat",
   "levels": ["Gampang", "Sedheng", "Angel"],

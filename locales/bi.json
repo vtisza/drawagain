@@ -14,7 +14,8 @@
     "hearts": "Tufala hat",
     "circles": "Ol sekol",
     "dots": "Joenem ol poen",
-    "pictures": "Ol pikja",
+    "lines": "Ol laen",
+    "shapes": "Ol sep",
     "animals": "Ol anamol",
     "nature": "Natja",
     "objects": "Ol samting"
@@ -26,7 +27,8 @@
     "hearts": "Folem tufala hat stat long hol antap.",
     "circles": "Stat antap i kam insaed mo finisim tufala sekol.",
     "dots": "Joenem ol poen we oli stap klosap wetem tufala han long saed i kam long medel.",
-    "pictures": "Stat long ol poen. Droem tufala haf blong pikja wantaem."
+    "pictures": "Stat long ol poen. Droem tufala haf blong pikja wantaem.",
+    "twins": "Stat long ol poen. Folem tufala pikja wantaem, wan laen afta narawan."
   },
   "level": "Level",
   "levels": ["Isi", "Medel", "Had"],

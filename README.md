@@ -24,15 +24,19 @@ Put the contents of this folder at the root of a public GitHub repository. Selec
 
 ## Contributing
 
-Fork the repository, use a topic branch and submit a pull request with your test results. Read [the design decision](ARCHITECTURE.md). Add exercise keys and generators in geometry.ts, card illustrations in main.tsx, names and short tips in each dictionary, and coverage in test.ts.
+Fork the repository, use a topic branch and submit a pull request with your test results. Read [the design decision](ARCHITECTURE.md). Exercises are grouped in `exercises.ts`: Lines, Shapes, Animals, Nature and Objects. Add a generated pattern in geometry.ts, assign it to a group in `exercises.ts`, add its name and short tip to each dictionary, and add coverage in test.ts. Group cards in the library are drawn from the exercises themselves.
 
-### Pictures
+### Pictures and shapes
 
-Picture exercises (animals, nature, objects) are simple symmetric outlines in `pictures.ts`. Each one stores only its left half. The right half is its mirror image, so both hands draw one large picture together and meet in the middle. Keep every point at x ≤ 47 so a small gap remains for both pencils. Start outline strokes at the top, next to the centre line.
+Drawn exercises live in `pictures.ts` and use one of three layouts:
 
-Difficulty is set per picture. `from` is the easiest level that shows it, and `more` adds large details at intermediate and advanced. Beginner pictures have one smooth outline stroke with at most two sharp corners. Intermediate entries allow at most four corners. Pictures that cannot be drawn simply enough only appear at harder levels. The tests check these rules, the centre gap and minimum stroke size, so details stay large enough to trace. Adding a picture needs no translation, because pages show the group name and a shared tip. In a workbook, each group shuffles the pictures for the chosen level with the seed and shows every picture once before repeating. In the library, a group page lets you browse the pictures for the chosen level and print one.
+- **Half** (default): one large symmetric picture. Both hands draw mirrored halves at the same time and meet in the middle. Only the left half is stored. Keep every point at x ≤ 47 so a gap remains for both pencils, and start outline strokes at the top, next to the centre line.
+- **Twin**: a whole picture on the left and its mirror image on the right, for subjects that are not symmetric, such as a fish or a cup. Copies are smaller than halves, so twins start at intermediate.
+- **Rows**: a simple shape repeated in rows on both sides, like the circle pattern. There are 2 rows at beginner, 3 at intermediate and 4 at advanced. Shapes follow the order children usually learn to copy them: cross, then square and triangle, then diamond.
 
-New kinds of task go in `exercises.ts`. Add a key to `kinds`, return the page paths from `sheetPaths`, and add a name and tip to every dictionary. Keep drawings inside the 100 by 120 coordinate area. Reproduce a workbook with the same seed, ordered categories, difficulty and page count. The generator cycles through categories, starting with the first selected. Check both paper formats with enlarged text.
+Difficulty is set per item. `from` is the easiest level that shows it, and `more` adds large details at intermediate and advanced. Beginner pictures have one smooth outline stroke with at most two sharp corners. Intermediate entries allow at most four. Items without a good simple version only appear at harder levels. The tests check these rules, the centre gap and minimum stroke size. Adding a picture needs no translation, because pages show the group name and a shared tip for the layout. In a workbook, each selected group shuffles its items for the chosen level with the seed and shows every item once before repeating. In the library, a group page lets you browse the items for the chosen level and print one.
+
+New kinds of task go in `exercises.ts`. Add their items to a group, return the page paths from `sheetPaths`, and add any new names and tips to every dictionary. Keep drawings inside the 100 by 120 coordinate area. Reproduce a workbook with the same seed, ordered categories, difficulty and page count. The generator cycles through categories, starting with the first selected. Check both paper formats with enlarged text.
 
 Copy `locales/en.json` to a new file in the same folder using a BCP 47 language tag, such as `locales/cy.json`. Translate all values, preserving keys and array order. Vite discovers these files automatically. Check that the local fonts support the script, verify PDF layout and test keyboard navigation. New writing systems may require additional fonts or text shaping.
 
