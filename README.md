@@ -6,13 +6,13 @@ Only the selected translation is fetched at startup. The browser keeps loaded di
 
 ## Local development
 
-Use Node.js 24 and npm. Run `npm ci`, then `npm run dev` and open the local address it prints. Run `npm test` for generator and PDF checks. Run `npm run build` for type checking and static output in dist. Use `npx vite preview` to serve the build over HTTP.
+Use Node.js 24 and npm. Run `npm ci`, then `npm run dev` and open the local address it prints. Run `npm test` for generator, difficulty rule, translation and PDF checks. Run `npm run build` for type checking and static output in dist. Use `npx vite preview` to serve the build over HTTP.
 
-Optional browser smoke test on Linux with Chromium installed at /usr/bin/chromium and Vite running on localhost port 5173: run `node check.mjs`. It writes a screenshot and sample PDFs to the system temporary directory.
+Optional browser smoke test with Chromium at /usr/bin/chromium (or set `CHROMIUM` to its path, as for the checks below) and Vite running on localhost port 5173: run `node check.mjs`. It writes a screenshot and sample PDFs to the system temporary directory.
 
 ## Regional language checks
 
-Start the production build with `npx vite preview --host 127.0.0.1 --port 4176` after building, then run `node regional-check.mjs` with Chromium installed. This checks localized mobile downloads for the 37 latest additions and the existing regional test set. Sample PDFs are saved under the system temporary directory. With the same preview running, use `node translation-check.mjs` to verify initial requests, caching, fallback, retry and PDF export with the HTTP cache disabled.
+Start the production build with `npx vite preview --host 127.0.0.1 --port 4176` after building, then run `node regional-check.mjs` with Chromium installed (set `CHROMIUM` if it is not at /usr/bin/chromium). This checks localized mobile downloads for the 37 latest additions and the existing regional test set. Sample PDFs are saved under the system temporary directory. With the same preview running, use `node translation-check.mjs` to verify initial requests, caching, fallback, retry and PDF export with the HTTP cache disabled.
 
 Arabic, Persian, Dari, Hebrew, Sorani Kurdish, Pashto, Urdu, Sindhi and Uyghur use right-to-left navigation while the exercise paths keep their original orientation. For the languages mapped in `scripts.ts`, the browser shapes text with bundled Noto fonts and prints the localized blocks as high-resolution images. These blocks cannot be selected as PDF text. The same instructions are available as accessible HTML on the website. The exercises remain vector drawings. Use a current browser with Intl.Segmenter support. Translations are drafts pending review by fluent speakers.
 
@@ -24,13 +24,29 @@ Put the contents of this folder at the root of a public GitHub repository. Selec
 
 ## Contributing
 
-Fork the repository, use a topic branch and submit a pull request with your test results. Read [the design decision](ARCHITECTURE.md). Add exercise keys and generators in geometry.ts, card illustrations in main.tsx, names and short tips in each dictionary, and coverage in test.ts.
+Fork the repository, use a topic branch and submit a pull request with your test results. Read [the design decision](ARCHITECTURE.md). Exercises are grouped in `exercises.ts`: Lines, Shapes, Animals, Nature and Objects. Add a generated pattern in geometry.ts, assign it to a group in `exercises.ts`, add its name and short tip to each dictionary, and add coverage in test.ts. The shared difficulty test checks every pattern against `rules.ts` automatically, so size and spacing must follow from those limits. Group cards in the library are drawn from the exercises themselves.
 
-### Pictures
+### Pictures and shapes
 
-Picture exercises (animals, nature, objects) are hand-drawn outlines in `pictures.ts`. Each picture has three layers of SVG path data: the outline shown at every difficulty, then details added at intermediate and advanced. Start each stroke at the top or outer side, because the start dot goes there. Keep the beginner layer to one or two strokes and avoid tiny details. The tests reject very short strokes. Pictures are scaled to fit the left half of the page and mirrored for the right hand. To add a picture, append it to an existing group. No translation is needed, because pages show the group name and a shared tip. In a workbook, each group shuffles its pictures with the seed and shows every picture once before repeating. In the library, a group page lets you browse its pictures and print one.
+Drawn exercises live in `pictures.ts` and use one of three layouts:
 
-New kinds of task go in `exercises.ts`. Add a key to `kinds`, return the page paths from `sheetPaths`, and add a name and tip to every dictionary. Keep drawings inside the 100 by 120 coordinate area. Reproduce a workbook with the same seed, ordered categories, difficulty and page count. The generator cycles through categories, starting with the first selected. Check both paper formats with enlarged text.
+- **Half** (default): one large symmetric picture. Both hands draw mirrored halves at the same time and meet in the middle. Only the left half is stored. Keep every point at x ≤ 47 so a gap remains for both pencils, and start outline strokes at the top, next to the centre line.
+- **Twin**: a whole picture on the left and its mirror image on the right, for subjects that are not symmetric, such as a fish or a cup. Each copy is at most about 68 mm wide, so draw twins round or taller than wide; the tests require them to be at least 60 mm tall. Copies are smaller than halves, so twins start at intermediate. Subjects that only work wide, like a cloud or a snail, are left out.
+- **Rows**: a simple shape repeated in rows on both sides, like the circle pattern. There are 2 rows at beginner, 3 at intermediate and 4 at advanced. Shapes follow the order children usually learn to copy them: cross, then square and triangle, then diamond.
+
+Difficulty is set per item. `from` is the easiest level that shows it, and `more` adds large details at intermediate and advanced. Beginner pictures have one outline stroke. Items without a good simple version only appear at harder levels.
+
+Every task, generated or drawn, follows the same rules for its level. They are defined in `rules.ts` and checked by `npm test` for every item at every level, and for patterns over several seeds:
+
+| Level        | Corners per stroke | Sharp turns back | Space between lines |
+| ------------ | ------------------ | ---------------- | ------------------- |
+| Beginner     | 2                  | none             | 12 mm               |
+| Intermediate | 4                  | 2                | 8 mm                |
+| Advanced     | 8                  | any              | 6 mm                |
+
+A corner is a turn of more than 60 degrees within about 4 mm. A turn back is more than 140 degrees. Spacing is measured on the page, away from line ends and joins. Start dots keep 5 mm clear of other lines and line ends, unless the stroke starts on a line it continues from. Closed shapes drawn on both sides start toward the middle of the page. A small arrow after each start dot shows the direction. Connect-the-dots rows stay apart, so the next dot is always clearly the nearest, and beginners also get a faint guide line. The tests also check the centre gap and minimum stroke size. Adding a picture needs no translation, because pages show the group name and a shared tip for the layout. In a workbook, each selected group shuffles its items for the chosen level with the seed and shows every item once before repeating. In the library, a group page lets you browse the items for the chosen level and print one.
+
+New kinds of task go in `exercises.ts`. Add their items to a group, return the page paths from `sheetPaths`, and add any new names and tips to every dictionary. Keep drawings inside the 100 by 120 coordinate area. Reproduce a workbook with the same seed, ordered categories, difficulty and page count. The generator cycles through categories, starting with the first selected. Check both paper formats with enlarged text.
 
 Copy `locales/en.json` to a new file in the same folder using a BCP 47 language tag, such as `locales/cy.json`. Translate all values, preserving keys and array order. Vite discovers these files automatically. Check that the local fonts support the script, verify PDF layout and test keyboard navigation. New writing systems may require additional fonts or text shaping.
 

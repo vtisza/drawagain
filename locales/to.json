@@ -24,19 +24,21 @@
     "hearts": "Ongo foʻi mafu",
     "circles": "Ngaahi siakale",
     "dots": "Fakahoko ʻa e ngaahi toti",
-    "pictures": "Ngaahi tā",
+    "lines": "Ngaahi laine",
+    "shapes": "Ngaahi fōtunga",
     "animals": "Ngaahi monumanu",
     "nature": "Natula",
     "objects": "Ngaahi meʻa"
   },
   "tips": {
-    "waves": "Muimui fakataha ʻi he ongo peau mei he tafaʻaki ki loto.",
-    "spirals": "Muimui ʻi he ongo laine takatakai mei loto ki tuʻa.",
-    "peaks": "Muimui ʻi he ongo ʻotu moʻunga mei he tafaʻaki ki loto.",
-    "hearts": "Muimui ʻi he ongo foʻi mafu mei he kiʻi luo ʻi ʻolunga.",
-    "circles": "Kamata mei ʻolunga ki loto pea fakaʻosi ʻa e ongo siakale.",
+    "waves": "Muimui fakataha ʻi he ongo peau mei he tafaʻaki ki loto. Muimui ki he ngaahi ngahau.",
+    "spirals": "Muimui ʻi he ongo laine takatakai mei loto ki tuʻa. Muimui ki he ngaahi ngahau.",
+    "peaks": "Muimui ʻi he ongo ʻotu moʻunga mei he tafaʻaki ki loto. Muimui ki he ngaahi ngahau.",
+    "hearts": "Muimui ʻi he ongo foʻi mafu mei he kiʻi luo ʻi ʻolunga. Muimui ki he ngaahi ngahau.",
+    "circles": "Kamata mei ʻolunga ki loto pea fakaʻosi ʻa e ongo siakale. Muimui ki he ngaahi ngahau.",
     "dots": "Fakahoko ʻa e ngaahi toti vāofi mei he tafaʻaki ki loto ʻaki ʻa e nima fakatouʻosi.",
-    "pictures": "Kamata ʻi he ngaahi toti. Muimui fakataha ʻi he ongo tā, laine ʻe taha ʻi he taimi."
+    "pictures": "Kamata ʻi he ngaahi toti. Muimui ki he ngaahi ngahau. Tā fakataha ʻa e ongo konga ʻe ua ʻo e tā. Tā ʻuluaki ʻa e laine ʻi tuʻa.",
+    "twins": "Kamata ʻi he ngaahi toti. Muimui ki he ngaahi ngahau. Tā ʻa e fōtunga tatau ʻi he tafaʻaki ʻe ua ʻi he taimi tatau."
   },
   "level": "Tuʻunga",
   "levels": ["Faingofua", "Lotoloto", "Faingataʻa"],
@@ -57,11 +59,12 @@
   "medical": "Ko e tokoni pē ʻa e akoako ni, ʻoku ʻikai fetongi ai ʻa e faitoʻo fakaakeake fakapalofesinale. Fehuʻi ki hoʻo mataotao fakaakeake ʻa e akoako mo e tuʻunga ʻoku feʻunga.",
   "about": "Ko e Draw Again ko ha ngāue taʻetotongi ke akoako e fengāueʻaki ʻa e nima. ʻE lava e fāmili mo e kau ngāue moʻui ʻo paaki ʻo ka fiemaʻu. ʻIkai ha lesisita. ʻOku nofo pē ʻa e fakamatala ʻi he browser.",
   "rights": "Ngaahi nāunau ʻi he CC BY-NC-SA 4.0. ʻE lava e kau ngāue moʻui ʻo fakaʻaongaʻi mo e kau mahaki ʻi he faitoʻo totongi. ʻOku fiemaʻu ha ngofua makehe ke toe fakatau atu pe tufaki ke maʻu paʻanga. Polokalama ʻi he PolyForm Noncommercial 1.0.0.",
-  "contrib": "Faʻu ha tatau ʻi GitHub. Tānaki ha akoako ʻi geometry.ts pe liliu ha tatau ʻo en.json. Fakalele npm test mo npm run build pea fakaava ha pull request.",
+  "contrib": "Faʻu ha tatau ʻi GitHub. Tānaki ha akoako ʻi pictures.ts / geometry.ts pe liliu ha tatau ʻo en.json. Fakalele npm test mo npm run build pea fakaava ha pull request. ʻOku siviʻi ʻe he ngaahi sivi ʻa e fakatātā kotoa pē ʻo fakatatau ki he ngaahi lao ʻo e faingataʻa ʻi he rules.ts.",
   "repo": "Ngāue ʻi GitHub",
   "license": "Laiseni nāunau",
   "code": "Laiseni polokalama",
   "single": "Fili ha akoako ke vakai mo hiki mai ʻa e peesi.",
   "choose": "Fili ha faʻahinga akoako ʻe taha pe lahi ange.",
-  "close": "Foki ki he akoako"
+  "close": "Foki ki he akoako",
+  "hands": "Nima toʻohema ʻi he tafaʻaki toʻohema, nima toʻomataʻu ʻi he tafaʻaki toʻomataʻu."
 }

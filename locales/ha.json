@@ -20,19 +20,21 @@
     "hearts": "Zukata biyu",
     "circles": "Da’irori",
     "dots": "Haɗa ɗigo",
-    "pictures": "Hotuna",
+    "lines": "Layuka",
+    "shapes": "Siffofi",
     "animals": "Dabbobi",
     "nature": "Halitta",
     "objects": "Abubuwa"
   },
   "tips": {
-    "waves": "Bi raƙuman biyun lokaci guda daga ɗigon waje zuwa tsakiya.",
-    "spirals": "Bi layukan karkace biyu daga tsakiya zuwa waje.",
-    "peaks": "Bi jerin kololuwa biyu daga gefe zuwa tsakiya.",
-    "hearts": "Bi siffofin zukata biyun daga gurbin saman kowace zuciya.",
-    "circles": "Fara daga sama zuwa ciki sannan a kammala da’irorin biyu.",
+    "waves": "Bi raƙuman biyun lokaci guda daga ɗigon waje zuwa tsakiya. Bi kibiyoyin.",
+    "spirals": "Bi layukan karkace biyu daga tsakiya zuwa waje. Bi kibiyoyin.",
+    "peaks": "Bi jerin kololuwa biyu daga gefe zuwa tsakiya. Bi kibiyoyin.",
+    "hearts": "Bi siffofin zukata biyun daga gurbin saman kowace zuciya. Bi kibiyoyin.",
+    "circles": "Fara daga sama zuwa ciki sannan a kammala da’irorin biyu. Bi kibiyoyin.",
     "dots": "Haɗa ɗigon da ke kusa da juna da hannaye biyu daga gefe zuwa tsakiya.",
-    "pictures": "Fara daga ɗigon. Bi hotunan biyu lokaci guda, layi ɗaya bayan ɗaya."
+    "pictures": "Fara daga ɗigon. Bi kibiyoyin. Zana rabin hoton biyu lokaci guda. Fara zana layin waje.",
+    "twins": "Fara daga ɗigon. Bi kibiyoyin. Zana siffa ɗaya a ɓangarorin biyu a lokaci guda."
   },
   "level": "Matsayi",
   "levels": ["Mai sauƙi", "Matsakaici", "Mai wuya"],
@@ -53,11 +55,12 @@
   "medical": "Atisayen ƙari ne kawai, ba ya maye gurbin kulawar ƙwararrun masu gyaran jiki. Tuntuɓi ƙwararre game da atisaye da matakin da ya dace.",
   "about": "Draw Again shiri ne na kyauta don koyon amfani da hannaye tare. Iyali da ma’aikatan lafiya na iya bugawa yadda suke buƙata. Ba sai an yi rajista ba. Bayanai suna cikin burauza.",
   "rights": "Kayan aiki ƙarƙashin CC BY-NC-SA 4.0. Ma’aikatan lafiya na iya amfani da su da marasa lafiya a zaman jinya na kuɗi. Sake sayarwa don kasuwanci ko rarrabawa don riba na buƙatar izini daban. Manhaja ƙarƙashin PolyForm Noncommercial 1.0.0.",
-  "contrib": "Yi kwafi a GitHub. Ƙara atisaye a geometry.ts ko fassara kwafin locales/en.json. Gudanar da npm test da npm run build sannan a buɗe pull request.",
+  "contrib": "Yi kwafi a GitHub. Ƙara atisaye a pictures.ts / geometry.ts ko fassara kwafin locales/en.json. Gudanar da npm test da npm run build sannan a buɗe pull request. Gwaje-gwajen suna duba kowane zane bisa ƙa'idojin wahala a rules.ts.",
   "repo": "Shiri a GitHub",
   "license": "Lasisi na kayan aiki",
   "code": "Lasisi na manhaja",
   "single": "Zaɓi atisaye don dubawa da sauke shafi.",
   "choose": "Zaɓi aƙalla nau’in atisaye ɗaya.",
-  "close": "Koma ga atisaye"
+  "close": "Koma ga atisaye",
+  "hands": "Hannun hagu a gefen hagu, hannun dama a gefen dama."
 }

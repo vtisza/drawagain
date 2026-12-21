@@ -14,19 +14,21 @@
     "hearts": "Ñaari xol",
     "circles": "Wërëngal yi",
     "dots": "Booleel tomb yi",
-    "pictures": "Nataal",
+    "lines": "Rëdd",
+    "shapes": "Melo",
     "animals": "Rab",
     "nature": "Mbindeef",
     "objects": "Yëf"
   },
   "tips": {
-    "waves": "Toppal ñaari gannax yi benn yoon jóge ci wet yi jëm ci digg bi.",
-    "spirals": "Toppal ñaari rëdd yu wër yi jóge ci digg bi jëm ci biti.",
-    "peaks": "Toppal ñaari raŋu tund yi jóge ci wet yi jëm ci digg bi.",
-    "hearts": "Tàmbalil ci pax mi ci kaw te topp ñaari xol yi.",
-    "circles": "Tàmbalil ci kaw jëm ci biir te jeexal ñaari wërëngal yi.",
+    "waves": "Toppal ñaari gannax yi benn yoon jóge ci wet yi jëm ci digg bi. Toppal fett yi.",
+    "spirals": "Toppal ñaari rëdd yu wër yi jóge ci digg bi jëm ci biti. Toppal fett yi.",
+    "peaks": "Toppal ñaari raŋu tund yi jóge ci wet yi jëm ci digg bi. Toppal fett yi.",
+    "hearts": "Tàmbalil ci pax mi ci kaw te topp ñaari xol yi. Toppal fett yi.",
+    "circles": "Tàmbalil ci kaw jëm ci biir te jeexal ñaari wërëngal yi. Toppal fett yi.",
     "dots": "Booleel tomb yi féete ak sa ñaari loxo jóge ci wet yi jëm ci digg bi.",
-    "pictures": "Tàmbalil ci tomb yi. Toppal ñaari nataal yi benn yoon, rëdd bu nekk ci boppam."
+    "pictures": "Tàmbalil ci tomb yi. Toppal fett yi. Rëddal ñaari xaaj yu nataal bi benn yoon. Jëkkal rëdd bu biti bi.",
+    "twins": "Tàmbalil ci tomb yi. Toppal fett yi. Natalal benn melo ci wet yu ñaar yi ci benn yoon."
   },
   "level": "Tolluwaay",
   "levels": ["Yomb", "Digg-dóomu", "Jafe"],
@@ -43,15 +45,16 @@
   "working": "Ñuy waajal PDF…",
   "error": "Jéemaatal.",
   "help": "Naka ngay tàggatoo",
-  "guide": "Toogal bu baax. Takkal këyit gi ci taabal bi. Jàppal benn kiriyoŋ ci loxo bu nekk. Nataalal benn yoon ak loxol càmmoñ ci càmmoñ ak ndeyjoor ci ndeyjoor, benn raŋ ci saa si. Noppalul soo ko soxlaa.",
+  "guide": "Toogal bu baax. Takkal këyit gi ci taabal bi. Jàppal benn kiriyoŋ ci loxo bu nekk. Nataalal benn yoon ak loxol càmmoñ ci càmmoñ ak ndeyjoor ci ndeyjoor, benn rëdd ci saa si. Noppalul soo ko soxlaa.",
   "medical": "Tàggat yii di nañu mottali paj mi te duñu wuutu pajum boroom xam-xam. Laajal sa boroom xam-xamu tàggat yaram ci tàggat ak tolluwaay bi la yelloo.",
   "about": "Draw Again ab pexe la bu amul fay ngir tàggat ñaari loxo yi ñu liggéeyandoo. Njaboot yi ak liggéeykati wér-gu-yaram yi mën nañu móol lu ñu soxla. Amul bindu. Say xibaar dañuy des ci sa navigateur.",
   "rights": "Jumtukaay yi dañu nekk ci CC BY-NC-SA 4.0. Liggéeykati wér-gu-yaram yi mën nañu leen jëfandikoo ak feebarkat yi ci paj gu ñuy fey. Jaayaat walla séddale ngir am xaalis dafa laaj ndigal lu wuute. Porogaraam bi ci PolyForm Noncommercial 1.0.0.",
-  "contrib": "Defal ab coppite ci GitHub. Yokk tàggat ci geometry.ts walla tekki ab kopi bu locales/en.json. Dawal npm test ak npm run build te ubbi pull request.",
+  "contrib": "Defal ab coppite ci GitHub. Yokk tàggat ci pictures.ts / geometry.ts walla tekki ab kopi bu locales/en.json. Dawal npm test ak npm run build te ubbi pull request. Test yi dañuy saytu nataal yépp ci sàrti jafeñaay yi nekk ci rules.ts.",
   "repo": "Pexe bi ci GitHub",
   "license": "Ndigalu jumtukaay",
   "code": "Ndigalu porogaraam",
   "single": "Tànnal tàggat ngir xool ak yebbi xët wi.",
   "choose": "Tànnal gën-gaa néew benn xeetu tàggat.",
-  "close": "Dellu ci tàggat yi"
+  "close": "Dellu ci tàggat yi",
+  "hands": "Loxo càmmooñ ci wet càmmooñ, loxo ndijoor ci wet ndijoor."
 }

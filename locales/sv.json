@@ -14,19 +14,21 @@
     "hearts": "Spegelvända hjärtan",
     "circles": "Cirklar",
     "dots": "Förbind punkter",
-    "pictures": "Bilder",
+    "lines": "Linjer",
+    "shapes": "Former",
     "animals": "Djur",
     "nature": "Natur",
     "objects": "Föremål"
   },
   "tips": {
-    "waves": "Följ båda vågorna samtidigt från ytterkanterna mot mitten.",
-    "spirals": "Följ båda spiralerna från mitten utåt.",
-    "peaks": "Följ båda bergslinjerna utifrån mot mitten.",
-    "hearts": "Följ båda hjärtana från skåran upptill.",
-    "circles": "Börja upptill, gå inåt och följ båda cirklarna runt.",
+    "waves": "Följ båda vågorna samtidigt från ytterkanterna mot mitten. Följ pilarna.",
+    "spirals": "Följ båda spiralerna från mitten utåt. Följ pilarna.",
+    "peaks": "Följ båda bergslinjerna utifrån mot mitten. Följ pilarna.",
+    "hearts": "Följ båda hjärtana från skåran upptill. Följ pilarna.",
+    "circles": "Börja upptill, gå inåt och följ båda cirklarna runt. Följ pilarna.",
     "dots": "Förbind punkterna i tur och ordning med båda händerna utifrån mot mitten.",
-    "pictures": "Börja vid punkterna. Följ båda bilderna samtidigt, en linje i taget."
+    "pictures": "Börja vid punkterna. Följ pilarna. Rita bildens båda halvor samtidigt. Rita konturen först.",
+    "twins": "Börja vid punkterna. Följ pilarna. Rita samma form på båda sidor samtidigt."
   },
   "level": "Nivå",
   "levels": ["Nybörjare", "Medel", "Avancerad"],
@@ -43,15 +45,16 @@
   "working": "Skapar PDF…",
   "error": "Försök igen.",
   "help": "Så övar du",
-  "guide": "Sitt bekvämt. Fäst arket på bordet. Håll en penna i varje hand. Rita samtidigt med vänster hand till vänster och höger till höger, rad för rad. Vila vid behov.",
+  "guide": "Sitt bekvämt. Fäst arket på bordet. Håll en penna i varje hand. Rita samtidigt med vänster hand till vänster och höger till höger, linje för linje. Vila vid behov.",
   "medical": "Övningarna kompletterar men ersätter inte professionell rehabilitering. Fråga ditt rehabteam vilka övningar och vilken nivå som passar.",
   "about": "Draw Again är ett gratis projekt för handkoordination. Anhöriga och vårdpersonal får skriva ut valfritt antal blad. Inget konto. Data stannar i webbläsaren.",
   "rights": "Material under CC BY-NC-SA 4.0. Vårdpersonal får använda det med patienter under betalda besök. Kommersiell vidareförsäljning och spridning i vinstsyfte kräver särskilt tillstånd. Programvara under PolyForm Noncommercial 1.0.0.",
-  "contrib": "Gör en fork på GitHub. Lägg till övningar i geometry.ts eller översätt en kopia av en.json. Testa med npm test och npm run build och öppna en pull request.",
+  "contrib": "Gör en fork på GitHub. Lägg till övningar i pictures.ts / geometry.ts eller översätt en kopia av en.json. Testa med npm test och npm run build och öppna en pull request. Testerna kontrollerar varje teckning mot svårighetsreglerna i rules.ts.",
   "repo": "Projekt på GitHub",
   "license": "Materiallicens",
   "code": "Programlicens",
   "single": "Välj en övning för att se och hämta bladet.",
   "choose": "Välj minst en övningstyp.",
-  "close": "Tillbaka till övningar"
+  "close": "Tillbaka till övningar",
+  "hands": "Vänster hand på vänster sida, höger hand på höger sida."
 }

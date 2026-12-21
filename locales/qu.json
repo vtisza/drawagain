@@ -20,19 +20,21 @@
     "hearts": "Iskay sunqu",
     "circles": "Muyu",
     "dots": "Ch’ikukunata tinkuchiy",
-    "pictures": "Siq’ikuna",
+    "lines": "Siq’ikuna",
+    "shapes": "Rikch’aykuna",
     "animals": "Uywakuna",
     "nature": "Pachamama",
     "objects": "Imakuna"
   },
   "tips": {
-    "waves": "Iskaynin q’inqukunata patamanta chawpiman kuska qatipay.",
-    "spirals": "Iskaynin muyuq siq’ikunata chawpimanta hawaman qatipay.",
-    "peaks": "Iskay makiwan urqu puntakunata patamanta chawpiman qatipay.",
-    "hearts": "Hanaq t’uqumanta qallarispa iskaynin sunquta muyurispa siq’iy.",
-    "circles": "Hanaqmanta ukuman qallarispa iskaynin muyuta tukuy.",
+    "waves": "Iskaynin q’inqukunata patamanta chawpiman kuska qatipay. Wachʼikunata qatiy.",
+    "spirals": "Iskaynin muyuq siq’ikunata chawpimanta hawaman qatipay. Wachʼikunata qatiy.",
+    "peaks": "Iskay makiwan urqu puntakunata patamanta chawpiman qatipay. Wachʼikunata qatiy.",
+    "hearts": "Hanaq t’uqumanta qallarispa iskaynin sunquta muyurispa siq’iy. Wachʼikunata qatiy.",
+    "circles": "Hanaqmanta ukuman qallarispa iskaynin muyuta tukuy. Wachʼikunata qatiy.",
     "dots": "Iskay makiwan qaylla ch’ikukunata patamanta chawpiman tinkuchiy.",
-    "pictures": "Ch’ikukunamanta qallariy. Iskaynin siq’ikunata kuska qatipay, sapa siq’ita."
+    "pictures": "Ch’ikukunamanta qallariy. Wachʼikunata qatiy. Siq’ip iskaynin chawpinta kuska siq’iy. Ñawpaqta hawa siq'ita siq'iy.",
+    "twins": "Ch’ikukunamanta qallariy. Wachʼikunata qatiy. Kikin rikchʼayta iskaynin ladopi kuska siqiy."
   },
   "level": "Sasachasqa kay",
   "levels": ["Sasa mana kaq", "Chawpi", "Sasa"],
@@ -53,11 +55,12 @@
   "medical": "Kay ruwanakuna yanapallanku, mana hampiqpa rehabilitación nisqanta rantinkuchu. Ima ruwanata, ima sasachakuyniyuqta ruwaymanta rehabilitación yachaqta tapuy.",
   "about": "Draw Again mana qullqillawan iskay makiwan kuska ruwayta yachanapaq llamk’aymi. Ayllukuna, hampiqkunapas munasqanku raphikunata imprimiyta atinku. Mana qillqachikunaykichu. Willakuykuna navegador nisqapi qhipanku.",
   "rights": "Raphikuna CC BY-NC-SA 4.0 kamachiywan. Hampiqkuna qullqipaq hampispapas unquqkunawan llamk’achiyta atinku. Qatupaq yapamanta rantikunapaq utaq qullqi chaskinapaq rak’inapaq huk saqillaymi kanan. Programa PolyForm Noncommercial 1.0.0 kamachiywan.",
-  "contrib": "GitHub nisqapi kikinchay. geometry.ts nisqaman ruwanata yapay utaq locales/en.json kikinchasqata tikray. npm test hinaspa npm run build purichiy, pull request apachiy.",
+  "contrib": "GitHub nisqapi kikinchay. pictures.ts / geometry.ts nisqaman ruwanata yapay utaq locales/en.json kikinchasqata tikray. npm test hinaspa npm run build purichiy, pull request apachiy. Pruebakunam sapa siq'ita rules.ts nisqapi sasa kamachikunawan qhawan.",
   "repo": "GitHub llamk’ay",
   "license": "Raphikunaq kamachiynin",
   "code": "Programaq kamachiynin",
   "single": "Raphita qhawanapaq uraykachinapaqpas ruwanata akllay.",
   "choose": "Huk rikch’ayllatapas akllay.",
-  "close": "Ruwanakunaman kutiy"
+  "close": "Ruwanakunaman kutiy",
+  "hands": "Lluqi maki lluqi ladopi, paña maki paña ladopi."
 }

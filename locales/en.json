@@ -20,19 +20,21 @@
     "hearts": "Mirrored hearts",
     "circles": "Circles",
     "dots": "Connect the dots",
-    "pictures": "Pictures",
+    "lines": "Lines",
+    "shapes": "Shapes",
     "animals": "Animals",
     "nature": "Nature",
     "objects": "Objects"
   },
   "tips": {
-    "waves": "Start at the outer dots. Follow both waves toward the middle at the same time.",
-    "spirals": "Start at the center dots. Slowly trace both spirals outward together.",
-    "peaks": "Start at the outer dots. Move both hands up and down the peaks toward the middle.",
-    "hearts": "Start at the top notch. Trace both hearts together and return to the dots.",
-    "circles": "Start at the top dots. Move both hands toward the middle, then around each circle.",
+    "waves": "Start at the outer dots. Follow both waves toward the middle at the same time. Follow the arrows.",
+    "spirals": "Start at the center dots. Slowly trace both spirals outward together. Follow the arrows.",
+    "peaks": "Start at the outer dots. Move both hands up and down the peaks toward the middle. Follow the arrows.",
+    "hearts": "Start at the top notch. Trace both hearts together and return to the dots. Follow the arrows.",
+    "circles": "Start at the top dots. Move both hands toward the middle, then around each circle. Follow the arrows.",
     "dots": "Start at the outer dots. Join neighboring dots toward the middle with both hands.",
-    "pictures": "Start at the dots. Trace both pictures at the same time, one line at a time."
+    "pictures": "Start at the dots and follow the arrows. Draw both halves at the same time, outline first.",
+    "twins": "Start at the dots and follow the arrows. Draw the same shape on both sides at the same time."
   },
   "level": "Difficulty",
   "levels": ["Beginner", "Intermediate", "Advanced"],
@@ -49,15 +51,16 @@
   "working": "Preparing PDF…",
   "error": "PDF creation failed. Please try again.",
   "help": "How to practice",
-  "guide": "Sit comfortably and secure the sheet on a flat surface. Hold a pencil in each hand. Use your left hand on the left and your right hand on the right. Try moving together, one row at a time. Accuracy is less important than comfort. Rest whenever you need to.",
+  "guide": "Sit comfortably and secure the sheet on a flat surface. Hold a pencil in each hand. Use your left hand on the left and your right hand on the right. Try moving both hands together, one line at a time. Accuracy is less important than comfort. Rest whenever you need to.",
   "medical": "These sheets are for supplementary practice and do not replace professional rehabilitation. Ask your rehabilitation specialist which exercises and difficulty suit you.",
   "about": "Draw Again is a free community project for people practicing hand coordination after a stroke or other changes in fine motor skills. Family members, caregivers and professionals can print as many sheets as they need. No account or payment is required. Your settings and PDFs stay in your browser.",
   "rights": "Exercise materials are available under CC BY-NC-SA 4.0. Healthcare professionals may use them with patients in paid sessions. Commercial resale or monetized redistribution requires separate permission. Software is licensed separately under PolyForm Noncommercial 1.0.0.",
-  "contrib": "Fork the GitHub repository. To add a pattern, extend geometry.ts and include a test. For a translation, copy en.json and translate every entry. For code changes, test the site with a keyboard and check both paper sizes. Run npm test and npm run build, then open a pull request describing your changes.",
+  "contrib": "Fork the GitHub repository. To add a drawing, add it to pictures.ts, or extend geometry.ts for a generated pattern. The tests check every drawing against the difficulty rules in rules.ts. For a translation, copy en.json and translate every entry. For code changes, test the site with a keyboard and check both paper sizes. Run npm test and npm run build, then open a pull request describing your changes.",
   "repo": "Project on GitHub",
   "license": "Exercise license",
   "code": "Software license",
   "single": "Choose an exercise to preview and download a single sheet.",
   "choose": "Select at least one exercise type.",
-  "close": "Back to library"
+  "close": "Back to library",
+  "hands": "Left hand on the left side, right hand on the right side."
 }

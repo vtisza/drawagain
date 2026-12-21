@@ -14,19 +14,21 @@
     "hearts": "Zrcadlová srdce",
     "circles": "Kružnice",
     "dots": "Spojte body",
-    "pictures": "Obrázky",
+    "lines": "Čáry",
+    "shapes": "Tvary",
     "animals": "Zvířata",
     "nature": "Příroda",
     "objects": "Předměty"
   },
   "tips": {
-    "waves": "Sledujte obě vlny současně od okrajů ke středu.",
-    "spirals": "Obtáhněte obě spirály od středu ven.",
-    "peaks": "Sledujte obě řady vrcholů od okrajů ke středu.",
-    "hearts": "Obtáhněte obě srdce od horního zářezu.",
-    "circles": "Začněte nahoře směrem dovnitř a obtáhněte obě kružnice.",
+    "waves": "Sledujte obě vlny současně od okrajů ke středu. Postupujte podle šipek.",
+    "spirals": "Obtáhněte obě spirály od středu ven. Postupujte podle šipek.",
+    "peaks": "Sledujte obě řady vrcholů od okrajů ke středu. Postupujte podle šipek.",
+    "hearts": "Obtáhněte obě srdce od horního zářezu. Postupujte podle šipek.",
+    "circles": "Začněte nahoře směrem dovnitř a obtáhněte obě kružnice. Postupujte podle šipek.",
     "dots": "Spojte sousední body oběma rukama od okrajů ke středu.",
-    "pictures": "Začněte u bodů. Obtahujte oba obrázky současně, čáru po čáře."
+    "pictures": "Začněte u bodů. Postupujte podle šipek. Kreslete obě poloviny obrázku současně. Nejdřív nakreslete obrys.",
+    "twins": "Začněte u bodů. Postupujte podle šipek. Kreslete stejný tvar na obou stranách současně."
   },
   "level": "Obtížnost",
   "levels": ["Lehká", "Střední", "Pokročilá"],
@@ -43,15 +45,16 @@
   "working": "Vytváření PDF…",
   "error": "Zkuste to znovu.",
   "help": "Jak cvičit",
-  "guide": "Pohodlně se posaďte. Upevněte papír na stůl. Do každé ruky vezměte tužku. Kreslete současně levou rukou vlevo a pravou vpravo, řádek po řádku. Podle potřeby odpočívejte.",
+  "guide": "Pohodlně se posaďte. Upevněte papír na stůl. Do každé ruky vezměte tužku. Kreslete současně levou rukou vlevo a pravou vpravo, čáru po čáře. Podle potřeby odpočívejte.",
   "medical": "Cvičení doplňují odbornou rehabilitaci a nenahrazují ji. O výběru a obtížnosti se poraďte s rehabilitačním specialistou.",
   "about": "Draw Again je bezplatný projekt pro trénink koordinace rukou. Blízcí i odborníci mohou tisknout libovolný počet listů. Bez registrace. Data zůstávají v prohlížeči.",
   "rights": "Materiály pod CC BY-NC-SA 4.0. Zdravotníci je mohou používat s pacienty i při placených sezeních. Komerční přeprodej a výdělečné šíření vyžadují zvláštní souhlas. Software pod PolyForm Noncommercial 1.0.0.",
-  "contrib": "Na GitHubu vytvořte fork. Přidejte cvičení do geometry.ts nebo přeložte kopii en.json. Spusťte npm test a npm run build a otevřete pull request.",
+  "contrib": "Na GitHubu vytvořte fork. Přidejte cvičení do pictures.ts / geometry.ts nebo přeložte kopii en.json. Spusťte npm test a npm run build a otevřete pull request. Testy kontrolují každou kresbu podle pravidel obtížnosti v rules.ts.",
   "repo": "Projekt na GitHubu",
   "license": "Licence materiálů",
   "code": "Licence softwaru",
   "single": "Výběrem cvičení zobrazíte a stáhnete list.",
   "choose": "Vyberte alespoň jeden druh cvičení.",
-  "close": "Zpět na cvičení"
+  "close": "Zpět na cvičení",
+  "hands": "Levá ruka na levé straně, pravá ruka na pravé straně."
 }

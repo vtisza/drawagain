@@ -14,19 +14,21 @@
     "hearts": "Ati simetris",
     "circles": "Bunderan",
     "dots": "Sambung titik",
-    "pictures": "Gambar",
+    "lines": "Garis",
+    "shapes": "Wangun",
     "animals": "Kewan",
     "nature": "Alam",
     "objects": "Barang"
   },
   "tips": {
-    "waves": "Tlusurana ombak loro bebarengan saka pinggir menyang tengah.",
-    "spirals": "Tlusurana spiral loro saka tengah metu.",
-    "peaks": "Tlusurana larikan pucuk loro saka pinggir menyang tengah.",
-    "hearts": "Tlusurana gambar ati loro saka cekungan ndhuwur.",
-    "circles": "Wiwitana saka ndhuwur mlebu banjur rampungna bunderan loro.",
+    "waves": "Tlusurana ombak loro bebarengan saka pinggir menyang tengah. Tututi panah-panahé.",
+    "spirals": "Tlusurana spiral loro saka tengah metu. Tututi panah-panahé.",
+    "peaks": "Tlusurana larikan pucuk loro saka pinggir menyang tengah. Tututi panah-panahé.",
+    "hearts": "Tlusurana gambar ati loro saka cekungan ndhuwur. Tututi panah-panahé.",
+    "circles": "Wiwitana saka ndhuwur mlebu banjur rampungna bunderan loro. Tututi panah-panahé.",
     "dots": "Sambungna titik jejer nganggo tangan loro saka pinggir menyang tengah.",
-    "pictures": "Wiwiti saka titik. Tlusurana gambar loro bebarengan, siji-siji garis."
+    "pictures": "Wiwiti saka titik. Tututi panah-panahé. Gambar loro separone gambar bebarengan. Gambar garis njaba dhisik.",
+    "twins": "Wiwiti saka titik. Tututi panah-panahé. Gambar wujud sing padha ing loro sisih bebarengan."
   },
   "level": "Tingkat",
   "levels": ["Gampang", "Sedheng", "Angel"],
@@ -43,15 +45,16 @@
   "working": "Nyawisaké PDF…",
   "error": "Coba maneh.",
   "help": "Carané gladhen",
-  "guide": "Lungguha sing kepénak. Tempelna kertas ing méja. Cekelana potlot siji saben tangan. Gambaren bebarengan, tangan kiwa ing kiwa lan tengen ing tengen, saben larik. Ngasoa yèn perlu.",
+  "guide": "Lungguha sing kepénak. Tempelna kertas ing méja. Cekelana potlot siji saben tangan. Gambaren bebarengan, tangan kiwa ing kiwa lan tengen ing tengen, saben garis. Ngasoa yèn perlu.",
   "medical": "Gladhen iki tambahan lan ora ngganti rehabilitasi profesional. Takona marang ahli rehabilitasi bab gladhen lan tingkat sing cocog.",
   "about": "Draw Again iku proyèk gratis kanggo nglatih koordinasi tangan. Kulawarga lan tenaga kaséhatan bisa nyithak sacukupé. Ora perlu ndaftar. Data tetep ing browser.",
   "rights": "Bahan nganggo CC BY-NC-SA 4.0. Tenaga kaséhatan bisa nganggo bahan iki karo pasien ing sesi mbayar. Adol manèh kanthi komersial lan nyebaraké kanggo bathi kudu nganggo idin kapisah. Piranti lunak nganggo PolyForm Noncommercial 1.0.0.",
-  "contrib": "Gawe salinan ing GitHub. Tambah gladhen ing geometry.ts utawa jarwakna salinan en.json. Lakokna npm test lan npm run build banjur bukak pull request.",
+  "contrib": "Gawe salinan ing GitHub. Tambah gladhen ing pictures.ts / geometry.ts utawa jarwakna salinan en.json. Lakokna npm test lan npm run build banjur bukak pull request. Tes mriksa saben gambar miturut aturan kangelan ing rules.ts.",
   "repo": "Proyèk ing GitHub",
   "license": "Lisènsi bahan",
   "code": "Lisènsi piranti lunak",
   "single": "Pilih gladhen kanggo ndeleng lan ngundhuh lembaré.",
   "choose": "Pilih paling ora siji jinis gladhen.",
-  "close": "Bali menyang gladhen"
+  "close": "Bali menyang gladhen",
+  "hands": "Tangan kiwa ing sisih kiwa, tangan tengen ing sisih tengen."
 }

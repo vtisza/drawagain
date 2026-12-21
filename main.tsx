@@ -12,20 +12,22 @@ import {
   ChevronLeft,
   ChevronRight,
 } from "lucide-react";
-import type { Family } from "./geometry.ts";
 import {
-  families,
   groups,
-  kinds,
   isGroup,
-  isKind,
+  isFamily,
+  items,
+  groupOf,
   gallery,
   plan,
   sheetPaths,
-  tipKey,
-  type Kind,
+  arrow,
+  dotsOnly,
+  guideLine,
+  title,
+  tip,
+  type Group,
 } from "./exercises.ts";
-import { pictureIds, findPicture, fitPicture, type Group } from "./pictures.ts";
 import { languages, translation } from "./translations";
 import "@fontsource/dm-sans/400.css";
 import "@fontsource/dm-sans/600.css";
@@ -182,78 +184,49 @@ function Logo() {
     </a>
   );
 }
-function Tile({ kind, title }: { kind: Family; title: string }) {
-  const index = families.indexOf(kind);
-  const shapes = [
-    "M18 53 Q38 -8 60 53 T102 53 T144 53 T186 53 T228 53",
-    "M124 53 c-7 -8 -15 5 -5 11 c20 11 32 -21 10 -30 c-33 -14 -52 34 -15 48 c49 17 74 -51 24 -68 c-54 -18 -93 42 -56 80",
-    "M18 78 L53 24 88 78 123 24 158 78 193 24 228 78",
-    "M72 85 C-25 16 60 1 72 35 C87 0 167 18 72 85 M174 85 C77 16 162 1 174 35 C189 0 269 18 174 85",
-    "M72 16 a36 36 0 1 1 -.1 0 M174 16 a36 36 0 1 1 -.1 0",
-  ];
-  return (
-    <a href={"#library/" + kind} className={"tile c" + index}>
-      <svg viewBox="0 0 246 105" aria-hidden="true">
-        {index === 5 ? (
-          [23, 81, 39, 68, 24, 76].map((y, i) => (
-            <circle key={i} cx={22 + i * 40} cy={y} r={5} fill="currentColor" />
-          ))
-        ) : (
-          <>
-            <path
-              d={shapes[index]}
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="4"
-              strokeDasharray="7 9"
-              strokeLinecap="round"
-            />
-            <circle
-              cx={[18, 124, 18, 72, 72][index]}
-              cy={[53, 53, 78, 85, 16][index]}
-              r="6"
-              fill="currentColor"
-            />
-          </>
-        )}
-      </svg>
-      <span>
-        {title}
-        <ArrowRight size={21} />
-      </span>
-    </a>
-  );
-}
 const groupColors: Record<Group, string> = {
+  lines: "c2",
+  shapes: "c4",
   animals: "c1",
   nature: "c0",
-  objects: "c2",
+  objects: "c3",
 };
+// A group card shows its first three beginner sheets, cropped to the drawing.
 function GroupTile({ group, title }: { group: Group; title: string }) {
+  const lines = items(group, 0)
+    .slice(0, 3)
+    .flatMap((item, n) => {
+      const paths = sheetPaths({ group, item }, 0, 7),
+        all = paths.flat();
+      const xs = all.map((p) => p[0]),
+        ys = all.map((p) => p[1]);
+      const [x0, x1, y0, y1] = [
+        Math.min(...xs),
+        Math.max(...xs),
+        Math.min(...ys),
+        Math.max(...ys),
+      ];
+      const k = Math.min(70 / (x1 - x0), 91 / (y1 - y0)),
+        dx = 8 + n * 80 + (70 - (x1 - x0) * k) / 2,
+        dy = 7 + (91 - (y1 - y0) * k) / 2;
+      return paths.map((line) =>
+        line.map(([x, y]) => [dx + (x - x0) * k, dy + (y - y0) * k]),
+      );
+    });
   return (
     <a href={"#library/" + group} className={"tile " + groupColors[group]}>
       <svg viewBox="0 0 246 105" aria-hidden="true">
-        {pictureIds(group)
-          .slice(0, 3)
-          .flatMap((id, n) =>
-            fitPicture(findPicture(id), 0, {
-              x: 8 + n * 80,
-              y: 4,
-              w: 70,
-              h: 97,
-            }),
-          )
-          .map((line, j) => (
-            <polyline
-              key={j}
-              points={line.join(" ")}
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="3"
-              strokeDasharray="6 7"
-              strokeLinecap="round"
-            />
-          ))}
+        {lines.map((line, j) => (
+          <polyline
+            key={j}
+            points={line.join(" ")}
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="2.5"
+            strokeDasharray="5 6"
+            strokeLinecap="round"
+          />
+        ))}
       </svg>
       <span>
         {title}
@@ -290,15 +263,15 @@ function App() {
   }, [requested, attempt]);
   const [path, id] = hash.slice(1).split("/");
   const page = Math.max(0, routes.indexOf(path)),
-    single = page === 2 && isKind(id),
+    single = page === 2 && (isGroup(id) || isFamily(id)),
     browsing = single && isGroup(id);
   const [level, L] = useState(0),
     [seed, S] = useState("42"),
-    [count, C] = useState("9"),
+    [count, C] = useState("10"),
     [letter, P] = useState(false),
     [large, A] = useState(false),
     [bold, B] = useState(false),
-    [selected, F] = useState<Kind[]>([...kinds]),
+    [selected, F] = useState<Group[]>([...groups]),
     [i, I] = useState(0),
     [busy, D] = useState(false),
     [error, E] = useState(false);
@@ -336,11 +309,11 @@ function App() {
   const loading = lang !== requested;
   const pages = single
     ? isGroup(id)
-      ? gallery(id)
-      : [{ kind: id as Kind }]
-    : plan(selected, Math.min(40, +count || 0), +seed);
+      ? gallery(id, level)
+      : [{ group: groupOf(id), item: id }]
+    : plan(selected, Math.min(40, +count || 0), +seed, level);
   const sheet = pages[i],
-    kind = sheet?.kind;
+    kind = sheet?.item;
   async function save() {
     if (!kind || loading || busy) return;
     D(true);
@@ -365,11 +338,7 @@ function App() {
         btoa(binary),
         await printScript(lang, t),
       ).save(
-        "Draw-Again-" +
-          lang +
-          "-" +
-          (single && sheet.picture ? sheet.picture : seed) +
-          ".pdf",
+        "Draw-Again-" + lang + "-" + (single ? sheet.item : seed) + ".pdf",
       );
     } catch (e) {
       console.error(e);
@@ -378,18 +347,14 @@ function App() {
       D(false);
     }
   }
-  const cards = (list: readonly Kind[]) => (
+  const cards = (list: readonly Group[]) => (
     <div className="tiles">
-      {list.map((k) =>
-        isGroup(k) ? (
-          <GroupTile key={k} group={k} title={t.names[k]} />
-        ) : (
-          <Tile key={k} kind={k} title={t.names[k]} />
-        ),
-      )}
+      {list.map((k) => (
+        <GroupTile key={k} group={k} title={t.names[k]} />
+      ))}
     </div>
   );
-  const choices = (list: readonly Kind[], legend: string) => (
+  const choices = (list: readonly Group[], legend: string) => (
     <fieldset>
       <legend>{legend}</legend>
       {list.map((k) => (
@@ -508,7 +473,7 @@ function App() {
                     {t.all} <ArrowRight size={20} />
                   </a>
                 </div>
-                {cards(["waves", "spirals", "animals", "nature"])}
+                {cards(["lines", "shapes", "animals", "nature"])}
               </div>
             </section>
           </>
@@ -520,12 +485,12 @@ function App() {
                 {t.close}
               </a>
             )}
-            <h1>{single ? t.names[id as Family] : t.nav[page]}</h1>
+            <h1>
+              {single ? t.names[id as keyof typeof t.names] : t.nav[page]}
+            </h1>
             {page === 2 && !single ? (
               <>
                 <p>{t.single}</p>
-                {cards(families)}
-                <h2 className="group-title">{t.names.pictures}</h2>
                 {cards(groups)}
               </>
             ) : page < 3 ? (
@@ -542,7 +507,13 @@ function App() {
                   </label>
                   <label>
                     {t.level}
-                    <select value={level} onChange={(e) => L(+e.target.value)}>
+                    <select
+                      value={level}
+                      onChange={(e) => {
+                        L(+e.target.value);
+                        I(0);
+                      }}
+                    >
                       {t.levels.map((v, j) => (
                         <option value={j} key={v}>
                           {v}
@@ -552,8 +523,7 @@ function App() {
                   </label>
                   {!single && (
                     <>
-                      {choices(families, t.categories)}
-                      {choices(groups, t.names.pictures)}
+                      {choices(groups, t.categories)}
                       {!selected.length && <p role="alert">{t.choose}</p>}
                       <label>
                         {t.count}
@@ -644,28 +614,43 @@ function App() {
                       )}
                     </div>
                     <article aria-live="polite">
-                      <h2>{t.names[kind]}</h2>
+                      <h2>{title(t, sheet)}</h2>
                       <p style={{ fontSize: large ? "1.25em" : "1em" }}>
-                        {t.tips[tipKey(kind)]}
+                        {tip(t, sheet, single)}
                       </p>
                       <svg
                         role="img"
-                        aria-label={t.names[kind]}
+                        aria-label={title(t, sheet)}
                         viewBox="0 0 100 120"
                       >
                         {sheetPaths(sheet, level, +seed + i).map((line, j) => (
                           <g key={j}>
-                            {kind !== "dots" && (
+                            {guideLine(sheet, level) && (
                               <polyline
                                 points={line.join(" ")}
                                 fill="none"
-                                stroke="#333"
-                                strokeWidth={bold ? 0.85 : 0.45}
-                                strokeDasharray="1.8 1.8"
-                                strokeLinecap="round"
+                                stroke="#bbb"
+                                strokeWidth={0.25}
                               />
                             )}
-                            {(kind === "dots" ? line : [line[0]]).map(
+                            {!dotsOnly(sheet) && (
+                              <>
+                                <polyline
+                                  points={line.join(" ")}
+                                  fill="none"
+                                  stroke="#333"
+                                  strokeWidth={bold ? 0.85 : 0.45}
+                                  strokeDasharray="1.8 1.8"
+                                  strokeLinecap="round"
+                                />
+                                <polygon
+                                  points={arrow(line, bold ? 3 : 2.4).join(
+                                    " ",
+                                  )}
+                                />
+                              </>
+                            )}
+                            {(dotsOnly(sheet) ? line : [line[0]]).map(
                               ([x, y], a) => (
                                 <circle
                                   key={a}

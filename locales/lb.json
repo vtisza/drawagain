@@ -14,19 +14,21 @@
     "hearts": "Gespigelt Häerzer",
     "circles": "Kreesser",
     "dots": "Punkte verbannen",
-    "pictures": "Biller",
+    "lines": "Linnen",
+    "shapes": "Formen",
     "animals": "Déieren",
     "nature": "Natur",
     "objects": "Géigestänn"
   },
   "tips": {
-    "waves": "Fuer béid Welle gläichzäiteg vun de baussenzege Punkten an d’Mëtt no.",
-    "spirals": "Fuer béid Spirale vun der Mëtt no baussen no.",
-    "peaks": "Fuer béid Reie vu Biergspëtzte vum Rand an d’Mëtt no.",
-    "hearts": "Fänk uewen an der Kerb un an zeechen déi zwee Häerzer no.",
-    "circles": "Fänk uewen no bannen un a maach béid Kreesser fäerdeg.",
+    "waves": "Fuer béid Welle gläichzäiteg vun de baussenzege Punkten an d’Mëtt no. Follegt de Feiler.",
+    "spirals": "Fuer béid Spirale vun der Mëtt no baussen no. Follegt de Feiler.",
+    "peaks": "Fuer béid Reie vu Biergspëtzte vum Rand an d’Mëtt no. Follegt de Feiler.",
+    "hearts": "Fänk uewen an der Kerb un an zeechen déi zwee Häerzer no. Follegt de Feiler.",
+    "circles": "Fänk uewen no bannen un a maach béid Kreesser fäerdeg. Follegt de Feiler.",
     "dots": "Verbann d’Nopeschpunkte mat béiden Hänn vum Rand an d’Mëtt.",
-    "pictures": "Fänkt bei de Punkten un. Fuert béid Biller gläichzäiteg no, eng Linn no där anerer."
+    "pictures": "Fänkt bei de Punkten un. Follegt de Feiler. Zeechent béid Hällefte vum Bild gläichzäiteg. Molt fir d'éischt den Ëmress.",
+    "twins": "Fänkt bei de Punkten un. Follegt de Feiler. Molt déiselwecht Form gläichzäiteg op béide Säiten."
   },
   "level": "Schwieregkeet",
   "levels": ["Einfach", "Mëttel", "Schwéier"],
@@ -43,15 +45,16 @@
   "working": "PDF gëtt erstallt…",
   "error": "Probéier nach eng Kéier.",
   "help": "Sou üübs du",
-  "guide": "Sëtz bequem. Befesteg de Pabeier um Dësch. Hal an all Hand e Bläistëft. Zeeche gläichzäiteg lénks mat der lénkser Hand a riets mat der rietser, Rei fir Rei. Maach Pausen no Bedarf.",
+  "guide": "Sëtz bequem. Befesteg de Pabeier um Dësch. Hal an all Hand e Bläistëft. Zeeche gläichzäiteg lénks mat der lénkser Hand a riets mat der rietser, Linn fir Linn. Maach Pausen no Bedarf.",
   "medical": "D’Übunge ergänzen déi professionell Rehabilitatioun an ersetzen se net. Fro däi Reha-Team no passenden Übungen an dem richtegen Niveau.",
   "about": "Draw Again ass e gratis Projet fir d’Koordinatioun vun den Hänn. Famillen a Fachleit kënne sou vill Blieder ausdrécke wéi néideg. Keng Umeldung. D’Date bleiwen am Browser.",
   "rights": "Material ënner CC BY-NC-SA 4.0. Gesondheetsfachleit däerfen et a bezuelte Sëtzunge mat Patiente benotzen. Kommerzielle Weiderverkaf a Verbreedung fir Gewënn brauchen eng separat Erlabnis. Software ënner PolyForm Noncommercial 1.0.0.",
-  "contrib": "Maach eng Kopie op GitHub. Ergänz geometry.ts mat Übungen oder iwwersetz eng Kopie vu locales/en.json. Féier npm test an npm run build aus a maach e Pull Request op.",
+  "contrib": "Maach eng Kopie op GitHub. Ergänz pictures.ts / geometry.ts mat Übungen oder iwwersetz eng Kopie vu locales/en.json. Féier npm test an npm run build aus a maach e Pull Request op. D'Tester kontrolléiere all Zeechnung no de Schwieregkeetsreegelen an rules.ts.",
   "repo": "Projet op GitHub",
   "license": "Materiallizenz",
   "code": "Softwarelizenz",
   "single": "Wiel eng Übung fir d’Blat ze gesinn an erofzelueden.",
   "choose": "Wiel op d’mannst eng Übungszort.",
-  "close": "Zeréck bei d’Übungen"
+  "close": "Zeréck bei d’Übungen",
+  "hands": "Lénks Hand op der lénker Säit, riets Hand op der rietser Säit."
 }

@@ -14,19 +14,21 @@
     "hearts": "Dilên simetrîk",
     "circles": "Çember",
     "dots": "Xalan bi hev ve girêde",
-    "pictures": "Wêne",
+    "lines": "Xêz",
+    "shapes": "Şikl",
     "animals": "Heywan",
     "nature": "Xweza",
     "objects": "Tişt"
   },
   "tips": {
-    "waves": "Ji xalên derve dest pê bike û her du pêlan bi hev re ber bi navîn ve bişopîne.",
-    "spirals": "Her du spiralan ji navendê ber bi derve ve bişopîne.",
-    "peaks": "Bi her du destan ser û binê çiyan ji kêlekên derve ber bi navîn ve bişopîne.",
-    "hearts": "Ji kûrahiya jor dest pê bike û dorê li her du dilan bi hev re bigere.",
-    "circles": "Ji xalên jor ber bi hundir ve dest pê bike û her du çemberan temam bike.",
+    "waves": "Ji xalên derve dest pê bike û her du pêlan bi hev re ber bi navîn ve bişopîne. Li pey tîran here.",
+    "spirals": "Her du spiralan ji navendê ber bi derve ve bişopîne. Li pey tîran here.",
+    "peaks": "Bi her du destan ser û binê çiyan ji kêlekên derve ber bi navîn ve bişopîne. Li pey tîran here.",
+    "hearts": "Ji kûrahiya jor dest pê bike û dorê li her du dilan bi hev re bigere. Li pey tîran here.",
+    "circles": "Ji xalên jor ber bi hundir ve dest pê bike û her du çemberan temam bike. Li pey tîran here.",
     "dots": "Bi her du destan xalên li kêleka hev ji derve ber bi navîn ve bi hev ve girêde.",
-    "pictures": "Ji xalan dest pê bike. Her du wêneyan bi hev re, xêz bi xêz bişopîne."
+    "pictures": "Ji xalan dest pê bike. Li pey tîran here. Her du nîvên wêneyê bi hev re xêz bike. Pêşî xêza derve xêz bike.",
+    "twins": "Ji xalan dest pê bike. Li pey tîran here. Heman şeklî di heman demê de li her du aliyan xêz bike."
   },
   "level": "Ast",
   "levels": ["Destpêk", "Navîn", "Pêşketî"],
@@ -43,15 +45,16 @@
   "working": "PDF tê amadekirin…",
   "error": "Dîsa biceribîne.",
   "help": "Çawa rahênan bikî",
-  "guide": "Bi rehetî rûne. Kaxezê li ser masê sabît bike. Di her destekê de qelemekê bigire. Bi destê çepê li çepê û bi destê rastê li rastê di heman demê de rêz bi rêz xêz bike. Dema ku hewce be bêhna xwe vede.",
+  "guide": "Bi rehetî rûne. Kaxezê li ser masê sabît bike. Di her destekê de qelemekê bigire. Bi destê çepê li çepê û bi destê rastê li rastê di heman demê de xet bi xet xêz bike. Dema ku hewce be bêhna xwe vede.",
   "medical": "Ev rahênan piştgirî ne û cihê rehabîlîtasyona profesyonel nagirin. Li ser rahênan û asta guncaw bi pisporê xwe yê rehabîlîtasyonê re bişêwire.",
   "about": "Draw Again projeyeke belaş e ji bo pratîka hevrêziya destan. Malbat û pispor dikarin bi qasî ku hewce be çap bikin. Ne hewce ye ku tu xwe qeyd bikî. Dane di geroka te de dimînin.",
   "rights": "Materyal di bin lîsansa CC BY-NC-SA 4.0 de ne. Pisporên tenduristiyê dikarin wan di danişînên bi pere de bi nexweşan re bi kar bînin. Ji nû ve firotina bazirganî an belavkirina ji bo qezencê destûreke cuda dixwaze. Nermalav di bin PolyForm Noncommercial 1.0.0 de ye.",
-  "contrib": "Li GitHub kopiyekê çêke. Rahênanan li geometry.ts zêde bike an kopiyeke locales/en.json wergerîne. npm test û npm run build bimeşîne û pull request vekin.",
+  "contrib": "Li GitHub kopiyekê çêke. Rahênanan li pictures.ts / geometry.ts zêde bike an kopiyeke locales/en.json wergerîne. npm test û npm run build bimeşîne û pull request vekin. Test her wêneyî li gorî qaîdeyên dijwariyê yên di rules.ts de kontrol dikin.",
   "repo": "Proje li GitHub",
   "license": "Lîsansa materyalan",
   "code": "Lîsansa nermalavê",
   "single": "Ji bo dîtin û daxistina rûpelekê rahênanekê hilbijêre.",
   "choose": "Herî kêm cureyekî rahênanê hilbijêre.",
-  "close": "Vegere rahênanan"
+  "close": "Vegere rahênanan",
+  "hands": "Destê çepê li aliyê çepê, destê rastê li aliyê rastê."
 }

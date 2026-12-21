@@ -14,19 +14,21 @@
     "hearts": "Mitema mibale",
     "circles": "Bazingazinga",
     "dots": "Kangisá bapwɛ",
-    "pictures": "Bilili",
+    "lines": "Milɔngɔ",
+    "shapes": "Maponami",
     "animals": "Banyama",
     "nature": "Bozalisi",
     "objects": "Biloko"
   },
   "tips": {
-    "waves": "Landá mbonge mibale mbala moko longwa na mipanzi tii na katikati.",
-    "spirals": "Landá milɔngɔ mibale ya kobaluka longwa na katikati tii libándá.",
-    "peaks": "Landá milɔngɔ mibale ya bangomba longwa na mipanzi tii na katikati.",
-    "hearts": "Bandá na libulu ya likoló mpe landá mitema mibale.",
-    "circles": "Bandá likoló kende na kati mpe silisá bazingazinga mibale.",
+    "waves": "Landá mbonge mibale mbala moko longwa na mipanzi tii na katikati. Landa makonzi.",
+    "spirals": "Landá milɔngɔ mibale ya kobaluka longwa na katikati tii libándá. Landa makonzi.",
+    "peaks": "Landá milɔngɔ mibale ya bangomba longwa na mipanzi tii na katikati. Landa makonzi.",
+    "hearts": "Bandá na libulu ya likoló mpe landá mitema mibale. Landa makonzi.",
+    "circles": "Bandá likoló kende na kati mpe silisá bazingazinga mibale. Landa makonzi.",
     "dots": "Kangisá bapwɛ oyo elandani na mabɔkɔ mibale longwa na mipanzi tii na katikati.",
-    "pictures": "Bandá na bapwɛ. Landá bilili mibale mbala moko, molɔngɔ moko moko."
+    "pictures": "Bandá na bapwɛ. Landa makonzi. Benda ndambo mibale ya elili mbala moko. Salá liboso molɔngɔ ya libándá.",
+    "twins": "Bandá na bapwɛ. Landa makonzi. Salá elilingi moko na ngámbo nyonso mibale na mbala moko."
   },
   "level": "Nivo",
   "levels": ["Pɛtɛɛ", "Katikati", "Makasi"],
@@ -47,11 +49,12 @@
   "medical": "Bamekano oyo ezali lisalisi ya kobakisa. Ezwaka esika ya lisalisi ya bato ya mayele te. Tuná moto ya mayele na kozongisa makoki ya nzoto mpo na bamekano mpe nivo oyo ebongi na yo.",
   "about": "Draw Again ezali mosala ya ofele mpo na koyekola kosalela mabɔkɔ elongo. Mabota mpe basali ya bokɔlɔngɔnɔ bakoki konyata nkasa ndenge balingi. Komikomisa esengeli te. Makambo etikalaka na navigateur.",
   "rights": "Bisaleli na nse ya CC BY-NC-SA 4.0. Basali ya bokɔlɔngɔnɔ bakoki kosalela yango na babeli na bantango ya lisalisi ya kofuta. Kotɛka lisusu to kokabola mpo na litomba esɛngi ndingisa mosusu. Programme na nse ya PolyForm Noncommercial 1.0.0.",
-  "contrib": "Salá kopi na GitHub. Bakisá bamekano na geometry.ts to bongolá kopi ya locales/en.json. Salelá npm test mpe npm run build bongo fungolá pull request.",
+  "contrib": "Salá kopi na GitHub. Bakisá bamekano na pictures.ts / geometry.ts to bongolá kopi ya locales/en.json. Salelá npm test mpe npm run build bongo fungolá pull request. Bamekameka etalaka elilingi nyonso na mibeko ya bokasi oyo ezali na rules.ts.",
   "repo": "Mosala na GitHub",
   "license": "Ndingisa ya bisaleli",
   "code": "Ndingisa ya programme",
   "single": "Poná komeka moko mpo na kotala mpe kozwa lokasa.",
   "choose": "Poná ata lolenge moko.",
-  "close": "Zongá na bamekano"
+  "close": "Zongá na bamekano",
+  "hands": "Lobɔkɔ ya mwasi na ngámbo ya mwasi, lobɔkɔ ya mobali na ngámbo ya mobali."
 }

@@ -1,20 +1,32 @@
 import type { Point } from "./geometry.ts";
 
-// Hand-drawn pictures for bilateral tracing.
+// Hand-drawn pictures and shapes for drawing with both hands at once.
 //
-// Each picture is a list of layers. Layer 0 is the outline shown at every
-// difficulty. Layers 1 and 2 add details at the intermediate and advanced
-// levels. Every stroke is SVG path data (M, L, H, V, C, Q and Z, absolute or
-// relative) in any coordinate box; pictures are scaled to fit the page.
-// A stroke's first point gets the start dot, so begin strokes at the top or
-// on the outer side. Keep details large and few: these sheets are for people
-// rebuilding fine motor control.
-export const groups = ["animals", "nature", "objects"] as const;
-export type Group = (typeof groups)[number];
+// Layouts:
+// - "half" (default): one large symmetric picture. Only its left half is
+//   stored, in a box whose centre line is x = 50; the right half is its mirror
+//   image. Keep every point at x <= 47 so a gap stays for both pencils, and
+//   start outline strokes near the centre line at the top.
+// - "twin": a whole picture on the left and its mirror image on the right,
+//   for subjects that are not symmetric. Copies are smaller than halves, so
+//   twins start at intermediate. Each copy is at most 38 units wide, so draw
+//   twins round or upright to keep them large.
+// - "rows": a simple shape repeated in rows on both sides, like the circle
+//   pattern: 2 rows at beginner, 3 at intermediate and 4 at advanced.
+//
+// `from` is the easiest difficulty that shows the picture. Beginner pictures
+// have one smooth outline stroke with at most two sharp corners. `more` adds
+// large details at the intermediate (1) and advanced (2) levels. Strokes are
+// SVG path data (M, L, H, V, C, Q and Z, absolute or relative). Tests in
+// test.ts enforce these rules, minimum detail size and the centre gap.
+export type PictureGroup = "shapes" | "animals" | "nature" | "objects";
 export type Picture = {
   id: string;
-  group: Group;
-  layers: [string[], string[], string[]];
+  group: PictureGroup;
+  from: 0 | 1 | 2;
+  layout?: "half" | "twin" | "rows";
+  outline: string[];
+  more?: { 1?: string[]; 2?: string[] };
 };
 
 // A closed circle starting at its top, as four cubic Bézier arcs.
@@ -33,202 +45,246 @@ export const pictures: Picture[] = [
   {
     id: "butterfly",
     group: "animals",
-    layers: [
-      [
-        "M50 32 C42 8 8 2 8 26 C8 42 28 48 46 50 C26 54 10 66 16 82 C22 96 44 92 50 68 C56 92 78 96 84 82 C90 66 74 54 54 50 C72 48 92 42 92 26 C92 2 58 8 50 32 Z",
-      ],
-      ["M32 10 C40 14 44 20 47 30", "M68 10 C60 14 56 20 53 30"],
-      [circle(28, 27, 8), circle(72, 27, 8)],
+    from: 0,
+    outline: [
+      "M47 30 C40 6 6 2 6 26 C6 42 26 46 38 50 C42 52 42 56 38 58 C22 62 12 72 16 84 C22 98 42 94 47 74",
     ],
+    more: { 1: [circle(24, 26, 8)], 2: [circle(28, 76, 6)] },
   },
   {
-    id: "fish",
+    id: "ladybug",
     group: "animals",
-    layers: [
-      [
-        "M5 50 C20 22 56 20 72 44 L94 26 C88 42 88 58 94 74 L72 56 C56 80 20 78 5 50 Z",
-      ],
-      ["M38 32 C46 42 46 58 38 68"],
-      [circle(22, 44, 6), "M34 26 C40 14 52 12 60 18"],
-    ],
+    from: 1,
+    outline: ["M47 8 C38 8 32 12 30 18 C14 24 4 40 4 58 C4 82 24 96 47 96"],
+    more: {
+      1: [circle(24, 50, 9)],
+      2: [circle(26, 78, 7), "M30 18 C36 22 42 24 47 24"],
+    },
   },
   {
-    id: "bird",
+    id: "bear",
     group: "animals",
-    layers: [
-      [
-        "M4 34 L18 28 C20 12 40 10 46 26 C56 40 72 44 96 34 C88 56 78 70 56 76 C34 82 18 66 18 42 Z",
-      ],
-      ["M38 50 C54 44 68 48 74 58 C62 66 48 62 38 50 Z"],
-      [circle(31, 27, 5), "M44 79 L40 98", "M56 77 L57 98"],
+    from: 0,
+    outline: [
+      "M47 16 C38 16 30 18 24 22 C24 12 16 6 10 10 C4 14 4 24 12 30 C6 40 4 50 4 58 C4 80 22 94 47 94",
     ],
+    more: {
+      1: [circle(30, 46, 7)],
+      2: ["M47 58 C38 58 32 64 32 70 C32 78 40 82 47 82"],
+    },
   },
   {
-    id: "cat",
+    id: "bunny",
     group: "animals",
-    layers: [
-      [
-        "M20 32 L22 6 L42 22 C47 20 53 20 58 22 L78 6 L80 32 C92 50 86 84 50 88 C14 84 8 50 20 32 Z",
-      ],
-      [circle(37, 50, 7), circle(63, 50, 7)],
-      ["M38 66 C42 74 50 74 50 66 C50 74 58 74 62 66"],
+    from: 0,
+    outline: [
+      "M47 40 C42 38 38 38 34 39 C34 22 30 4 22 4 C14 4 12 22 16 42 C8 50 6 62 8 72 C12 88 28 96 47 96",
     ],
+    more: { 1: [circle(30, 60, 6.5)], 2: ["M34 80 L12 77"] },
   },
   {
     id: "owl",
     group: "animals",
-    layers: [
-      [
-        "M26 26 L20 4 L40 16 C46 14 54 14 60 16 L80 4 L74 26 C90 46 88 80 70 92 C60 98 40 98 30 92 C12 80 10 46 26 26 Z",
-      ],
-      [circle(38, 40, 11), circle(62, 40, 11)],
-      [
-        "M45 54 L50 64 L55 54",
-        "M22 56 C30 66 32 78 28 88",
-        "M78 56 C70 66 68 78 72 88",
-      ],
+    from: 1,
+    outline: [
+      "M47 20 C38 18 26 16 14 6 C16 18 14 26 10 34 C4 50 4 76 18 88 C28 96 40 98 47 98",
     ],
+    more: {
+      1: [circle(32, 40, 11)],
+      2: ["M12 54 C22 62 24 76 20 88", "M47 50 L40 55 L47 66"],
+    },
   },
   {
-    id: "snail",
+    id: "cat",
     group: "animals",
-    layers: [
-      [
-        "M60 12 C78 12 92 26 92 42 C92 58 78 70 60 70 C42 70 28 58 28 42 C28 26 42 12 60 12 Z",
-        "M4 84 C4 70 16 64 24 72 L28 78 L90 78 C96 78 96 88 90 88 L10 88 C6 88 4 87 4 84 Z",
-      ],
-      ["M60 42 C66 38 70 46 64 50 C54 56 46 44 52 34 C62 20 82 30 80 46"],
-      ["M12 68 L4 46", "M20 67 L22 44"],
+    from: 1,
+    outline: [
+      "M47 24 C40 22 32 22 26 24 L14 6 L12 32 C4 44 4 62 10 74 C18 90 32 94 47 94",
     ],
-  },
-  {
-    id: "tree",
-    group: "nature",
-    layers: [
-      [
-        "M42 98 L42 72 C20 76 4 62 12 46 C2 30 16 10 32 14 C38 0 62 0 68 14 C84 10 98 30 88 46 C96 62 80 76 58 72 L58 98 Z",
-      ],
-      ["M50 72 L50 44", "M50 58 L66 46"],
-      [circle(30, 38, 6), circle(72, 30, 6)],
-    ],
-  },
-  {
-    id: "tulip",
-    group: "nature",
-    layers: [
-      [
-        "M30 12 L40 28 L50 8 L60 28 L70 12 C76 34 72 54 50 58 C28 54 24 34 30 12 Z",
-      ],
-      ["M50 58 L50 98"],
-      [
-        "M50 90 C36 88 26 74 28 62 C42 66 50 76 50 90 Z",
-        "M50 90 C64 88 74 74 72 62 C58 66 50 76 50 90 Z",
-      ],
-    ],
-  },
-  {
-    id: "sun",
-    group: "nature",
-    layers: [
-      [circle(50, 50, 20)],
-      ["M50 2 L50 24", "M98 50 L76 50", "M50 98 L50 76", "M2 50 L24 50"],
-      ["M16 16 L32 32", "M84 16 L68 32", "M84 84 L68 68", "M16 84 L32 68"],
-    ],
-  },
-  {
-    id: "leaf",
-    group: "nature",
-    layers: [
-      ["M10 90 C10 42 40 10 90 10 C90 58 60 90 10 90 Z"],
-      ["M10 90 L72 28"],
-      ["M40 60 L40 34", "M40 60 L68 60"],
-    ],
-  },
-  {
-    id: "mushroom",
-    group: "nature",
-    layers: [
-      ["M30 56 L6 56 C6 14 94 14 94 56 L70 56 L72 94 L28 94 Z"],
-      [circle(32, 36, 7), circle(66, 32, 7)],
-      [],
-    ],
+    more: { 1: [circle(32, 50, 7)], 2: ["M34 70 L12 66"] },
   },
   {
     id: "apple",
     group: "nature",
-    layers: [
-      [
-        "M50 26 C36 12 8 18 10 50 C12 80 34 98 50 88 C66 98 88 80 90 50 C92 18 64 12 50 26 Z",
-      ],
-      ["M50 26 C50 16 52 8 56 2"],
-      ["M54 12 C62 0 78 2 82 6 C74 16 60 16 54 12 Z"],
-    ],
+    from: 0,
+    outline: ["M47 24 C36 12 6 16 6 48 C6 78 28 98 47 90"],
+    more: {
+      1: ["M44 8 C38 -2 26 -4 18 0 C24 8 34 12 44 8 Z"],
+      2: ["M16 42 C18 34 22 30 28 28"],
+    },
   },
   {
-    id: "cloud",
+    id: "sun",
     group: "nature",
-    layers: [
-      [
-        "M20 60 C4 60 4 38 20 38 C20 18 46 14 52 30 C60 16 86 20 82 40 C96 42 96 60 82 60 Z",
-      ],
-      ["M30 68 L24 92", "M70 68 L64 92"],
-      ["M50 68 L44 92"],
+    from: 0,
+    outline: ["M47 24 C32 24 22 36 22 50 C22 64 32 76 47 76"],
+    more: {
+      1: ["M2 50 L16 50", "M14 14 L25 25", "M14 86 L25 75"],
+      2: ["M34 60 C38 66 42 68 47 68"],
+    },
+  },
+  {
+    id: "tree",
+    group: "nature",
+    from: 0,
+    outline: [
+      "M47 6 C34 4 22 10 22 20 C10 20 4 30 6 42 C8 56 22 64 38 62 L38 96",
     ],
+    more: { 1: [circle(22, 38, 8)], 2: [circle(37, 24, 6.5)] },
+  },
+  {
+    id: "leaf",
+    group: "nature",
+    from: 0,
+    outline: ["M47 4 C30 22 10 44 10 64 C10 84 30 96 47 96"],
+    more: { 1: ["M46 74 L24 58"], 2: ["M46 48 L30 34"] },
+  },
+  {
+    id: "tulip",
+    group: "nature",
+    from: 1,
+    outline: [
+      "M47 10 L38 28 L24 10 C20 30 20 50 30 58 C36 62 42 64 46 64 L46 98",
+    ],
+    more: { 2: ["M46 92 C32 92 20 82 20 68 C32 70 38 86 46 92 Z"] },
+  },
+  {
+    id: "mushroom",
+    group: "nature",
+    from: 1,
+    outline: [
+      "M47 14 C24 14 4 30 4 50 C4 54 8 56 30 56 C30 70 28 84 32 94 L47 94",
+    ],
+    more: { 1: [circle(28, 36, 7)] },
+  },
+  {
+    id: "pine",
+    group: "nature",
+    from: 2,
+    outline: ["M47 4 L24 34 L36 34 L14 64 L30 64 L8 92 L47 92"],
   },
   {
     id: "house",
     group: "objects",
-    layers: [
-      ["M16 96 L16 46 L50 14 L84 46 L84 96 Z"],
-      ["M42 96 L42 70 L58 70 L58 96"],
-      ["M22 54 L36 54 L36 66 L22 66 Z", "M64 54 L78 54 L78 66 L64 66 Z"],
-    ],
-  },
-  {
-    id: "cup",
-    group: "objects",
-    layers: [
-      ["M14 30 L80 30 L74 86 C73 92 68 96 62 96 L32 96 C26 96 21 92 20 86 Z"],
-      ["M78 44 C98 44 98 74 75 74"],
-      ["M36 22 C30 14 42 8 36 0", "M56 22 C50 14 62 8 56 0"],
-    ],
-  },
-  {
-    id: "umbrella",
-    group: "objects",
-    layers: [
-      [
-        "M4 52 C4 16 96 16 96 52 C88 46 80 46 73 52 C66 46 58 46 50 52 C42 46 34 46 27 52 C20 46 12 46 4 52 Z",
-        "M50 52 L50 90 C50 100 36 100 36 90",
-      ],
-      ["M50 25 C38 32 30 42 27 50", "M50 25 C62 32 70 42 73 50"],
-      [],
-    ],
-  },
-  {
-    id: "boat",
-    group: "objects",
-    layers: [
-      ["M4 62 L96 62 L80 88 L20 88 Z", "M54 54 L54 8 L88 54 Z"],
-      ["M46 54 L46 18 L16 54 Z"],
-      ["M4 100 C16 94 28 106 40 100 C52 94 64 106 76 100 C84 96 92 98 96 100"],
-    ],
+    from: 0,
+    outline: ["M47 12 L16 42 L16 96 L47 96"],
+    more: {
+      1: ["M47 66 L38 66 L38 96"],
+      2: ["M22 52 L34 52 L34 64 L22 64 Z"],
+    },
   },
   {
     id: "balloon",
     group: "objects",
-    layers: [
-      [
-        "M50 8 C80 8 90 34 82 56 C74 72 58 80 50 82 C42 80 26 72 18 56 C10 34 20 8 50 8 Z",
-      ],
-      ["M50 82 C40 94 60 104 50 116"],
-      ["M30 34 C32 26 38 20 46 18"],
+    from: 0,
+    outline: ["M47 8 C20 8 8 30 12 50 C16 70 34 80 44 84 L40 92 L47 92"],
+    more: { 1: ["M24 34 C26 26 32 20 40 18"] },
+  },
+  {
+    id: "kite",
+    group: "objects",
+    from: 0,
+    outline: ["M47 6 L14 40 L47 94"],
+    more: {
+      1: ["M46 40 L16 40"],
+    },
+  },
+  {
+    id: "vase",
+    group: "objects",
+    from: 0,
+    outline: ["M47 10 L32 10 C32 28 10 40 10 64 C10 84 26 96 47 96"],
+    more: { 1: ["M46 60 L11 60"], 2: ["M46 74 L13 74"] },
+  },
+  {
+    id: "bell",
+    group: "objects",
+    from: 1,
+    outline: ["M47 10 C34 10 26 20 24 36 C22 58 18 68 6 78 L47 78"],
+    more: { 1: ["M47 84 C40 84 36 87 36 91 C36 95 40 98 47 98"] },
+  },
+  {
+    id: "rocket",
+    group: "objects",
+    from: 2,
+    outline: ["M47 4 C38 12 30 26 30 42 L30 76 L14 92 L30 92 L32 86 L47 86"],
+    more: { 2: ["M47 34 C38 34 34 40 34 46 C34 52 38 58 47 58"] },
+  },
+  // Shapes in rows, in the order children usually learn to copy them.
+  {
+    id: "cross",
+    group: "shapes",
+    from: 0,
+    layout: "rows",
+    outline: ["M50 0 L50 100", "M0 50 L100 50"],
+  },
+  {
+    id: "square",
+    group: "shapes",
+    from: 1,
+    layout: "rows",
+    outline: ["M0 0 L100 0 L100 100 L0 100 Z"],
+  },
+  {
+    id: "triangle",
+    group: "shapes",
+    from: 1,
+    layout: "rows",
+    outline: ["M50 0 L100 90 L0 90 Z"],
+  },
+  {
+    id: "diamond",
+    group: "shapes",
+    from: 2,
+    layout: "rows",
+    outline: ["M50 0 L80 50 L50 100 L20 50 Z"],
+  },
+  // One-sided subjects, drawn as a picture and its mirror image.
+  {
+    id: "fish",
+    group: "animals",
+    from: 1,
+    layout: "twin",
+    outline: [
+      "M32 14 C48 14 62 26 64 40 C62 54 48 66 32 66 C24 66 18 62 14 56 L2 72 L2 8 L14 24 C18 18 24 14 32 14 Z",
     ],
+    more: { 1: ["M44 26 C50 34 50 46 44 54"] },
+  },
+
+  {
+    id: "bird",
+    group: "animals",
+    from: 1,
+    layout: "twin",
+    outline: [
+      "M28 4 C38 4 44 10 45 18 L54 24 L45 30 C44 32 42 34 40 36 C52 44 56 58 50 72 C44 86 28 90 16 84 C8 80 4 70 6 58 C8 48 14 40 20 36 C14 32 12 24 13 18 C14 10 20 4 28 4 Z",
+    ],
+    more: { 2: ["M20 54 C30 48 42 52 46 62 C38 70 26 66 20 54 Z"] },
+  },
+
+  {
+    id: "cup",
+    group: "objects",
+    from: 1,
+    layout: "twin",
+    outline: [
+      "M8 10 L52 10 L52 88 C52 94 48 98 42 98 L18 98 C12 98 8 94 8 88 Z",
+    ],
+    more: { 1: ["M52 30 C70 30 70 66 52 66"] },
+  },
+
+  {
+    id: "boat",
+    group: "objects",
+    from: 2,
+    layout: "twin",
+    outline: ["M10 74 L70 74 L60 92 L20 92 Z", "M38 66 L72 66 L38 14 Z"],
   },
 ];
 
-export const pictureIds = (group: Group) =>
-  pictures.filter((p) => p.group === group).map((p) => p.id);
+// Pictures of a group available at a difficulty level.
+export const pictureIds = (group: string, level = 2) =>
+  pictures.filter((p) => p.group === group && p.from <= level).map((p) => p.id);
 export const findPicture = (id: string) => pictures.find((p) => p.id === id)!;
 
 // Flatten SVG path data into polylines, one per subpath.
@@ -314,23 +370,69 @@ export function flatten(d: string, step = 1): Point[][] {
 }
 
 export type Box = { x: number; y: number; w: number; h: number };
-// Strokes of a picture up to a difficulty level, scaled to fill the box, so
-// beginner outlines are drawn as large as possible.
-export function fitPicture(picture: Picture, level: number, box: Box) {
-  const strokes = picture.layers.slice(0, level + 1).flat();
+const strokesAt = (picture: Picture, level: number) =>
+  picture.layout === "rows"
+    ? picture.outline
+    : [
+        ...picture.outline,
+        ...(level >= 1 ? (picture.more?.[1] ?? []) : []),
+        ...(level >= 2 ? (picture.more?.[2] ?? []) : []),
+      ];
+function bounds(strokes: string[]) {
   const all = strokes.flatMap((d) => flatten(d)).flat();
   const xs = all.map((p) => p[0]),
     ys = all.map((p) => p[1]);
-  const [x0, x1, y0, y1] = [
-    Math.min(...xs),
-    Math.max(...xs),
-    Math.min(...ys),
-    Math.max(...ys),
-  ];
+  return [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
+}
+// Whole strokes scaled to fit a box, centred, keeping their proportions.
+function fitWhole(strokes: string[], box: Box) {
+  const [x0, x1, y0, y1] = bounds(strokes);
   const s = Math.min(box.w / (x1 - x0), box.h / (y1 - y0)),
     dx = box.x + (box.w - (x1 - x0) * s) / 2 - x0 * s,
     dy = box.y + (box.h - (y1 - y0) * s) / 2 - y0 * s;
   return strokes
     .flatMap((d) => flatten(d, 0.6 / s))
     .map((line) => line.map(([px, py]): Point => [dx + px * s, dy + py * s]));
+}
+// Left-half strokes of a symmetric picture, with their mirror images, scaled
+// to fill the box around its vertical centre line. Each level is fitted on
+// its own so beginner outlines are as large as possible.
+export function fitPicture(picture: Picture, level: number, box: Box) {
+  const strokes = strokesAt(picture, level);
+  const [x0, , y0, y1] = bounds(strokes);
+  const s = Math.min(box.w / 2 / (50 - x0), box.h / (y1 - y0)),
+    mid = box.x + box.w / 2,
+    top = box.y + (box.h - (y1 - y0) * s) / 2;
+  return strokes
+    .flatMap((d) => flatten(d, 0.6 / s))
+    .map((line) => {
+      const left = line.map(([px, py]): Point => [
+        mid - (50 - px) * s,
+        top + (py - y0) * s,
+      ]);
+      return [left, left.map(([x, y]): Point => [2 * mid - x, y])];
+    });
+}
+// Paired left and mirrored right paths on the 100 by 120 page area.
+export function picturePaths(picture: Picture, level: number): Point[][] {
+  const left =
+    picture.layout === "twin"
+      ? fitWhole(strokesAt(picture, level), { x: 6, y: 12, w: 38, h: 96 })
+      : picture.layout === "rows"
+        ? Array.from({ length: 2 + level }, (_, r) => {
+            const h = 120 / (2 + level);
+            return fitWhole(picture.outline, {
+              x: 9,
+              y: r * h + h * 0.14,
+              w: 32,
+              h: h * 0.72,
+            });
+          }).flat()
+        : null;
+  if (!left)
+    return fitPicture(picture, level, { x: 7, y: 8, w: 86, h: 104 }).flat();
+  return left.flatMap((line) => [
+    line,
+    line.map(([x, y]): Point => [100 - x, y]),
+  ]);
 }

@@ -14,19 +14,21 @@
     "hearts": "Inimi în oglindă",
     "circles": "Cercuri",
     "dots": "Unește punctele",
-    "pictures": "Imagini",
+    "lines": "Linii",
+    "shapes": "Forme",
     "animals": "Animale",
     "nature": "Natură",
     "objects": "Obiecte"
   },
   "tips": {
-    "waves": "Urmează ambele valuri simultan de la margini spre mijloc.",
-    "spirals": "Trasează ambele spirale din centru spre exterior.",
-    "peaks": "Urmează ambele șiruri de vârfuri de la margini spre mijloc.",
-    "hearts": "Conturează ambele inimi pornind din adâncitura de sus.",
-    "circles": "Pornește de sus spre interior și închide ambele cercuri.",
+    "waves": "Urmează ambele valuri simultan de la margini spre mijloc. Urmați săgețile.",
+    "spirals": "Trasează ambele spirale din centru spre exterior. Urmați săgețile.",
+    "peaks": "Urmează ambele șiruri de vârfuri de la margini spre mijloc. Urmați săgețile.",
+    "hearts": "Conturează ambele inimi pornind din adâncitura de sus. Urmați săgețile.",
+    "circles": "Pornește de sus spre interior și închide ambele cercuri. Urmați săgețile.",
     "dots": "Unește punctele vecine cu ambele mâini de la margini spre mijloc.",
-    "pictures": "Începe de la puncte. Urmează ambele imagini simultan, linie cu linie."
+    "pictures": "Începe de la puncte. Urmați săgețile. Desenează simultan ambele jumătăți ale imaginii. Desenați mai întâi conturul.",
+    "twins": "Începe de la puncte. Urmați săgețile. Desenați aceeași formă pe ambele părți în același timp."
   },
   "level": "Dificultate",
   "levels": ["Începător", "Mediu", "Avansat"],
@@ -43,15 +45,16 @@
   "working": "Se creează PDF…",
   "error": "Încearcă din nou.",
   "help": "Cum exersezi",
-  "guide": "Așază-te comod. Fixează foaia pe masă. Ia câte un creion în fiecare mână. Desenează simultan cu stânga în stânga și cu dreapta în dreapta, rând cu rând. Ia pauze la nevoie.",
+  "guide": "Așază-te comod. Fixează foaia pe masă. Ia câte un creion în fiecare mână. Desenează simultan cu stânga în stânga și cu dreapta în dreapta, linie cu linie. Ia pauze la nevoie.",
   "medical": "Exercițiile completează recuperarea profesională fără a o înlocui. Consultă specialistul în recuperare pentru alegerea exercițiilor și a nivelului.",
   "about": "Draw Again este un proiect gratuit pentru coordonarea mâinilor. Familia și specialiștii pot tipări oricâte foi. Fără cont. Datele rămân în browser.",
   "rights": "Materiale sub CC BY-NC-SA 4.0. Personalul medical le poate folosi cu pacienții în ședințe plătite. Revânzarea comercială și redistribuirea contra cost necesită acord separat. Software sub PolyForm Noncommercial 1.0.0.",
-  "contrib": "Creează un fork pe GitHub. Adaugă exerciții în geometry.ts sau tradu o copie a en.json. Rulează npm test și npm run build și deschide un pull request.",
+  "contrib": "Creează un fork pe GitHub. Adaugă exerciții în pictures.ts / geometry.ts sau tradu o copie a en.json. Rulează npm test și npm run build și deschide un pull request. Testele verifică fiecare desen după regulile de dificultate din rules.ts.",
   "repo": "Proiect pe GitHub",
   "license": "Licența materialelor",
   "code": "Licența software",
   "single": "Alege un exercițiu pentru a vedea și descărca fișa.",
   "choose": "Alege cel puțin un tip de exercițiu.",
-  "close": "Înapoi la exerciții"
+  "close": "Înapoi la exerciții",
+  "hands": "Mâna stângă pe partea stângă, mâna dreaptă pe partea dreaptă."
 }

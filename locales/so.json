@@ -14,19 +14,21 @@
     "hearts": "Laba qalbi",
     "circles": "Goobo",
     "dots": "Isku xir dhibcaha",
-    "pictures": "Sawirro",
+    "lines": "Xariiqyo",
+    "shapes": "Qaabab",
     "animals": "Xayawaan",
     "nature": "Dabiici",
     "objects": "Alaab"
   },
   "tips": {
-    "waves": "Labada hir isku mar ka raac geesaha ilaa bartamaha.",
-    "spirals": "Labada wareeg ee duuban ka raac bartamaha ilaa bannaanka.",
-    "peaks": "Labada saf ee buuraha ka raac geesaha ilaa bartamaha.",
-    "hearts": "Raac labada qalbi adigoo ka bilaabaya godka sare.",
-    "circles": "Ka bilow korka oo gudaha u dhaqaaq, kadibna dhammaystir labada goobood.",
+    "waves": "Labada hir isku mar ka raac geesaha ilaa bartamaha. Raac fallaadhaha.",
+    "spirals": "Labada wareeg ee duuban ka raac bartamaha ilaa bannaanka. Raac fallaadhaha.",
+    "peaks": "Labada saf ee buuraha ka raac geesaha ilaa bartamaha. Raac fallaadhaha.",
+    "hearts": "Raac labada qalbi adigoo ka bilaabaya godka sare. Raac fallaadhaha.",
+    "circles": "Ka bilow korka oo gudaha u dhaqaaq, kadibna dhammaystir labada goobood. Raac fallaadhaha.",
     "dots": "Labada gacmood ku xir dhibcaha isku xiga geesaha ilaa bartamaha.",
-    "pictures": "Ka bilow dhibcaha. Labada sawir isku mar raac, xariiq xariiq."
+    "pictures": "Ka bilow dhibcaha. Raac fallaadhaha. Isku mar sawir labada bar ee sawirka. Marka hore sawir xariiqda dibadda.",
+    "twins": "Ka bilow dhibcaha. Raac fallaadhaha. Isku mar ku sawir qaab isku mid ah labada dhinac."
   },
   "level": "Heer",
   "levels": ["Fudud", "Dhexdhexaad", "Adag"],
@@ -43,15 +45,16 @@
   "working": "Diyaarinta PDF…",
   "error": "Mar kale isku day.",
   "help": "Habka tababarka",
-  "guide": "Si raaxo leh u fadhiiso. Warqadda miiska ku dheji. Gacan kasta qalin ku qabo. Isku mar bidixda ku sawir dhinaca bidix, midigtana dhinaca midig, safba mar. Naso marka loo baahdo.",
+  "guide": "Si raaxo leh u fadhiiso. Warqadda miiska ku dheji. Gacan kasta qalin ku qabo. Isku mar bidixda ku sawir dhinaca bidix, midigtana dhinaca midig, xarriiq kasta mar. Naso marka loo baahdo.",
   "medical": "Layliyadani waa kaabis mana beddelaan baxnaaninta xirfadeed. Kala tasho khabiirka baxnaaninta layliga iyo heerka kugu habboon.",
   "about": "Draw Again waa mashruuc bilaash ah oo lagu tababaro wada shaqaynta gacmaha. Qoysaska iyo xirfadlayaasha ayaa daabacan kara inta loo baahan yahay. Diiwaangelin ma jirto. Xogtu waxay ku jirtaa biraawsarka.",
   "rights": "Agabka waxaa khuseeya CC BY-NC-SA 4.0. Shaqaalaha caafimaadku waxay bukaannada kula isticmaali karaan kulamo lacag leh. Dib u iibinta ganacsi ama qaybinta faa’iido doonka ah waxay u baahan tahay oggolaansho gaar ah. Barnaamijku wuxuu hoos yimaadaa PolyForm Noncommercial 1.0.0.",
-  "contrib": "Nuqul ka samee GitHub. Layliyo ku dar geometry.ts ama turjun nuqulka locales/en.json. Orod npm test iyo npm run build kadib fur pull request.",
+  "contrib": "Nuqul ka samee GitHub. Layliyo ku dar pictures.ts / geometry.ts ama turjun nuqulka locales/en.json. Orod npm test iyo npm run build kadib fur pull request. Tijaabooyinku waxay hubiyaan sawir kasta iyagoo raacaya xeerarka adkaanta ee rules.ts.",
   "repo": "Mashruuca GitHub",
   "license": "Ruqsadda agabka",
   "code": "Ruqsadda barnaamijka",
   "single": "Dooro layli si aad u aragto una soo dejiso bogga.",
   "choose": "Dooro ugu yaraan hal nooc oo layli ah.",
-  "close": "Ku noqo layliyada"
+  "close": "Ku noqo layliyada",
+  "hands": "Gacanta bidix dhinaca bidix, gacanta midig dhinaca midig."
 }

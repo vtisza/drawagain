@@ -14,19 +14,21 @@
     "hearts": "Ɓerɗe ɗiɗi",
     "circles": "Mbiloodi",
     "dots": "Jokku toɓɓe",
-    "pictures": "Nataale",
+    "lines": "Diidi",
+    "shapes": "Mbaadiiji",
     "animals": "Kulle",
     "nature": "Aduna",
     "objects": "Kuuje"
   },
   "tips": {
-    "waves": "Rew e ɓoggi ndiyam ɗiɗi ɗii e sahaa gooto gila e seraaji haa e hakkunde.",
-    "spirals": "Rew e diiwe kurmitiiɗe ɗiɗi ɗee gila e hakkunde haa boowal.",
-    "peaks": "Rew e gorol kaaƴe kala gila e seraaji haa e hakkunde.",
-    "hearts": "Fuɗɗo e woɗɗere dow ndee kadi rew e ɓerɗe ɗiɗi ɗee.",
-    "circles": "Fuɗɗo dow faade nder kadi timmin mbiloodi ɗiɗi ɗii.",
+    "waves": "Rew e ɓoggi ndiyam ɗiɗi ɗii e sahaa gooto gila e seraaji haa e hakkunde. Rewu tuggorɗe ɗee.",
+    "spirals": "Rew e diiwe kurmitiiɗe ɗiɗi ɗee gila e hakkunde haa boowal. Rewu tuggorɗe ɗee.",
+    "peaks": "Rew e gorol kaaƴe kala gila e seraaji haa e hakkunde. Rewu tuggorɗe ɗee.",
+    "hearts": "Fuɗɗo e woɗɗere dow ndee kadi rew e ɓerɗe ɗiɗi ɗee. Rewu tuggorɗe ɗee.",
+    "circles": "Fuɗɗo dow faade nder kadi timmin mbiloodi ɗiɗi ɗii. Rewu tuggorɗe ɗee.",
     "dots": "Huutoro juuɗe ɗiɗi ngam jokkude toɓɓe dennduɗe gila e seraaji haa e hakkunde.",
-    "pictures": "Fuɗɗo e toɓɓe ɗee. Rew e nataale ɗiɗi ɗee e sahaa gooto, diidol gooto e gooto."
+    "pictures": "Fuɗɗo e toɓɓe ɗee. Rewu tuggorɗe ɗee. Natto feccere ɗiɗi natal ngal e sahaa gooto. Natu taariindi ndi ɓuri adaade.",
+    "twins": "Fuɗɗo e toɓɓe ɗee. Rewu tuggorɗe ɗee. Natu mbaadi gooto e kombi ɗiɗi ɗii e sahaa gooto."
   },
   "level": "Daraja",
   "levels": ["Hoyɗum", "Hakkunde", "Saɗtudum"],
@@ -43,15 +45,16 @@
   "working": "Heɓnugol PDF…",
   "error": "Eto kadi.",
   "help": "No gollirtaa",
-  "guide": "Jooɗo no moƴƴi. Ɗakku kayit ngal e taabal. Joggo kalam gootum e junngo kala. Nattin e sahaa gooto, nano e nano, ñaamo e ñaamo, gorol gootol kala. Foof no haajaa.",
+  "guide": "Jooɗo no moƴƴi. Ɗakku kayit ngal e taabal. Joggo kalam gootum e junngo kala. Nattin e sahaa gooto, nano e nano, ñaamo e ñaamo, diidol gootol kala. Foof no haajaa.",
   "medical": "Ɗee golle ko ballal tan, ɗe lomtinaani cellal ngal moƴƴinoowo ɓandu hokki. Naamno gollotooɗo cellal maa baɗte golle e daraja jaaɓɗo e maa.",
   "about": "Draw Again ko gollal ngal njobetaake ngam ekkitaade huutoraade juuɗe ɗiɗi. Galleeji e gollotooɓe cellal mbaawi winndude e kayit no haaji. Alaa winnditagol. Humpito ngonata e navigateur maa.",
   "rights": "Kuutorɗe ɗee ngoni ley CC BY-NC-SA 4.0. Gollotooɓe cellal mbaawi huutoraade ɗe e ñawɓe e nder golle ɗe njobete. Yeeytugol walla saakde ngam heɓde nafoore ina waɗɗii yamiroore woɗnde. Topirde ndee woni ley PolyForm Noncommercial 1.0.0.",
-  "contrib": "Sos koppi e GitHub. Ɓeydu golle e geometry.ts walla firo koppi locales/en.json. Hurmin npm test e npm run build kadi uddit pull request.",
+  "contrib": "Sos koppi e GitHub. Ɓeydu golle e pictures.ts / geometry.ts walla firo koppi locales/en.json. Hurmin npm test e npm run build kadi uddit pull request. Ƴeewndooji ɗii ƴeewta natal kala e sarɗiiji saɗeende ɗi woni e rules.ts.",
   "repo": "Gollal e GitHub",
   "license": "Yamiroore kuutorɗe",
   "code": "Yamiroore topirde",
   "single": "Suɓo gollal ngam yiyde e aawtaade hello.",
   "choose": "Suɓo ko famɗi sifaa gooto.",
-  "close": "Rutto to golle"
+  "close": "Rutto to golle",
+  "hands": "Junngo nano e bange nano, junngo ñaamo e bange ñaamo."
 }

@@ -20,19 +20,21 @@
     "hearts": "Yate veibasai",
     "circles": "Mokimokiti",
     "dots": "Semata na digo",
-    "pictures": "Ivakatakilakila",
+    "lines": "Laini",
+    "shapes": "Ivakarau",
     "animals": "Manumanu",
     "nature": "Veibulibuli",
     "objects": "Iyaya"
   },
   "tips": {
-    "waves": "Muria vata na biau ruarua mai na tutu ki lomadonu.",
-    "spirals": "Muria na wiriwiri ruarua mai lomadonu ki tautuba.",
-    "peaks": "Muria na iyatu delana ruarua mai na tutu ki lomadonu.",
-    "hearts": "Muria na yate ruarua mai na qara e cake.",
-    "circles": "Tekivu mai cake ki loma ka vakaotia na mokimokiti ruarua.",
+    "waves": "Muria vata na biau ruarua mai na tutu ki lomadonu. Muria na vakatakilakila.",
+    "spirals": "Muria na wiriwiri ruarua mai lomadonu ki tautuba. Muria na vakatakilakila.",
+    "peaks": "Muria na iyatu delana ruarua mai na tutu ki lomadonu. Muria na vakatakilakila.",
+    "hearts": "Muria na yate ruarua mai na qara e cake. Muria na vakatakilakila.",
+    "circles": "Tekivu mai cake ki loma ka vakaotia na mokimokiti ruarua. Muria na vakatakilakila.",
     "dots": "Semata na digo veitaravi ena liga ruarua mai na tutu ki lomadonu.",
-    "pictures": "Tekivu ena digo. Muria vata na ivakatakilakila ruarua, e dua na laini ena dua na gauna."
+    "pictures": "Tekivu ena digo. Muria na vakatakilakila. Droinitaka vata na veimama ruarua ni ivakatakilakila. Droinitaka eliu na iyalayala.",
+    "twins": "Tekivu ena digo. Muria na vakatakilakila. Droinitaka na ivakarau vata ga e na yasana ruarua e na gauna vata."
   },
   "level": "iVakatagedegede",
   "levels": ["Rawarawa", "Veimama", "Dredre"],
@@ -49,15 +51,16 @@
   "working": "Vakarautaki na PDF…",
   "error": "Tovolea tale.",
   "help": "iValavala ni vakatovotovo",
-  "guide": "Dabe vakacegu. Vakabira na pepa ena teveli. Taura e dua na penikau ena liga yadua. Droini vata ena imawi e mawi kei na imatau e matau, dua na iyatu ena dua na gauna. Cegu ni gadrevi.",
+  "guide": "Dabe vakacegu. Vakabira na pepa ena teveli. Taura e dua na penikau ena liga yadua. Droini vata ena imawi e mawi kei na imatau e matau, dua na laini ena dua na gauna. Cegu ni gadrevi.",
   "medical": "Na vakatovotovo oqo e ikuri wale ga, e sega ni sosomitaka na veiqaravi ni kena dau. Taroga na dauveivakabulai me baleta na vakatovotovo kei na ivakatagedegede e ganiti iko.",
   "about": "Na Draw Again e sasaga sega ni saumi me cakacaka vata na liga. E rawa ni ra tabaka na vuvale kei ira na vakailesilesi ni bula. Sega ni gadrevi na volayaca. E tiko ga na itukutuku ena browser.",
   "rights": "Na iyaya e vauci ena CC BY-NC-SA 4.0. E rawa ni ra vakayagataka na vakailesilesi ni bula kei ira na tauvimate ena veiqaravi saumi. E gadrevi na veivakadonui tani me volitaki tale se veisoliyaki me rawati kina na ilavo. Polokaramu ena PolyForm Noncommercial 1.0.0.",
-  "contrib": "Cakava e dua na ilavelave ena GitHub. Kuria na vakatovotovo ena geometry.ts se vakadewataka na ilavelave ni en.json. Vakayacora na npm test kei na npm run build qai dolava e dua na pull request.",
+  "contrib": "Cakava e dua na ilavelave ena GitHub. Kuria na vakatovotovo ena pictures.ts / geometry.ts se vakadewataka na ilavelave ni en.json. Vakayacora na npm test kei na npm run build qai dolava e dua na pull request. Na vakatovotovo e vakadikeva na droini kece me vaka na lawa ni dredre e na rules.ts.",
   "repo": "Sasaga ena GitHub",
   "license": "Laiseni ni iyaya",
   "code": "Laiseni ni polokaramu",
   "single": "Digitaka e dua na vakatovotovo mo raica ka lavetaka.",
   "choose": "Digitaka e dua se sivia na mataqali vakatovotovo.",
-  "close": "Lesu ki na vakatovotovo"
+  "close": "Lesu ki na vakatovotovo",
+  "hands": "Liga mawi e na yasana mawi, liga matau e na yasana matau."
 }

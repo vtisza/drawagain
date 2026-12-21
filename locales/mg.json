@@ -20,19 +20,21 @@
     "hearts": "Fo roa mifampitaratra",
     "circles": "Faribolana",
     "dots": "Ampifandraiso ny teboka",
-    "pictures": "Sary",
+    "lines": "Tsipika",
+    "shapes": "Endrika",
     "animals": "Biby",
     "nature": "Natiora",
     "objects": "Zavatra"
   },
   "tips": {
-    "waves": "Araho miaraka ny onja roa avy eny amin’ny sisiny mankany afovoany.",
-    "spirals": "Araho ny tsipika roa mihodina avy eo afovoany mankany ivelany.",
-    "peaks": "Araho ny laharana roa misy tendrombohitra avy eny amin’ny sisiny mankany afovoany.",
-    "hearts": "Atombohy eo amin’ny lempona ambony ary araho ny fo roa.",
-    "circles": "Atombohy eny ambony mankany anatiny ary fenoy ny faribolana roa.",
+    "waves": "Araho miaraka ny onja roa avy eny amin’ny sisiny mankany afovoany. Araho ireo zana-tsipìka.",
+    "spirals": "Araho ny tsipika roa mihodina avy eo afovoany mankany ivelany. Araho ireo zana-tsipìka.",
+    "peaks": "Araho ny laharana roa misy tendrombohitra avy eny amin’ny sisiny mankany afovoany. Araho ireo zana-tsipìka.",
+    "hearts": "Atombohy eo amin’ny lempona ambony ary araho ny fo roa. Araho ireo zana-tsipìka.",
+    "circles": "Atombohy eny ambony mankany anatiny ary fenoy ny faribolana roa. Araho ireo zana-tsipìka.",
     "dots": "Ampifandraiso amin’ny tanana roa ny teboka mifanakaiky avy eny amin’ny sisiny mankany afovoany.",
-    "pictures": "Manomboha amin’ny teboka. Araho miaraka ny sary roa, tsipika iray isaky ny mandeha."
+    "pictures": "Manomboha amin’ny teboka. Araho ireo zana-tsipìka. Saory miaraka ny antsasany roa amin’ny sary. Sorohy aloha ny sisiny ivelany.",
+    "twins": "Manomboha amin’ny teboka. Araho ireo zana-tsipìka. Sario amin'ny andaniny roa miaraka ny endrika mitovy."
   },
   "level": "Haavo",
   "levels": ["Mora", "Antonony", "Sarotra"],
@@ -53,11 +55,12 @@
   "medical": "Fanampiny ihany ireo fanazaran-tena ireo fa tsy misolo ny fanarenana ataon’ny matihanina. Anontanio ny manam-pahaizana momba ny fanarenana ny fanazaran-tena sy haavo mety aminao.",
   "about": "Draw Again dia tetikasa maimaimpoana hanazarana ny tanana hiara-miasa. Afaka manao pirinty araka izay ilaina ny fianakaviana sy ny mpitsabo. Tsy mila misoratra anarana. Mijanona ao amin’ny navigateur ny angona.",
   "rights": "Ny fitaovana dia eo ambanin’ny CC BY-NC-SA 4.0. Afaka mampiasa azy miaraka amin’ny marary amin’ny fitsaboana andoavam-bola ny mpitsabo. Mila alalana manokana ny fivarotana indray na fizarana hahazoam-bola. Ny rindranasa dia eo ambanin’ny PolyForm Noncommercial 1.0.0.",
-  "contrib": "Mamoròna dika mitovy ao amin’ny GitHub. Ampio fanazaran-tena ao amin’ny geometry.ts na adikao ny dikan’ny locales/en.json. Alefaso npm test sy npm run build ary sokafy ny pull request.",
+  "contrib": "Mamoròna dika mitovy ao amin’ny GitHub. Ampio fanazaran-tena ao amin’ny pictures.ts / geometry.ts na adikao ny dikan’ny locales/en.json. Alefaso npm test sy npm run build ary sokafy ny pull request. Ny fitsapana dia manamarina ny sary tsirairay araka ny fitsipika momba ny hasarotana ao amin'ny rules.ts.",
   "repo": "Tetikasa ao amin’ny GitHub",
   "license": "Fahazoan-dalana amin’ny fitaovana",
   "code": "Fahazoan-dalana amin’ny rindranasa",
   "single": "Misafidiana fanazaran-tena hijerena sy hisintonana pejy.",
   "choose": "Misafidiana karazany iray farafahakeliny.",
-  "close": "Hiverina amin’ny fanazaran-tena"
+  "close": "Hiverina amin’ny fanazaran-tena",
+  "hands": "Tanana havia eo amin'ny ilany havia, tanana havanana eo amin'ny ilany havanana."
 }

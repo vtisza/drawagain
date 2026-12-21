@@ -20,19 +20,21 @@
     "hearts": "Sirdis spoguļattēlā",
     "circles": "Apļi",
     "dots": "Savieno punktus",
-    "pictures": "Attēli",
+    "lines": "Līnijas",
+    "shapes": "Figūras",
     "animals": "Dzīvnieki",
     "nature": "Daba",
     "objects": "Priekšmeti"
   },
   "tips": {
-    "waves": "Velc pa abiem viļņiem reizē no malām uz vidu.",
-    "spirals": "Velc pa abām spirālēm no centra uz āru.",
-    "peaks": "Seko abām virsotņu rindām no malām uz vidu.",
-    "hearts": "Apvelc abas sirdis no augšējā iedobuma.",
-    "circles": "Sāc augšā, virzies uz iekšu un apvelc abus apļus.",
+    "waves": "Velc pa abiem viļņiem reizē no malām uz vidu. Sekojiet bultiņām.",
+    "spirals": "Velc pa abām spirālēm no centra uz āru. Sekojiet bultiņām.",
+    "peaks": "Seko abām virsotņu rindām no malām uz vidu. Sekojiet bultiņām.",
+    "hearts": "Apvelc abas sirdis no augšējā iedobuma. Sekojiet bultiņām.",
+    "circles": "Sāc augšā, virzies uz iekšu un apvelc abus apļus. Sekojiet bultiņām.",
     "dots": "Savieno blakus punktus ar abām rokām no malām uz vidu.",
-    "pictures": "Sāc no punktiem. Velc pa abiem attēliem reizē, līniju pa līnijai."
+    "pictures": "Sāc no punktiem. Sekojiet bultiņām. Zīmē abas attēla puses reizē. Vispirms uzzīmējiet kontūru.",
+    "twins": "Sāc no punktiem. Sekojiet bultiņām. Zīmējiet vienu un to pašu formu abās pusēs vienlaikus."
   },
   "level": "Grūtība",
   "levels": ["Zema", "Vidēja", "Augsta"],
@@ -49,15 +51,16 @@
   "working": "Top PDF…",
   "error": "Mēģini vēlreiz.",
   "help": "Kā vingrināties",
-  "guide": "Apsēdies ērti. Piestiprini lapu pie galda. Katrā rokā paņem zīmuli. Zīmē reizē ar kreiso roku pa kreisi un labo pa labi, rindu pēc rindas. Atpūties pēc vajadzības.",
+  "guide": "Apsēdies ērti. Piestiprini lapu pie galda. Katrā rokā paņem zīmuli. Zīmē reizē ar kreiso roku pa kreisi un labo pa labi, līniju pēc līnijas. Atpūties pēc vajadzības.",
   "medical": "Vingrinājumi papildina profesionālo rehabilitāciju un to neaizstāj. Par vingrinājumiem un grūtības pakāpi konsultējies ar rehabilitācijas speciālistu.",
   "about": "Draw Again ir bezmaksas projekts roku koordinācijai. Tuvinieki un speciālisti var drukāt bez ierobežojumiem. Bez reģistrācijas. Dati paliek pārlūkā.",
   "rights": "Materiāli ar CC BY-NC-SA 4.0 licenci. Mediķi tos drīkst izmantot ar pacientiem maksas nodarbībās. Komerciālai tālākpārdošanai un izplatīšanai peļņas nolūkā vajag atsevišķu atļauju. Programmatūra PolyForm Noncommercial 1.0.0.",
-  "contrib": "Izveido kopiju GitHub. Pievieno vingrinājumus failā geometry.ts vai tulko en.json kopiju. Palaid npm test un npm run build un iesniedz apvienošanas pieprasījumu.",
+  "contrib": "Izveido kopiju GitHub. Pievieno vingrinājumus failā pictures.ts / geometry.ts vai tulko en.json kopiju. Palaid npm test un npm run build un iesniedz apvienošanas pieprasījumu. Testi pārbauda katru zīmējumu pēc grūtības noteikumiem rules.ts.",
   "repo": "Projekts GitHub",
   "license": "Materiālu licence",
   "code": "Programmas licence",
   "single": "Izvēlies vingrinājumu lapas apskatei un lejupielādei.",
   "choose": "Izvēlies vismaz vienu vingrinājumu veidu.",
-  "close": "Atpakaļ pie vingrinājumiem"
+  "close": "Atpakaļ pie vingrinājumiem",
+  "hands": "Kreisā roka kreisajā pusē, labā roka labajā pusē."
 }

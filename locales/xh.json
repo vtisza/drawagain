@@ -18,19 +18,21 @@
     "hearts": "Iintliziyo ezimbini",
     "circles": "Izangqa",
     "dots": "Dibanisa amachaphaza",
-    "pictures": "Imifanekiso",
+    "lines": "Imigca",
+    "shapes": "Iimilo",
     "animals": "Izilwanyana",
     "nature": "Indalo",
     "objects": "Izinto"
   },
   "tips": {
-    "waves": "Landela amaza omabini ngaxeshanye ukusuka emacaleni ukuya embindini.",
-    "spirals": "Landela imigca yomibini ejikelezayo ukusuka embindini ukuya ngaphandle.",
-    "peaks": "Landela imiqolo yomibini yeencopho ukusuka emacaleni ukuya embindini.",
-    "hearts": "Qala kwisifotho esiphezulu ulandele iintliziyo zombini.",
-    "circles": "Qala phezulu uye ngaphakathi uze ugqibezele izangqa zozibini.",
+    "waves": "Landela amaza omabini ngaxeshanye ukusuka emacaleni ukuya embindini. Landela iintolo.",
+    "spirals": "Landela imigca yomibini ejikelezayo ukusuka embindini ukuya ngaphandle. Landela iintolo.",
+    "peaks": "Landela imiqolo yomibini yeencopho ukusuka emacaleni ukuya embindini. Landela iintolo.",
+    "hearts": "Qala kwisifotho esiphezulu ulandele iintliziyo zombini. Landela iintolo.",
+    "circles": "Qala phezulu uye ngaphakathi uze ugqibezele izangqa zozibini. Landela iintolo.",
     "dots": "Dibanisa amachaphaza alandelelanayo ngezandla zozibini ukusuka emacaleni ukuya embindini.",
-    "pictures": "Qala kumachaphaza. Landela imifanekiso yomibini ngaxeshanye, umgca omnye ngexesha."
+    "pictures": "Qala kumachaphaza. Landela iintolo. Zoba iziqingatha zombini zomfanekiso ngaxeshanye. Qala ngokuzoba umgca wangaphandle.",
+    "twins": "Qala kumachaphaza. Landela iintolo. Zoba imilo efanayo kumacala omabini ngaxeshanye."
   },
   "level": "Inqanaba",
   "levels": ["Lula", "Phakathi", "Nzima"],
@@ -47,15 +49,16 @@
   "working": "Kulungiswa iPDF…",
   "error": "Zama kwakhona.",
   "help": "Indlela yokuziqhelanisa",
-  "guide": "Hlala kamnandi. Ncamathelisa iphepha etafileni. Bamba ipensile kwisandla ngasinye. Zoba ngaxeshanye ngesasekhohlo ekhohlo nangesasekunene ekunene, umqolo ngamnye. Phumla xa kufuneka.",
+  "guide": "Hlala kamnandi. Ncamathelisa iphepha etafileni. Bamba ipensile kwisandla ngasinye. Zoba ngaxeshanye ngesasekhohlo ekhohlo nangesasekunene ekunene, umgca ngamnye. Phumla xa kufuneka.",
   "medical": "Le mithambo yongeza kunyango lokubuyisela izakhono. Ayithathi indawo yonyango lweengcali. Buza ingcali yakho ngemithambo nenqanaba elikufaneleyo.",
   "about": "I-Draw Again yiprojekthi yasimahla yokufundisa izandla ukusebenza kunye. Iintsapho neengcali zingaprinta kangangoko zifuna. Akukho kubhalisa. Idatha ihlala kwisikhangeli.",
   "rights": "Imathiriyeli iphantsi kwe-CC BY-NC-SA 4.0. Abasebenzi bezempilo banokuyisebenzisa nezigulana kunyango oluhlawulelwayo. Ukuthengisa kwakhona okanye ukusasaza ngenjongo yenzuzo kufuna imvume eyahlukileyo. Isoftware iphantsi kwe-PolyForm Noncommercial 1.0.0.",
-  "contrib": "Yenza ikopi kwiGitHub. Yongeza imithambo kwi-geometry.ts okanye uguqulele ikopi ye-locales/en.json. Sebenzisa npm test ne-npm run build uze uvule i-pull request.",
+  "contrib": "Yenza ikopi kwiGitHub. Yongeza imithambo kwi-pictures.ts / geometry.ts okanye uguqulele ikopi ye-locales/en.json. Sebenzisa npm test ne-npm run build uze uvule i-pull request. Iimvavanyo zijonga umzobo ngamnye ngokwemithetho yobunzima ekwi-rules.ts.",
   "repo": "Iprojekthi kwiGitHub",
   "license": "Ilayisensi yemithambo",
   "code": "Ilayisensi yesoftware",
   "single": "Khetha umthambo ukuze ubone uze ukhuphele iphepha.",
   "choose": "Khetha ubuncinane uhlobo olunye.",
-  "close": "Buyela kwimithambo"
+  "close": "Buyela kwimithambo",
+  "hands": "Isandla sasekhohlo kwicala lasekhohlo, esasekunene kwicala lasekunene."
 }

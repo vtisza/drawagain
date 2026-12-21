@@ -14,19 +14,21 @@
     "hearts": "Mioyo inayoakisana",
     "circles": "Duara",
     "dots": "Unganisha nukta",
-    "pictures": "Picha",
+    "lines": "Mistari",
+    "shapes": "Maumbo",
     "animals": "Wanyama",
     "nature": "Mazingira",
     "objects": "Vitu"
   },
   "tips": {
-    "waves": "Fuata mawimbi yote mawili kwa pamoja kutoka nukta za pembeni kuelekea katikati.",
-    "spirals": "Fuata mistari yote miwili ya mzunguko kutoka katikati kuelekea nje.",
-    "peaks": "Fuata safu zote mbili za vilele kutoka pembeni kuelekea katikati.",
-    "hearts": "Anzia kwenye bonyeo la juu na ufuate maumbo ya mioyo yote miwili.",
-    "circles": "Anzia juu ukielekea ndani kisha ukamilishe duara zote mbili.",
+    "waves": "Fuata mawimbi yote mawili kwa pamoja kutoka nukta za pembeni kuelekea katikati. Fuata mishale.",
+    "spirals": "Fuata mistari yote miwili ya mzunguko kutoka katikati kuelekea nje. Fuata mishale.",
+    "peaks": "Fuata safu zote mbili za vilele kutoka pembeni kuelekea katikati. Fuata mishale.",
+    "hearts": "Anzia kwenye bonyeo la juu na ufuate maumbo ya mioyo yote miwili. Fuata mishale.",
+    "circles": "Anzia juu ukielekea ndani kisha ukamilishe duara zote mbili. Fuata mishale.",
     "dots": "Unganisha nukta zinazofuatana kwa mikono yote miwili kutoka pembeni kuelekea katikati.",
-    "pictures": "Anza kwenye nukta. Fuata picha zote mbili kwa pamoja, mstari mmoja kwa wakati."
+    "pictures": "Anza kwenye nukta. Fuata mishale. Chora nusu zote mbili za picha kwa pamoja. Chora mstari wa nje kwanza.",
+    "twins": "Anza kwenye nukta. Fuata mishale. Chora umbo lilelile pande zote mbili kwa wakati mmoja."
   },
   "level": "Kiwango",
   "levels": ["Rahisi", "Wastani", "Kigumu"],
@@ -43,15 +45,16 @@
   "working": "Inaandaa PDF…",
   "error": "Jaribu tena.",
   "help": "Jinsi ya kufanya mazoezi",
-  "guide": "Keti vizuri. Bandika karatasi mezani. Shika penseli kwa kila mkono. Chora kwa pamoja kwa mkono wa kushoto upande wa kushoto na wa kulia upande wa kulia, safu moja kwa wakati. Pumzika inapohitajika.",
+  "guide": "Keti vizuri. Bandika karatasi mezani. Shika penseli kwa kila mkono. Chora kwa pamoja kwa mkono wa kushoto upande wa kushoto na wa kulia upande wa kulia, mstari mmoja kwa wakati. Pumzika inapohitajika.",
   "medical": "Mazoezi haya ni nyongeza na hayachukui nafasi ya huduma za kitaalamu za urekebishaji. Muulize mtaalamu wako kuhusu mazoezi na kiwango kinachokufaa.",
   "about": "Draw Again ni mradi wa bure wa kufanya mazoezi ya uratibu wa mikono. Familia na wataalamu wanaweza kuchapisha kadiri wanavyohitaji. Hakuna usajili. Data inabaki kwenye kivinjari.",
   "rights": "Nyenzo ziko chini ya CC BY-NC-SA 4.0. Wataalamu wa afya wanaweza kuzitumia na wagonjwa katika vipindi vya kulipia. Kuuza tena kibiashara au kusambaza kwa faida kunahitaji idhini tofauti. Programu iko chini ya PolyForm Noncommercial 1.0.0.",
-  "contrib": "Tengeneza nakala kwenye GitHub. Ongeza mazoezi katika geometry.ts au tafsiri nakala ya locales/en.json. Endesha npm test na npm run build kisha fungua ombi la kuunganisha mabadiliko.",
+  "contrib": "Tengeneza nakala kwenye GitHub. Ongeza mazoezi katika pictures.ts / geometry.ts au tafsiri nakala ya locales/en.json. Endesha npm test na npm run build kisha fungua ombi la kuunganisha mabadiliko. Majaribio hukagua kila mchoro kwa kanuni za ugumu zilizo katika rules.ts.",
   "repo": "Mradi kwenye GitHub",
   "license": "Leseni ya nyenzo",
   "code": "Leseni ya programu",
   "single": "Chagua zoezi ili kuona na kupakua ukurasa.",
   "choose": "Chagua angalau aina moja ya mazoezi.",
-  "close": "Rudi kwenye mazoezi"
+  "close": "Rudi kwenye mazoezi",
+  "hands": "Mkono wa kushoto upande wa kushoto, mkono wa kulia upande wa kulia."
 }

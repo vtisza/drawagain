@@ -18,19 +18,21 @@
     "hearts": "Mitima iwiri",
     "circles": "Zozungulira",
     "dots": "Lumikizani madontho",
-    "pictures": "Zithunzi",
+    "lines": "Mizere",
+    "shapes": "Mawonekedwe",
     "animals": "Nyama",
     "nature": "Chilengedwe",
     "objects": "Zinthu"
   },
   "tips": {
-    "waves": "Tsatirani mafunde onse awiri nthawi imodzi kuchokera m’mbali kupita pakati.",
-    "spirals": "Tsatirani mizere yozungulira iwiriyo kuchokera pakati kupita kunja.",
-    "peaks": "Tsatirani mizere iwiri ya mapiri kuchokera m’mbali kupita pakati.",
-    "hearts": "Yambani pamalo olowera pamwamba ndi kutsatira mitima iwiriyo.",
-    "circles": "Yambani pamwamba kulowera mkati ndipo malizani zozungulira ziwiri.",
+    "waves": "Tsatirani mafunde onse awiri nthawi imodzi kuchokera m’mbali kupita pakati. Tsatirani mivi.",
+    "spirals": "Tsatirani mizere yozungulira iwiriyo kuchokera pakati kupita kunja. Tsatirani mivi.",
+    "peaks": "Tsatirani mizere iwiri ya mapiri kuchokera m’mbali kupita pakati. Tsatirani mivi.",
+    "hearts": "Yambani pamalo olowera pamwamba ndi kutsatira mitima iwiriyo. Tsatirani mivi.",
+    "circles": "Yambani pamwamba kulowera mkati ndipo malizani zozungulira ziwiri. Tsatirani mivi.",
     "dots": "Lumikizani madontho oyandikana ndi manja onse kuchokera m’mbali kupita pakati.",
-    "pictures": "Yambirani pa madontho. Tsatirani zithunzi zonse ziwiri nthawi imodzi, mzere umodzi pa nthawi."
+    "pictures": "Yambirani pa madontho. Tsatirani mivi. Jambulani mbali ziwiri za chithunzi nthawi imodzi. Yambani ndi mzere wakunja.",
+    "twins": "Yambirani pa madontho. Tsatirani mivi. Jambulani mawonekedwe omwewo mbali zonse ziwiri nthawi imodzi."
   },
   "level": "Mulingo",
   "levels": ["Wosavuta", "Wapakati", "Wovuta"],
@@ -51,11 +53,12 @@
   "medical": "Izi ndi zowonjezera, sizilowa m’malo mwa chithandizo cha akatswiri. Funsani katswiri wobwezeretsa mphamvu za thupi za zochita ndi mulingo wokuyenerani.",
   "about": "Draw Again ndi ntchito yaulere yophunzitsa manja kugwirira ntchito limodzi. Mabanja ndi azachipatala angasindikize mmene angafunire. Palibe kulembetsa. Deta imakhala mu msakatuli.",
   "rights": "Zida zili pansi pa CC BY-NC-SA 4.0. Azachipatala angazigwiritse ntchito ndi odwala m’magawo olipidwa. Kugulitsanso kapena kugawa kuti mupeze phindu kumafuna chilolezo china. Pulogalamu ili pansi pa PolyForm Noncommercial 1.0.0.",
-  "contrib": "Pangani kope pa GitHub. Onjezani zochita mu geometry.ts kapena masulirani kope la locales/en.json. Yendetsani npm test ndi npm run build kenako tsegulani pull request.",
+  "contrib": "Pangani kope pa GitHub. Onjezani zochita mu pictures.ts / geometry.ts kapena masulirani kope la locales/en.json. Yendetsani npm test ndi npm run build kenako tsegulani pull request. Mayeso amayang'ana chithunzi chilichonse motsatira malamulo a kuvuta mu rules.ts.",
   "repo": "Ntchito pa GitHub",
   "license": "Chilolezo cha zida",
   "code": "Chilolezo cha pulogalamu",
   "single": "Sankhani chochita kuti muone ndi kutsitsa tsamba.",
   "choose": "Sankhani mtundu umodzi kapena kuposa.",
-  "close": "Bwererani ku zochita"
+  "close": "Bwererani ku zochita",
+  "hands": "Dzanja lamanzere kumanzere, dzanja lamanja kumanja."
 }

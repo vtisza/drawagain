@@ -24,19 +24,21 @@
     "hearts": "Nā māfatu e piti",
     "circles": "Menemene",
     "dots": "Tūʼati i te mau poʼi",
-    "pictures": "Mau hōhoʼa",
+    "lines": "Mau rēni",
+    "shapes": "Mau huru",
     "animals": "Mau animala",
     "nature": "Natura",
     "objects": "Mau taoʼa"
   },
   "tips": {
-    "waves": "Peʼe āmui i nā are e piti mai te hiti i te ropū.",
-    "spirals": "Peʼe i nā tāviriraʼa e piti mai te ropū i rāpae.",
-    "peaks": "Peʼe i nā tārona mouʼa mai te hiti i te ropū.",
-    "hearts": "Peʼe i nā māfatu mai te ʼāpoʼo i niʼa.",
-    "circles": "Haʼamata i niʼa i roto e faʼaoti i nā menemene.",
+    "waves": "Peʼe āmui i nā are e piti mai te hiti i te ropū. A pe'e i te mau tāpa'o te'a.",
+    "spirals": "Peʼe i nā tāviriraʼa e piti mai te ropū i rāpae. A pe'e i te mau tāpa'o te'a.",
+    "peaks": "Peʼe i nā tārona mouʼa mai te hiti i te ropū. A pe'e i te mau tāpa'o te'a.",
+    "hearts": "Peʼe i nā māfatu mai te ʼāpoʼo i niʼa. A pe'e i te mau tāpa'o te'a.",
+    "circles": "Haʼamata i niʼa i roto e faʼaoti i nā menemene. A pe'e i te mau tāpa'o te'a.",
     "dots": "Tūʼati i te mau poʼi piri mai te hiti i te ropū ma nā rima e piti.",
-    "pictures": "Haʼamata i te mau poʼi. Peʼe āmui i nā hōhoʼa e piti, hoʼe rēni i te taime."
+    "pictures": "Haʼamata i te mau poʼi. A pe'e i te mau tāpa'o te'a. Pāpaʼi āmui i nā afa e piti o te hōhoʼa. A pāpaʼi na mua i te rēni i rāpaeʼau.",
+    "twins": "Haʼamata i te mau poʼi. A pe'e i te mau tāpa'o te'a. A pāpa'i i te hōho'a hō'ē ā i nā pae e piti i te taime hō'ē."
   },
   "level": "Fāito",
   "levels": ["ʼŌhie", "Ropū", "Fifi"],
@@ -57,11 +59,12 @@
   "medical": "E tauturu noa teie mau faʼaineineraʼa, e ʼere i te mono nō te rāpaʼau a te taote. Ani i te taote nō te mau faʼaineineraʼa e te fāito tano.",
   "about": "E ʼōpuaraʼa tāmoni ʼore te Draw Again nō te haʼapiʼi i nā rima ia rave āmui. E nehenehe te ʼutuāfare e te feiā rāpaʼau e neneʼi i te mau ʼapi. ʼAita e tāpaʼoraʼa. E vai te haʼamāramaramaraʼa i roto i te navigateur.",
   "rights": "Te mau raveʼa i raro aʼe i te CC BY-NC-SA 4.0. E nehenehe te feiā rāpaʼau e faʼaʼohipa e te feiā maʼi i te taime rāpaʼau aufauhia. E tītauhia te parau faʼatiʼa taʼa ʼē nō te hoʼo faʼahou e te ōpereraʼa nō te moni. Faʼanahoraʼa PolyForm Noncommercial 1.0.0.",
-  "contrib": "Hāmani i te hōʼē tāruaraʼa i GitHub. Faʼaō i te mau faʼaineineraʼa i geometry.ts aore rā huri i te reo o te tāruaraʼa o en.json. Faʼaʼohipa npm test e npm run build e iriti i te pull request.",
+  "contrib": "Hāmani i te hōʼē tāruaraʼa i GitHub. Faʼaō i te mau faʼaineineraʼa i pictures.ts / geometry.ts aore rā huri i te reo o te tāruaraʼa o en.json. Faʼaʼohipa npm test e npm run build e iriti i te pull request. E hiʼopoʼa te mau tāmataraa i te mau hōhoʼa atoʼa ia au i te mau ture o te fifi i roto i te rules.ts.",
   "repo": "ʼŌpuaraʼa i GitHub",
   "license": "Parau faʼatiʼa nō te mau raveʼa",
   "code": "Parau faʼatiʼa nō te faʼanahoraʼa",
   "single": "Māʼiti i te hōʼē faʼaineineraʼa nō te hiʼo e te faʼauta mai.",
   "choose": "Māʼiti hōʼē huru faʼaineineraʼa aore rā hau atu.",
-  "close": "Hoʼi i te mau faʼaineineraʼa"
+  "close": "Hoʼi i te mau faʼaineineraʼa",
+  "hands": "Te rima 'aui i te pae 'aui, te rima 'atau i te pae 'atau."
 }

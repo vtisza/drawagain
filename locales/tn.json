@@ -14,19 +14,21 @@
     "hearts": "Dipelo tse pedi",
     "circles": "Didiko",
     "dots": "Gokaganya dintlha",
-    "pictures": "Ditshwantsho",
+    "lines": "Mela",
+    "shapes": "Dibopego",
     "animals": "Diphologolo",
     "nature": "Tlholego",
     "objects": "Dilo"
   },
   "tips": {
-    "waves": "Latela makhubu ka bobedi ka nako e le nngwe go tswa mo matlhakoreng go ya fa gare.",
-    "spirals": "Latela mela ka bobedi e e dikologang go tswa fa gare go ya kwa ntle.",
-    "peaks": "Latela mela ka bobedi ya dithaba go tswa mo matlhakoreng go ya fa gare.",
-    "hearts": "Simolola mo khutineng e e kwa godimo mme o latele dipelo ka bobedi.",
-    "circles": "Simolola kwa godimo o lebe kwa teng mme o feleletse didiko ka bobedi.",
+    "waves": "Latela makhubu ka bobedi ka nako e le nngwe go tswa mo matlhakoreng go ya fa gare. Latela metsu.",
+    "spirals": "Latela mela ka bobedi e e dikologang go tswa fa gare go ya kwa ntle. Latela metsu.",
+    "peaks": "Latela mela ka bobedi ya dithaba go tswa mo matlhakoreng go ya fa gare. Latela metsu.",
+    "hearts": "Simolola mo khutineng e e kwa godimo mme o latele dipelo ka bobedi. Latela metsu.",
+    "circles": "Simolola kwa godimo o lebe kwa teng mme o feleletse didiko ka bobedi. Latela metsu.",
     "dots": "Gokaganya dintlha tse di bapileng ka diatla ka bobedi go tswa mo matlhakoreng go ya fa gare.",
-    "pictures": "Simolola mo dintlheng. Latela ditshwantsho ka bobedi ka nako e le nngwe, mola o le mongwe ka nako."
+    "pictures": "Simolola mo dintlheng. Latela metsu. Taka dihalofo tse pedi tsa setshwantsho ka nako e le nngwe. Taka mola wa kwa ntle pele.",
+    "twins": "Simolola mo dintlheng. Latela metsu. Taka sebopego se se tshwanang mo matlhakoreng a mabedi ka nako e le nngwe."
   },
   "level": "Maemo",
   "levels": ["Bonolo", "Magareng", "Thata"],
@@ -47,11 +49,12 @@
   "medical": "Dithutiso tseno di tlaleletsa kalafo ya baitseanape, ga di e emisetse. Botsa moitseanape wa tsosoloso ka dithutiso le maemo a a go siametseng.",
   "about": "Draw Again ke porojeke ya mahala ya go katisa diatla go dira mmogo. Malapa le badiri ba botsogo ba ka gatisa ka moo ba tlhokang. Ga go ikwadiso. Tshedimosetso e nna mo sebatling.",
   "rights": "Didirisiwa di ka fa tlase ga CC BY-NC-SA 4.0. Badiri ba botsogo ba ka di dirisa le balwetse mo kalafong e e duelwang. Go rekisa gape kgotsa go anamisa go bona poelo go tlhoka tetla e e kgethegileng. Lenaneo le ka fa tlase ga PolyForm Noncommercial 1.0.0.",
-  "contrib": "Dira khopi mo GitHub. Tsenya dithutiso mo geometry.ts kgotsa ranola khopi ya locales/en.json. Dirisa npm test le npm run build mme o bule pull request.",
+  "contrib": "Dira khopi mo GitHub. Tsenya dithutiso mo pictures.ts / geometry.ts kgotsa ranola khopi ya locales/en.json. Dirisa npm test le npm run build mme o bule pull request. Diteko di tlhatlhoba setshwantsho sengwe le sengwe go ya ka melao ya bokete mo rules.ts.",
   "repo": "Porojeke mo GitHub",
   "license": "Laesense ya didirisiwa",
   "code": "Laesense ya lenaneo",
   "single": "Tlhopha thutiso go bona le go laisolola tsebe.",
   "choose": "Tlhopha bobotlana mofuta o le mongwe.",
-  "close": "Boela kwa dithutisong"
+  "close": "Boela kwa dithutisong",
+  "hands": "Seatla sa molema mo lehlakoreng la molema, sa moja mo lehlakoreng la moja."
 }

@@ -14,19 +14,21 @@
     "hearts": "Simetrična srca",
     "circles": "Kružnice",
     "dots": "Spoji tačke",
-    "pictures": "Slike",
+    "lines": "Linije",
+    "shapes": "Oblici",
     "animals": "Životinje",
     "nature": "Priroda",
     "objects": "Predmeti"
   },
   "tips": {
-    "waves": "Prati oba talasa istovremeno od ivica ka sredini.",
-    "spirals": "Prati obje spirale od centra ka spolja.",
-    "peaks": "Prati oba niza vrhova od ivica ka sredini.",
-    "hearts": "Ocrtaj oba srca od gornjeg udubljenja.",
-    "circles": "Kreni odozgo ka unutra i dovrši obje kružnice.",
+    "waves": "Prati oba talasa istovremeno od ivica ka sredini. Pratite strelice.",
+    "spirals": "Prati obje spirale od centra ka spolja. Pratite strelice.",
+    "peaks": "Prati oba niza vrhova od ivica ka sredini. Pratite strelice.",
+    "hearts": "Ocrtaj oba srca od gornjeg udubljenja. Pratite strelice.",
+    "circles": "Kreni odozgo ka unutra i dovrši obje kružnice. Pratite strelice.",
     "dots": "Spoji susjedne tačke objema rukama od ivica ka sredini.",
-    "pictures": "Počni od tačaka. Prati obje slike istovremeno, liniju po liniju."
+    "pictures": "Počni od tačaka. Pratite strelice. Crtaj obje polovine slike istovremeno. Prvo nacrtajte obris.",
+    "twins": "Počni od tačaka. Pratite strelice. Crtajte isti oblik na obje strane u isto vrijeme."
   },
   "level": "Težina",
   "levels": ["Početna", "Srednja", "Napredna"],
@@ -43,15 +45,16 @@
   "working": "Izrada PDF-a…",
   "error": "Pokušaj ponovo.",
   "help": "Kako vježbati",
-  "guide": "Sjedi udobno. Pričvrsti list za sto. Uzmi olovku u svaku ruku. Crtaj istovremeno lijevom rukom lijevo i desnom desno, red po red. Odmori se po potrebi.",
+  "guide": "Sjedi udobno. Pričvrsti list za sto. Uzmi olovku u svaku ruku. Crtaj istovremeno lijevom rukom lijevo i desnom desno, liniju po liniju. Odmori se po potrebi.",
   "medical": "Vježbe dopunjuju stručnu rehabilitaciju i ne zamjenjuju je. O izboru i težini vježbi posavjetuj se sa stručnjakom za rehabilitaciju.",
   "about": "Draw Again je besplatan projekat za koordinaciju ruku. Porodica i stručnjaci mogu štampati koliko žele. Bez registracije. Podaci ostaju u pregledaču.",
   "rights": "Materijali pod CC BY-NC-SA 4.0. Zdravstveni radnici mogu ih koristiti sa pacijentima i tokom plaćenih tretmana. Komercijalna preprodaja i distribucija radi zarade zahtijevaju posebnu dozvolu. Softver pod PolyForm Noncommercial 1.0.0.",
-  "contrib": "Napravi kopiju na GitHub-u. Dodaj vježbe u geometry.ts ili prevedi kopiju locales/en.json. Pokreni npm test i npm run build i pošalji zahtjev za spajanje.",
+  "contrib": "Napravi kopiju na GitHub-u. Dodaj vježbe u pictures.ts / geometry.ts ili prevedi kopiju locales/en.json. Pokreni npm test i npm run build i pošalji zahtjev za spajanje. Testovi provjeravaju svaki crtež prema pravilima težine u rules.ts.",
   "repo": "Projekat na GitHub-u",
   "license": "Licenca materijala",
   "code": "Licenca softvera",
   "single": "Izaberi vježbu za pregled i preuzimanje lista.",
   "choose": "Izaberi makar jednu vrstu vježbe.",
-  "close": "Povratak na vježbe"
+  "close": "Povratak na vježbe",
+  "hands": "Lijeva ruka na lijevoj strani, desna ruka na desnoj strani."
 }

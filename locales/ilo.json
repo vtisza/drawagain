@@ -20,19 +20,21 @@
     "hearts": "Agsango a puso",
     "circles": "Dagiti sirkulo",
     "dots": "Pagsilpoem dagiti punto",
-    "pictures": "Dagiti ladawan",
+    "lines": "Dagiti linia",
+    "shapes": "Dagiti porma",
     "animals": "Dagiti animal",
     "nature": "Nakaparsuaan",
     "objects": "Dagiti banag"
   },
   "tips": {
-    "waves": "Surotem a sangkamaysa dagiti dua a dalluyon manipud iti igid agingga iti tengnga.",
-    "spirals": "Surotem dagiti dua nga espiral manipud iti tengnga a rumuar.",
-    "peaks": "Surotem dagiti dua a linia ti tuktok manipud iti igid agingga iti tengnga.",
-    "hearts": "Surotem dagiti dua a puso manipud iti lungbo iti ngato.",
-    "circles": "Mangrugika iti ngato nga agturong iti uneg ket kompletuem dagiti dua a sirkulo.",
+    "waves": "Surotem a sangkamaysa dagiti dua a dalluyon manipud iti igid agingga iti tengnga. Surotem dagiti pana.",
+    "spirals": "Surotem dagiti dua nga espiral manipud iti tengnga a rumuar. Surotem dagiti pana.",
+    "peaks": "Surotem dagiti dua a linia ti tuktok manipud iti igid agingga iti tengnga. Surotem dagiti pana.",
+    "hearts": "Surotem dagiti dua a puso manipud iti lungbo iti ngato. Surotem dagiti pana.",
+    "circles": "Mangrugika iti ngato nga agturong iti uneg ket kompletuem dagiti dua a sirkulo. Surotem dagiti pana.",
     "dots": "Pagsilpoem dagiti agsasaruno a punto babaen ti dua nga imam manipud iti igid agingga iti tengnga.",
-    "pictures": "Mangrugi kadagiti punto. Surotem a sangkamaysa ti dua a ladawan, maysa a linia iti tunggal gundaway."
+    "pictures": "Mangrugi kadagiti punto. Surotem dagiti pana. Iguhitmo a sangkamaysa ti dua a kagudua ti ladawan. Iburiam nga umuna ti akin-ruar a linia.",
+    "twins": "Mangrugi kadagiti punto. Surotem dagiti pana. Iburia ti agpada a porma iti agsumbangir a sikigan iti maymaysa a tiempo."
   },
   "level": "Antas",
   "levels": ["Nalaka", "Kalkalainganna", "Narigat"],
@@ -53,11 +55,12 @@
   "medical": "Dagitoy nga ehersisio ket pangnayon laeng, saan a kasukat ti propesional a rehabilitasion. Saludsodem iti espesialista iti rehabilitasion no ania nga ehersisio ken antas ti maitutop.",
   "about": "Ti Draw Again ket libre a proyekto para iti panagtitinnulong dagiti ima. Mabalin nga agiprinta dagiti pamilia ken propesional segun iti kasapulan. Awan ti rehistro. Agtalinaed ti datos iti browser.",
   "rights": "Dagiti material ket sakupen ti CC BY-NC-SA 4.0. Mabalin nga usaren dagiti propesional iti salun-at kadagiti pasiente iti mabayadan a sesion. Masapul ti naisina a pammalubos iti panaglako manen a pangnegosio wenno panagiwaras tapno agganansia. Software iti baba ti PolyForm Noncommercial 1.0.0.",
-  "contrib": "Mangaramid iti kopia iti GitHub. Inayon ti ehersisio iti geometry.ts wenno ipatarus ti kopia ti en.json. Patarayen ti npm test ken npm run build ket manglukat iti pull request.",
+  "contrib": "Mangaramid iti kopia iti GitHub. Inayon ti ehersisio iti pictures.ts / geometry.ts wenno ipatarus ti kopia ti en.json. Patarayen ti npm test ken npm run build ket manglukat iti pull request. Kitaen dagiti test ti tunggal drowing segun kadagiti pagalagadan ti kinarigat iti rules.ts.",
   "repo": "Proyekto iti GitHub",
   "license": "Lisensia ti material",
   "code": "Lisensia ti software",
   "single": "Piliem ti ehersisio tapno makita ken ma-download ti panid.",
   "choose": "Piliem ti uray maysa a kita ti ehersisio.",
-  "close": "Agsubli kadagiti ehersisio"
+  "close": "Agsubli kadagiti ehersisio",
+  "hands": "Kanigid nga ima iti kanigid a sikigan, kannawan nga ima iti kannawan a sikigan."
 }

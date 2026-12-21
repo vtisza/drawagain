@@ -14,19 +14,21 @@
     "hearts": "Jusukun fila",
     "circles": "Kɔlɔw",
     "dots": "Tomisɛnw fara ɲɔgɔn kan",
-    "pictures": "Jaw",
+    "lines": "Cɛsiraw",
+    "shapes": "Cogoyaw",
     "animals": "Baganw",
     "nature": "Diɲɛ",
     "objects": "Fɛnw"
   },
   "tips": {
-    "waves": "Jikuru fila nɔ bɔ waati kelen na ka bɔ fanw na ka taa cɛmancɛ la.",
-    "spirals": "Sira muruɲɛlen fila nɔ bɔ ka bɔ cɛmancɛ la ka taa kɛnɛma.",
-    "peaks": "Kulu fila nɔ bɔ ka bɔ fanw na ka taa cɛmancɛ la.",
-    "hearts": "Damini sanfɛ dingɛ la ka jusukun fila nɔ bɔ.",
-    "circles": "Damini sanfɛ ka na kɔnɔna ka kɔlɔ fila dafa.",
+    "waves": "Jikuru fila nɔ bɔ waati kelen na ka bɔ fanw na ka taa cɛmancɛ la. Bìnw tugu.",
+    "spirals": "Sira muruɲɛlen fila nɔ bɔ ka bɔ cɛmancɛ la ka taa kɛnɛma. Bìnw tugu.",
+    "peaks": "Kulu fila nɔ bɔ ka bɔ fanw na ka taa cɛmancɛ la. Bìnw tugu.",
+    "hearts": "Damini sanfɛ dingɛ la ka jusukun fila nɔ bɔ. Bìnw tugu.",
+    "circles": "Damini sanfɛ ka na kɔnɔna ka kɔlɔ fila dafa. Bìnw tugu.",
     "dots": "I bolo fila kɛ ka tomisɛn surunw fara ɲɔgɔn kan ka bɔ fanw na ka taa cɛmancɛ la.",
-    "pictures": "I ka daminɛ tomisɛnw na. Ja fila nɔ bɔ waati kelen na, cɛsira kelen kelen."
+    "pictures": "I ka daminɛ tomisɛnw na. Bìnw tugu. Ja tilan fila ja waati kelen na. Dannayɔrɔ fɔlɔ ja fɔlɔ.",
+    "twins": "I ka daminɛ tomisɛnw na. Bìnw tugu. Cogoya kelen ja kɛ fan fila bɛɛ la waati kelen na."
   },
   "level": "Hakɛ",
   "levels": ["Nɔgɔn", "Cɛmancɛ", "Gɛlɛn"],
@@ -43,15 +45,16 @@
   "working": "PDF dilanni…",
   "error": "A lajɛ tuguni.",
   "help": "Degelicogo",
-  "guide": "Sigi ka ɲɛ. Sɛbɛn nɔrɔ tabali la. Kiriyɔn kelen ta bolo kelen kelen bɛɛ la. Jaa nata waati kelen na, numanbolo numanfɛ, kininbolo kininfɛ, sira kelen kelen. I lafiɲɛ ni a ka kan.",
+  "guide": "Sigi ka ɲɛ. Sɛbɛn nɔrɔ tabali la. Kiriyɔn kelen ta bolo kelen kelen bɛɛ la. Jaa nata waati kelen na, numanbolo numanfɛ, kininbolo kininfɛ, cɛsira kelen kelen. I lafiɲɛ ni a ka kan.",
   "medical": "Nin degeliw ye dɛmɛ dɔrɔn ye. U tɛ dɔtɔrɔ ka furakɛli nɔ bila. Ɲininkali kɛ i ka kɛnɛya baarakɛla fɛ degeliw ni u ka gɛlɛya kan.",
   "about": "Draw Again ye baara fu ye ka bolow fila mɔkɔ u ka baara kɛ ɲɔgɔn fɛ. Gaw ni kɛnɛya baarakɛlaw bɛ se ka sɛbɛn bɔ u ka mako ɲɛ. Tɔgɔ sɛbɛn tɛ wajibi ye. Kunnafoniw bɛ to navigateur kɔnɔ.",
   "rights": "Minɛnw bɛ CC BY-NC-SA 4.0 kɔrɔ. Kɛnɛya baarakɛlaw bɛ se ka u kɛ ni banabagatɔw ye furakɛli sara la. Ka u feere tuguni walima ka u tila tɔnɔ kama o ka kan ka yamaruya wɛrɛ sɔrɔ. Porogaramu bɛ PolyForm Noncommercial 1.0.0 kɔrɔ.",
-  "contrib": "Kopi kɛ GitHub kan. Degeli fara geometry.ts kan walima locales/en.json kopi bamanankan na. npm test ni npm run build kɛ ka pull request da yɛlɛ.",
+  "contrib": "Kopi kɛ GitHub kan. Degeli fara pictures.ts / geometry.ts kan walima locales/en.json kopi bamanankan na. npm test ni npm run build kɛ ka pull request da yɛlɛ. Kɔrɔbɔliw bɛ ja bɛɛ sɛgɛsɛgɛ ka kɛɲɛ ni gɛlɛya sariyaw ye minnu bɛ rules.ts kɔnɔ.",
   "repo": "Baara GitHub kan",
   "license": "Minɛn yamaruya",
   "code": "Porogaramu yamaruya",
   "single": "Degeli sugandi ka sɛbɛn lajɛ ka a jigin.",
   "choose": "Degeli sugu kelen sugandi hali ni a dɔgɔyara.",
-  "close": "Segi degeliw kan"
+  "close": "Segi degeliw kan",
+  "hands": "Numanbolo numanfɛ, kininbolo kininfɛ."
 }

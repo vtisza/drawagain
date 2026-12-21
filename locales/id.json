@@ -14,19 +14,21 @@
     "hearts": "Hati simetris",
     "circles": "Lingkaran",
     "dots": "Hubungkan titik",
-    "pictures": "Gambar",
+    "lines": "Garis",
+    "shapes": "Bentuk",
     "animals": "Hewan",
     "nature": "Alam",
     "objects": "Benda"
   },
   "tips": {
-    "waves": "Ikuti kedua gelombang bersamaan dari titik luar ke tengah.",
-    "spirals": "Telusuri kedua spiral dari tengah ke luar.",
-    "peaks": "Ikuti kedua deret puncak dari tepi ke tengah.",
-    "hearts": "Telusuri kedua hati dari lekukan atas.",
-    "circles": "Mulai dari atas ke arah dalam dan selesaikan kedua lingkaran.",
+    "waves": "Ikuti kedua gelombang bersamaan dari titik luar ke tengah. Ikuti tanda panah.",
+    "spirals": "Telusuri kedua spiral dari tengah ke luar. Ikuti tanda panah.",
+    "peaks": "Ikuti kedua deret puncak dari tepi ke tengah. Ikuti tanda panah.",
+    "hearts": "Telusuri kedua hati dari lekukan atas. Ikuti tanda panah.",
+    "circles": "Mulai dari atas ke arah dalam dan selesaikan kedua lingkaran. Ikuti tanda panah.",
     "dots": "Hubungkan titik berurutan dengan kedua tangan dari tepi ke tengah.",
-    "pictures": "Mulai dari titik. Ikuti kedua gambar bersamaan, satu garis demi satu garis."
+    "pictures": "Mulai dari titik. Ikuti tanda panah. Gambar kedua belahan gambar secara bersamaan. Gambar garis luarnya dulu.",
+    "twins": "Mulai dari titik. Ikuti tanda panah. Gambar bentuk yang sama di kedua sisi secara bersamaan."
   },
   "level": "Kesulitan",
   "levels": ["Pemula", "Menengah", "Mahir"],
@@ -43,15 +45,16 @@
   "working": "Menyiapkan PDF…",
   "error": "Coba lagi.",
   "help": "Cara berlatih",
-  "guide": "Duduk nyaman. Rekatkan kertas di meja. Pegang satu pensil di tiap tangan. Gambar bersamaan dengan tangan kiri di kiri dan tangan kanan di kanan, baris demi baris. Istirahatlah jika perlu.",
+  "guide": "Duduk nyaman. Rekatkan kertas di meja. Pegang satu pensil di tiap tangan. Gambar bersamaan dengan tangan kiri di kiri dan tangan kanan di kanan, garis demi garis. Istirahatlah jika perlu.",
   "medical": "Latihan ini melengkapi rehabilitasi profesional dan tidak menggantikannya. Konsultasikan pilihan latihan dan tingkat kesulitan dengan ahli rehabilitasi.",
   "about": "Draw Again adalah proyek gratis untuk melatih koordinasi tangan. Keluarga dan tenaga kesehatan bebas mencetak sesuai kebutuhan. Tanpa akun. Data tetap di peramban.",
   "rights": "Materi berlisensi CC BY-NC-SA 4.0. Tenaga kesehatan boleh menggunakannya bersama pasien dalam sesi berbayar. Penjualan kembali secara komersial dan distribusi untuk keuntungan memerlukan izin terpisah. Lisensi perangkat lunak PolyForm Noncommercial 1.0.0.",
-  "contrib": "Buat fork di GitHub. Tambahkan latihan di geometry.ts atau terjemahkan salinan en.json. Jalankan npm test dan npm run build lalu ajukan pull request.",
+  "contrib": "Buat fork di GitHub. Tambahkan latihan di pictures.ts / geometry.ts atau terjemahkan salinan en.json. Jalankan npm test dan npm run build lalu ajukan pull request. Tes memeriksa setiap gambar dengan aturan kesulitan di rules.ts.",
   "repo": "Proyek di GitHub",
   "license": "Lisensi materi",
   "code": "Lisensi perangkat lunak",
   "single": "Pilih latihan untuk melihat dan mengunduh lembar.",
   "choose": "Pilih setidaknya satu jenis latihan.",
-  "close": "Kembali ke latihan"
+  "close": "Kembali ke latihan",
+  "hands": "Tangan kiri di sisi kiri, tangan kanan di sisi kanan."
 }

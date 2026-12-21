@@ -1,6 +1,14 @@
 import { shapedText, type Script } from "./shaped.ts";
 import { jsPDF } from "jspdf";
-import { sheetPaths, tipKey, type Sheet } from "./exercises.ts";
+import {
+  arrow,
+  dotsOnly,
+  guideLine,
+  sheetPaths,
+  title,
+  tip,
+  type Sheet,
+} from "./exercises.ts";
 import type en from "./locales/en.json";
 export function workbook(
   t: typeof en,
@@ -53,36 +61,43 @@ export function workbook(
     footer();
   }
   pages.forEach((sheet, i) => {
-    const kind = sheet.kind;
     if (i || !single) pdf.addPage();
-    const start = block(t.names[kind], 22, 23);
+    const start = block(title(t, sheet), 22, 23);
     const end = block(
-      t.tips[tipKey(kind)],
+      tip(t, sheet, single),
       draw ? start : Math.max(35, start - 4),
       large ? 19 : 15,
     );
     const bottom = h - (single ? (draw ? 62 : 43) : 21);
     const s = Math.min((w - 30) / 100, (bottom - end) / 120);
     const ox = (w - 100 * s) / 2;
-    pdf
-      .setLineCap("round")
-      .setLineJoin("round")
-      .setLineWidth(bold ? 1.35 : 0.72)
-      .setDrawColor(65);
+    pdf.setLineCap("round").setLineJoin("round");
+    const dots = dotsOnly(sheet),
+      guide = guideLine(sheet, level),
+      at = ([x, y]: [number, number]) => [ox + x * s, end + y * s] as const;
     for (const line of sheetPaths(sheet, level, seed + i)) {
-      const [x, y] = line[0];
-      if (kind !== "dots") {
-        pdf.setLineDashPattern([3, 3], 0);
-        pdf.lines(
-          line
-            .slice(1)
-            .map(([a, b], j) => [(a - line[j][0]) * s, (b - line[j][1]) * s]),
-          ox + x * s,
-          end + y * s,
-        );
+      const [x, y] = at(line[0]),
+        steps = line
+          .slice(1)
+          .map(([a, b], j) => [(a - line[j][0]) * s, (b - line[j][1]) * s]);
+      if (guide) {
+        pdf.setLineDashPattern([], 0).setLineWidth(0.35).setDrawColor(190);
+        pdf.lines(steps, x, y);
       }
-      for (const [a, b] of kind === "dots" ? line : [line[0]])
-        pdf.circle(ox + a * s, end + b * s, bold ? 2.3 : 1.7, "F");
+      pdf.setFillColor(65, 65, 65);
+      if (!dots) {
+        pdf
+          .setLineDashPattern([3, 3], 0)
+          .setLineWidth(bold ? 1.35 : 0.72)
+          .setDrawColor(65);
+        pdf.lines(steps, x, y);
+        const [p, q, r] = arrow(line, bold ? 3 : 2.4).map(at);
+        pdf.triangle(p[0], p[1], q[0], q[1], r[0], r[1], "F");
+      }
+      for (const point of dots ? line : [line[0]]) {
+        const [a, b] = at(point);
+        pdf.circle(a, b, bold ? 2.3 : 1.7, "F");
+      }
     }
     if (single) block(t.medical, h - (draw ? 54 : 37), 11);
     footer();

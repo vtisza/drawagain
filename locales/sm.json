@@ -20,19 +20,21 @@
     "hearts": "Fatu faafeagai",
     "circles": "Liʻo",
     "dots": "Sosoo togitogi",
-    "pictures": "Ata",
+    "lines": "Laina",
+    "shapes": "Foliga",
     "animals": "Manu",
     "nature": "Natura",
     "objects": "Mea"
   },
   "tips": {
-    "waves": "Mulimuli faatasi i galu e lua mai pito i le ogatotonu.",
-    "spirals": "Mulimuli i laina taamilo e lua mai le ogatotonu agaʻi i fafo.",
-    "peaks": "Mulimuli i laina mauga e lua mai pito i le ogatotonu.",
-    "hearts": "Tusi faataamilo fatu e lua mai le vaega omo i luga.",
-    "circles": "Amata i luga agaʻi i totonu ma faauma liʻo e lua.",
+    "waves": "Mulimuli faatasi i galu e lua mai pito i le ogatotonu. Mulimuli i aū faailo.",
+    "spirals": "Mulimuli i laina taamilo e lua mai le ogatotonu agaʻi i fafo. Mulimuli i aū faailo.",
+    "peaks": "Mulimuli i laina mauga e lua mai pito i le ogatotonu. Mulimuli i aū faailo.",
+    "hearts": "Tusi faataamilo fatu e lua mai le vaega omo i luga. Mulimuli i aū faailo.",
+    "circles": "Amata i luga agaʻi i totonu ma faauma liʻo e lua. Mulimuli i aū faailo.",
     "dots": "Sosoo togitogi felataʻi i lima uma mai pito i le ogatotonu.",
-    "pictures": "Amata i togitogi. Mulimuli faatasi i ata e lua, tasi le laina i le taimi."
+    "pictures": "Amata i togitogi. Mulimuli i aū faailo. Tusi faatasi ʻafa e lua o le ata. Tusi muamua le laina i fafo.",
+    "twins": "Amata i togitogi. Mulimuli i aū faailo. Tusi le foliga tutusa i itu e lua i le taimi e tasi."
   },
   "level": "Tulaga",
   "levels": ["Faigofie", "Feololo", "Faigatā"],
@@ -53,11 +55,12 @@
   "medical": "O nei galuega o se fesoasoani faaopoopo, e lē suitulaga i togafitiga faapolofesa. Fesili i lau fomaʻi o le toe faaleleia mo galuega ma le tulaga talafeagai.",
   "about": "O le Draw Again o se poloketi e leai se totogi mo le galulue faatasi o lima. E mafai e aiga ma tagata faigaluega soifua mālōlōina ona lolomi pe a manaʻomia. E lē manaʻomia se lesitala. E tumau faamatalaga i le browser.",
   "rights": "Meafaitino i lalo o le CC BY-NC-SA 4.0. E mafai e tagata soifua mālōlōina ona faaaogā ma gasegase i togafitiga totogi. E manaʻomia se faatagaga ese mo le toe faatau atu faapisinisi po o le tufatufa mo tupe maua. Polokalame i lalo o le PolyForm Noncommercial 1.0.0.",
-  "contrib": "Fai se kopi i GitHub. Faaopoopo galuega i geometry.ts pe faaliliu se kopi o en.json. Faaaogā npm test ma npm run build ona tatala lea o le pull request.",
+  "contrib": "Fai se kopi i GitHub. Faaopoopo galuega i pictures.ts / geometry.ts pe faaliliu se kopi o en.json. Faaaogā npm test ma npm run build ona tatala lea o le pull request. E siaki e suʻega ata uma e tusa ai ma tulafono o le faigata i rules.ts.",
   "repo": "Poloketi i GitHub",
   "license": "Laisene o meafaitino",
   "code": "Laisene o polokalame",
   "single": "Filifili se galuega e vaai ma laʻu mai ai le itulau.",
   "choose": "Filifili ia lē itiiti ifo ma le tasi se ituaiga galuega.",
-  "close": "Toe foʻi i galuega"
+  "close": "Toe foʻi i galuega",
+  "hands": "Lima tauagavale i le itu tauagavale, lima taumatau i le itu taumatau."
 }

@@ -14,19 +14,21 @@
     "hearts": "Ngā manawa whakaata",
     "circles": "Ngā porowhita",
     "dots": "Honoa ngā ira",
-    "pictures": "Ngā pikitia",
+    "lines": "Ngā rārangi",
+    "shapes": "Ngā āhua",
     "animals": "Ngā kararehe",
     "nature": "Te taiao",
     "objects": "Ngā mea"
   },
   "tips": {
-    "waves": "Whāia ngātahitia ngā ngaru e rua mai i ngā tapa ki waenganui.",
-    "spirals": "Whāia ngā tōrino e rua mai i waenganui ki waho.",
-    "peaks": "Whāia ngā rārangi tihi e rua mai i ngā tapa ki waenganui.",
-    "hearts": "Whāia ngā manawa e rua mai i te nuku o runga.",
-    "circles": "Tīmata i runga, neke whakaroto, whakaotia ngā porowhita e rua.",
+    "waves": "Whāia ngātahitia ngā ngaru e rua mai i ngā tapa ki waenganui. Whāia ngā pere.",
+    "spirals": "Whāia ngā tōrino e rua mai i waenganui ki waho. Whāia ngā pere.",
+    "peaks": "Whāia ngā rārangi tihi e rua mai i ngā tapa ki waenganui. Whāia ngā pere.",
+    "hearts": "Whāia ngā manawa e rua mai i te nuku o runga. Whāia ngā pere.",
+    "circles": "Tīmata i runga, neke whakaroto, whakaotia ngā porowhita e rua. Whāia ngā pere.",
     "dots": "Honoa ngā ira pātata ki ngā ringa e rua mai i ngā tapa ki waenganui.",
-    "pictures": "Tīmata i ngā ira. Whāia ngātahitia ngā pikitia e rua, kotahi te rārangi i te wā kotahi."
+    "pictures": "Tīmata i ngā ira. Whāia ngā pere. Tuhia ngātahitia ngā haurua e rua o te pikitia. Tuhia te tāhuhu i te tuatahi.",
+    "twins": "Tīmata i ngā ira. Whāia ngā pere. Tuhia te āhua ōrite ki ngā taha e rua i te wā kotahi."
   },
   "level": "Taumata",
   "levels": ["Māmā", "Waenga", "Uaua"],
@@ -47,11 +49,12 @@
   "medical": "He mahi tāpiri ēnei. E kore e whakakapi i te whakaora a te mātanga. Me kōrero ki tō mātanga whakaora mō ngā mahi me te taumata e tika ana.",
   "about": "He kaupapa kore utu a Draw Again hei whakaharatau i te mahi tahi a ngā ringa. Ka āhei ngā whānau me ngā kaimahi hauora ki te tā pepa e hiahiatia ana. Kāore he rēhita. Ka noho ngā raraunga ki te pūtirotiro.",
   "rights": "Kei raro ngā rauemi i CC BY-NC-SA 4.0. Ka āhei ngā kaimahi hauora ki te whakamahi me ngā tūroro i ngā hui whai utu. Me whai whakaaetanga motuhake mō te hoko anō ā-pakihi me te tohatoha whai hua. Pūmanawa i raro i PolyForm Noncommercial 1.0.0.",
-  "contrib": "Hangaia he tārua ki GitHub. Tāpiri mahi ki geometry.ts, whakamāoritia rānei he tārua o en.json. Whakahaerehia npm test me npm run build ka tuku pull request.",
+  "contrib": "Hangaia he tārua ki GitHub. Tāpiri mahi ki pictures.ts / geometry.ts, whakamāoritia rānei he tārua o en.json. Whakahaerehia npm test me npm run build ka tuku pull request. Ka arowhai ngā whakamātautau i ia tuhinga ki ngā ture uaua kei rules.ts.",
   "repo": "Kaupapa ki GitHub",
   "license": "Raihana rauemi",
   "code": "Raihana pūmanawa",
   "single": "Kōwhiria he mahi kia kite, kia tikiake i te whārangi.",
   "choose": "Kōwhiria kia kotahi neke atu ngā momo mahi.",
-  "close": "Hoki ki ngā mahi"
+  "close": "Hoki ki ngā mahi",
+  "hands": "Ringa mauī ki te taha mauī, ringa matau ki te taha matau."
 }

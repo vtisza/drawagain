@@ -14,19 +14,21 @@
     "hearts": "Gespiegelde harten",
     "circles": "Cirkels",
     "dots": "Stippen verbinden",
-    "pictures": "Tekeningen",
+    "lines": "Lijnen",
+    "shapes": "Vormen",
     "animals": "Dieren",
     "nature": "Natuur",
     "objects": "Voorwerpen"
   },
   "tips": {
-    "waves": "Volg beide golven tegelijk van buiten naar het midden.",
-    "spirals": "Trek beide spiralen vanuit het midden naar buiten over.",
-    "peaks": "Volg beide berglijnen van buiten naar het midden.",
-    "hearts": "Trek beide harten vanaf de inkeping bovenaan over.",
-    "circles": "Begin bovenaan, ga naar binnen en maak beide cirkels rond.",
+    "waves": "Volg beide golven tegelijk van buiten naar het midden. Volg de pijlen.",
+    "spirals": "Trek beide spiralen vanuit het midden naar buiten over. Volg de pijlen.",
+    "peaks": "Volg beide berglijnen van buiten naar het midden. Volg de pijlen.",
+    "hearts": "Trek beide harten vanaf de inkeping bovenaan over. Volg de pijlen.",
+    "circles": "Begin bovenaan, ga naar binnen en maak beide cirkels rond. Volg de pijlen.",
     "dots": "Verbind de opeenvolgende stippen met beide handen van buiten naar het midden.",
-    "pictures": "Begin bij de stippen. Volg beide tekeningen tegelijk, lijn voor lijn."
+    "pictures": "Begin bij de stippen. Volg de pijlen. Teken beide helften van de tekening tegelijk. Teken eerst de omtrek.",
+    "twins": "Begin bij de stippen. Volg de pijlen. Teken dezelfde vorm tegelijk aan beide kanten."
   },
   "level": "Niveau",
   "levels": ["Beginner", "Gemiddeld", "Gevorderd"],
@@ -43,15 +45,16 @@
   "working": "PDF maken…",
   "error": "Probeer opnieuw.",
   "help": "Zo oefent u",
-  "guide": "Zit prettig. Zet het blad vast op tafel. Neem in elke hand een potlood. Teken tegelijk links met links en rechts met rechts, rij voor rij. Rust indien nodig.",
+  "guide": "Zit prettig. Zet het blad vast op tafel. Neem in elke hand een potlood. Teken tegelijk links met links en rechts met rechts, lijn voor lijn. Rust indien nodig.",
   "medical": "Deze oefeningen vullen professionele revalidatie aan en vervangen die niet. Bespreek de oefeningen en het niveau met uw behandelaar.",
   "about": "Draw Again is een gratis project voor handcoördinatie. Familie en zorgverleners mogen onbeperkt afdrukken. Geen registratie. Gegevens blijven in uw browser.",
   "rights": "Materiaal onder CC BY-NC-SA 4.0. Zorgverleners mogen het met patiënten in betaalde sessies gebruiken. Commerciële doorverkoop of distributie met winstoogmerk vereist aparte toestemming. Software onder PolyForm Noncommercial 1.0.0.",
-  "contrib": "Maak een fork op GitHub. Voeg oefeningen toe aan geometry.ts of vertaal een kopie van en.json. Test met npm test en npm run build en open een pull request.",
+  "contrib": "Maak een fork op GitHub. Voeg oefeningen toe aan pictures.ts / geometry.ts of vertaal een kopie van en.json. Test met npm test en npm run build en open een pull request. De tests controleren elke tekening aan de moeilijkheidsregels in rules.ts.",
   "repo": "Project op GitHub",
   "license": "Materiaallicentie",
   "code": "Softwarelicentie",
   "single": "Kies een oefening om het blad te bekijken en te downloaden.",
   "choose": "Kies ten minste één soort oefening.",
-  "close": "Terug naar oefeningen"
+  "close": "Terug naar oefeningen",
+  "hands": "Linkerhand aan de linkerkant, rechterhand aan de rechterkant."
 }

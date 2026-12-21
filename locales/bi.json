@@ -14,19 +14,21 @@
     "hearts": "Tufala hat",
     "circles": "Ol sekol",
     "dots": "Joenem ol poen",
-    "pictures": "Ol pikja",
+    "lines": "Ol laen",
+    "shapes": "Ol sep",
     "animals": "Ol anamol",
     "nature": "Natja",
     "objects": "Ol samting"
   },
   "tips": {
-    "waves": "Folem tufala wev wantaem stat long saed i kam long medel.",
-    "spirals": "Folem tufala laen raon stat long medel i go aotsaed.",
-    "peaks": "Folem tufala laen blong hil long saed i kam long medel.",
-    "hearts": "Folem tufala hat stat long hol antap.",
-    "circles": "Stat antap i kam insaed mo finisim tufala sekol.",
+    "waves": "Folem tufala wev wantaem stat long saed i kam long medel. Folem ol aro.",
+    "spirals": "Folem tufala laen raon stat long medel i go aotsaed. Folem ol aro.",
+    "peaks": "Folem tufala laen blong hil long saed i kam long medel. Folem ol aro.",
+    "hearts": "Folem tufala hat stat long hol antap. Folem ol aro.",
+    "circles": "Stat antap i kam insaed mo finisim tufala sekol. Folem ol aro.",
     "dots": "Joenem ol poen we oli stap klosap wetem tufala han long saed i kam long medel.",
-    "pictures": "Stat long ol poen. Folem tufala pikja wantaem, wan laen afta narawan."
+    "pictures": "Stat long ol poen. Folem ol aro. Droem tufala haf blong pikja wantaem. Fastaem, droem aotlaen.",
+    "twins": "Stat long ol poen. Folem ol aro. Droem sem sep long tufala saed long sem taem."
   },
   "level": "Level",
   "levels": ["Isi", "Medel", "Had"],
@@ -47,11 +49,12 @@
   "medical": "Ol eksasaes ya oli blong givhan nomo. Oli no tekem ples blong tritmen blong mekem bodi i kam gud bakegen. Askem speselis blong yu wanem eksasaes mo level i stret.",
   "about": "Draw Again i wan fri projek blong praktisim tufala han blong wok tugeta. Famle mo ol helt woka oli save printim pepa olsem oli nidim. No nid blong rejista. Data i stap long braosa.",
   "rights": "Ol pepa oli anda long CC BY-NC-SA 4.0. Ol helt woka oli save yusum wetem ol sikman long tritmen we man i pem. Blong salem bakegen o serem blong kasem profet yu nidim spesel pemisen. Softwea i anda long PolyForm Noncommercial 1.0.0.",
-  "contrib": "Mekem kopi long GitHub. Ademap ol eksasaes long geometry.ts o tanem tok blong kopi blong en.json. Ronem npm test mo npm run build mo openem pull request.",
+  "contrib": "Mekem kopi long GitHub. Ademap ol eksasaes long pictures.ts / geometry.ts o tanem tok blong kopi blong en.json. Ronem npm test mo npm run build mo openem pull request. Ol test oli jekem evri pija wetem ol rul blong had long rules.ts.",
   "repo": "Projek long GitHub",
   "license": "Laesens blong pepa",
   "code": "Laesens blong softwea",
   "single": "Jusum wan eksasaes blong luk mo daonlodem pej.",
   "choose": "Jusum wan kaen eksasaes o moa.",
-  "close": "Gobak long ol eksasaes"
+  "close": "Gobak long ol eksasaes",
+  "hands": "Lefhan long lef saed, raethan long raet saed."
 }

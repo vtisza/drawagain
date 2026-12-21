@@ -14,19 +14,21 @@
     "hearts": "Timbilu timbirhi",
     "circles": "Swirhendzevutana",
     "dots": "Hlanganisa mathonsi",
-    "pictures": "Swifaniso",
+    "lines": "Tilayini",
+    "shapes": "Swivumbeko",
     "animals": "Swiharhi",
     "nature": "Ntumbuluko",
     "objects": "Swilo"
   },
   "tips": {
-    "waves": "Landzela magandlati hamambirhi hi nkarhi wun’we ku suka ematlhelo ku ya eka ndhawu ya le xiveni.",
-    "spirals": "Landzela milayeni leyimbirhi leyi rhendzelekaka ku suka exiveni ku ya ehandle.",
-    "peaks": "Landzela milayeni leyimbirhi ya tintshava ku suka ematlhelo ku ya eka ndhawu ya le xiveni.",
-    "hearts": "Sungula eka ximbhovana xa le henhla u landzela timbilu letimbirhi.",
-    "circles": "Sungula ehenhla u ya endzeni kutani u hetisa swirhendzevutana leswimbirhi.",
+    "waves": "Landzela magandlati hamambirhi hi nkarhi wun’we ku suka ematlhelo ku ya eka ndhawu ya le xiveni. Landza miseve.",
+    "spirals": "Landzela milayeni leyimbirhi leyi rhendzelekaka ku suka exiveni ku ya ehandle. Landza miseve.",
+    "peaks": "Landzela milayeni leyimbirhi ya tintshava ku suka ematlhelo ku ya eka ndhawu ya le xiveni. Landza miseve.",
+    "hearts": "Sungula eka ximbhovana xa le henhla u landzela timbilu letimbirhi. Landza miseve.",
+    "circles": "Sungula ehenhla u ya endzeni kutani u hetisa swirhendzevutana leswimbirhi. Landza miseve.",
     "dots": "Hlanganisa mathonsi lama nga ekusuhi hi mavoko hamambirhi ku suka ematlhelo ku ya eka ndhawu ya le xiveni.",
-    "pictures": "Sungula eka mathonsi. Landzela swifaniso hamambirhi hi nkarhi wun’we, layini yin’we hi yin’we."
+    "pictures": "Sungula eka mathonsi. Landza miseve. Dirowa swiphemu swimbirhi swa xifaniso hi nkarhi wun’we. Sungula hi ku dirowa layini ya le handle.",
+    "twins": "Sungula eka mathonsi. Landza miseve. Dirowa xivumbeko lexi fanaka matlhelo hamambirhi hi nkarhi wun'we."
   },
   "level": "Xiyimo",
   "levels": ["Olova", "Exikarhini", "Tika"],
@@ -47,11 +49,12 @@
   "medical": "Switoloveto leswi swo engetela ntsena, a swi sivi vutshunguri bya vatshila. Vutisa mutshila wa ku vuyisela vuswikoti bya miri hi switoloveto ni xiyimo lexi ku fanelaka.",
   "about": "Draw Again i phurojeke ya mahala yo letela mavoko ku tirha swin’we. Mindyangu ni vatirhi va rihanyo va nga kandziyisa leswi va swi lavaka. A ku laveki ku tsarisa. Vuxokoxoko byi sala eka browser.",
   "rights": "Switirhisiwa swi le hansi ka CC BY-NC-SA 4.0. Vatirhi va rihanyo va nga swi tirhisa ni vavabyi eka vutshunguri byo hakeriwa. Ku xavisa nakambe kumbe ku hangalasa ku kuma mali swi lava mpfumelelo wo hlawuleka. Nongonoko wu le hansi ka PolyForm Noncommercial 1.0.0.",
-  "contrib": "Endla khopi eka GitHub. Engetela switoloveto eka geometry.ts kumbe hundzuluxela khopi ya locales/en.json. Tirhisa npm test na npm run build kutani u pfula pull request.",
+  "contrib": "Endla khopi eka GitHub. Engetela switoloveto eka pictures.ts / geometry.ts kumbe hundzuluxela khopi ya locales/en.json. Tirhisa npm test na npm run build kutani u pfula pull request. Swikambelo swi kambela xifaniso xin'wana na xin'wana hi milawu ya ku tika eka rules.ts.",
   "repo": "Phurojeke eka GitHub",
   "license": "Layisense ya switirhisiwa",
   "code": "Layisense ya nongonoko",
   "single": "Hlawula xitoloveto ku vona ni ku kopa tluka.",
   "choose": "Hlawula muxaka wun’we kumbe ku feta.",
-  "close": "Tlhela eka switoloveto"
+  "close": "Tlhela eka switoloveto",
+  "hands": "Voko ra ximatsi etlhelweni ra ximatsi, ra xinene etlhelweni ra xinene."
 }

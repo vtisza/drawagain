@@ -14,19 +14,21 @@
     "hearts": "Akoma abien",
     "circles": "Nkuruwankuruwa",
     "dots": "Ka nsensanee no bom",
-    "pictures": "Mfonini",
+    "lines": "Nsensan",
+    "shapes": "Nsɛsoɔ",
     "animals": "Mmoa",
     "nature": "Abɔde",
     "objects": "Nneɛma"
   },
   "tips": {
-    "waves": "Di asorɔkye abien no akyi bere koro mu fi ano kɔ mfinimfini.",
-    "spirals": "Di ntrama abien no akyi fi mfinimfini kɔ abɔnten.",
-    "peaks": "Di mmepɔw abien no akyi fi ano kɔ mfinimfini.",
-    "hearts": "Fi ɔtokuru a ɛwɔ soro no, na di akoma abien no ho.",
-    "circles": "Fi soro ba mu na wie nkuruwankuruwa abien no.",
+    "waves": "Di asorɔkye abien no akyi bere koro mu fi ano kɔ mfinimfini. Di agyan no akyi.",
+    "spirals": "Di ntrama abien no akyi fi mfinimfini kɔ abɔnten. Di agyan no akyi.",
+    "peaks": "Di mmepɔw abien no akyi fi ano kɔ mfinimfini. Di agyan no akyi.",
+    "hearts": "Fi ɔtokuru a ɛwɔ soro no, na di akoma abien no ho. Di agyan no akyi.",
+    "circles": "Fi soro ba mu na wie nkuruwankuruwa abien no. Di agyan no akyi.",
     "dots": "Fa wo nsa abien no ka nsensanee a ɛbɛn ho no bom fi ano kɔ mfinimfini.",
-    "pictures": "Fi nsensanee no so hyɛ ase. Di mfonini abien no akyi bere koro mu, nsensan baako baako."
+    "pictures": "Fi nsensanee no so hyɛ ase. Di agyan no akyi. Twerɛ mfonini no fa abien no bere koro mu. Di kan twerɛ ahoɔ nsensan no.",
+    "twins": "Fi nsensanee no so hyɛ ase. Di agyan no akyi. Twerɛ nsɛsoɔ korɔ no wɔ afa abien no nyinaa so bere koro mu."
   },
   "level": "Ɔfã",
   "levels": ["Mmerɛw", "Mfinimfini", "Den"],
@@ -43,15 +45,16 @@
   "working": "Yɛresiesie PDF…",
   "error": "San sɔ hwɛ.",
   "help": "Sɛnea wobɛyɛ",
-  "guide": "Tena ase yiye. Fa krataa no bata pon no so. Kura pɛnsere biako wɔ nsa biara mu. Fa benkum yɛ benkum na fa nifa yɛ nifa bere koro mu, ntoatoaso baako biara. Gye w’ahome sɛ ɛho hia.",
+  "guide": "Tena ase yiye. Fa krataa no bata pon no so. Kura pɛnsere biako wɔ nsa biara mu. Fa benkum yɛ benkum na fa nifa yɛ nifa bere koro mu, nsensan baako biara. Gye w’ahome sɛ ɛho hia.",
   "medical": "Nteɛso yi yɛ mmoa foforo. Ɛnsi animdefo ayaresa ananmu. Bisa wo ayaresa ho nimdefo nteɛso ne ɔfã a ɛfata wo.",
   "about": "Draw Again yɛ adwuma a wɔyɛ kwa de tete nsa abien no ma ɛyɛ adwuma bom. Abusua ne ayaresa adwumayɛfo betumi atintim dodow a wohia. Ɛho nhia sɛ wokyerɛw wo din. Wo nsɛm wɔ wo browser mu.",
   "rights": "Nneɛma no hyɛ CC BY-NC-SA 4.0 ase. Ayaresa adwumayɛfo betumi de adi dwuma ne ayarefo wɔ ayaresa a wogye sika ho mu. Wuhia kwan soronko sɛ wobɛsan atɔn anaa wobɛkyekyɛ de apɛ mfaso. Softwea hyɛ PolyForm Noncommercial 1.0.0 ase.",
-  "contrib": "Yɛ bi wɔ GitHub. Fa nteɛso ka geometry.ts ho anaa kyerɛ locales/en.json bi ase. Yɛ npm test ne npm run build na bue pull request.",
+  "contrib": "Yɛ bi wɔ GitHub. Fa nteɛso ka pictures.ts / geometry.ts ho anaa kyerɛ locales/en.json bi ase. Yɛ npm test ne npm run build na bue pull request. Nsɔhwɛ no hwɛ mfoni biara ho wɔ den mmara a ɛwɔ rules.ts mu.",
   "repo": "Adwuma wɔ GitHub",
   "license": "Nneɛma ho kwan",
   "code": "Softwea ho kwan",
   "single": "Paw nteɛso na hwɛ krataa no na twe.",
   "choose": "Paw nteɛso biako anaa nea ɛboro saa.",
-  "close": "San kɔ nteɛso no so"
+  "close": "San kɔ nteɛso no so",
+  "hands": "Benkum nsa wɔ benkum so, nifa nsa wɔ nifa so."
 }

@@ -14,19 +14,21 @@
     "hearts": "Nā puʻuwai kūlike",
     "circles": "Nā pōʻai",
     "dots": "Hoʻohui i nā kiko",
-    "pictures": "Nā kiʻi",
+    "lines": "Nā laina",
+    "shapes": "Nā kinona",
     "animals": "Nā holoholona",
     "nature": "Ke ao kūlohelohe",
     "objects": "Nā mea"
   },
   "tips": {
-    "waves": "E hahai pū i nā nalu ʻelua mai nā ʻaoʻao a i waena.",
-    "spirals": "E hahai i nā wili ʻelua mai waena aku i waho.",
-    "peaks": "E hahai i nā lālani mauna ʻelua mai nā ʻaoʻao a i waena.",
-    "hearts": "E hahai i nā puʻuwai ʻelua mai ka lua ma luna.",
-    "circles": "E hoʻomaka ma luna i loko a hoʻopau i nā pōʻai ʻelua.",
+    "waves": "E hahai pū i nā nalu ʻelua mai nā ʻaoʻao a i waena. E hahai i nā pua.",
+    "spirals": "E hahai i nā wili ʻelua mai waena aku i waho. E hahai i nā pua.",
+    "peaks": "E hahai i nā lālani mauna ʻelua mai nā ʻaoʻao a i waena. E hahai i nā pua.",
+    "hearts": "E hahai i nā puʻuwai ʻelua mai ka lua ma luna. E hahai i nā pua.",
+    "circles": "E hoʻomaka ma luna i loko a hoʻopau i nā pōʻai ʻelua. E hahai i nā pua.",
     "dots": "E hoʻohui i nā kiko kokoke me nā lima ʻelua mai nā ʻaoʻao a i waena.",
-    "pictures": "E hoʻomaka ma nā kiko. E hahai pū i nā kiʻi ʻelua, hoʻokahi laina i ka manawa."
+    "pictures": "E hoʻomaka ma nā kiko. E hahai i nā pua. E kahakiʻi pū i nā hapalua ʻelua o ke kiʻi. E kaha mua i ke kaʻe.",
+    "twins": "E hoʻomaka ma nā kiko. E hahai i nā pua. E kaha i ke ʻano like ma nā ʻaoʻao ʻelua i ka manawa hoʻokahi."
   },
   "level": "Pae",
   "levels": ["Maʻalahi", "Waena", "Paʻakikī"],
@@ -43,15 +45,16 @@
   "working": "Ke hana nei i ka PDF…",
   "error": "E hoʻāʻo hou.",
   "help": "Pehea e hoʻomaʻamaʻa ai",
-  "guide": "E noho ʻoluʻolu. E hoʻopaʻa i ka pepa ma ka pākaukau. E paʻa i kahi penikala ma kēlā me kēia lima. E kaha pū ma ka hema me ka lima hema a ma ka ʻākau me ka lima ʻākau, hoʻokahi lālani i ka manawa. E hoʻomaha ke pono.",
+  "guide": "E noho ʻoluʻolu. E hoʻopaʻa i ka pepa ma ka pākaukau. E paʻa i kahi penikala ma kēlā me kēia lima. E kaha pū ma ka hema me ka lima hema a ma ka ʻākau me ka lima ʻākau, hoʻokahi laina i ka manawa. E hoʻomaha ke pono.",
   "medical": "He kōkua hou wale nō kēia. ʻAʻole ia he pani no ka mālama ʻoihana e hoʻihoʻi ai i ka ikaika. E nīnau i kāu loea no nā haʻawina a me ka pae kūpono.",
   "about": "He papahana manuahi ʻo Draw Again e hoʻomaʻamaʻa i ka hana pū ʻana o nā lima. Hiki i nā ʻohana a me nā limahana olakino ke paʻi e like me ka pono. ʻAʻohe kākau inoa. Noho ka ʻike ma ka polokalamu kele pūnaewele.",
   "rights": "Nā lako ma lalo o CC BY-NC-SA 4.0. Hiki i nā limahana olakino ke hoʻohana me nā maʻi ma nā kau uku. Pono ka ʻae kūikawā no ke kūʻai hou ʻana a i ʻole ka hāʻawi ʻana no ka loaʻa kālā. Polokalamu ma lalo o PolyForm Noncommercial 1.0.0.",
-  "contrib": "E hana i kope ma GitHub. E hoʻohui i nā haʻawina ma geometry.ts a i ʻole e unuhi i kope o en.json. E holo i npm test a me npm run build a wehe i pull request.",
+  "contrib": "E hana i kope ma GitHub. E hoʻohui i nā haʻawina ma pictures.ts / geometry.ts a i ʻole e unuhi i kope o en.json. E holo i npm test a me npm run build a wehe i pull request. Nānā nā hoʻāʻo i kēlā me kēia kiʻi me nā lula paʻakikī ma rules.ts.",
   "repo": "Papahana ma GitHub",
   "license": "Laikini lako",
   "code": "Laikini polokalamu",
   "single": "E koho i haʻawina e nānā a hoʻoiho i ka ʻaoʻao.",
   "choose": "E koho i hoʻokahi ʻano haʻawina a ʻoi.",
-  "close": "Hoʻi i nā haʻawina"
+  "close": "Hoʻi i nā haʻawina",
+  "hands": "Ka lima hema ma ka ʻaoʻao hema, ka lima ʻākau ma ka ʻaoʻao ʻākau."
 }

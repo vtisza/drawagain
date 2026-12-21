@@ -14,19 +14,21 @@
     "hearts": "Fuan simétriku",
     "circles": "Sírkulu",
     "dots": "Liga pontu sira",
-    "pictures": "Imajen",
+    "lines": "Liña",
+    "shapes": "Forma",
     "animals": "Animál",
     "nature": "Natureza",
     "objects": "Sasán"
   },
   "tips": {
-    "waves": "Tuir laloran rua hamutuk husi ninin ba klaran.",
-    "spirals": "Tuir espirál rua husi klaran ba li’ur.",
-    "peaks": "Tuir liña foho rua husi ninin ba klaran.",
-    "hearts": "Dezeña fuan rua husi kle’an iha leten.",
-    "circles": "Hahú iha leten ba laran no kompleta sírkulu rua.",
+    "waves": "Tuir laloran rua hamutuk husi ninin ba klaran. Tuir rama sira.",
+    "spirals": "Tuir espirál rua husi klaran ba li’ur. Tuir rama sira.",
+    "peaks": "Tuir liña foho rua husi ninin ba klaran. Tuir rama sira.",
+    "hearts": "Dezeña fuan rua husi kle’an iha leten. Tuir rama sira.",
+    "circles": "Hahú iha leten ba laran no kompleta sírkulu rua. Tuir rama sira.",
     "dots": "Liga pontu besik malu ho liman rua husi ninin ba klaran.",
-    "pictures": "Hahú husi pontu sira. Tuir imajen rua hamutuk, liña ida-idak."
+    "pictures": "Hahú husi pontu sira. Tuir rama sira. Halo imajen nia balun rua hamutuk. Dezeña uluk liña li'ur.",
+    "twins": "Hahú husi pontu sira. Tuir rama sira. Dezeña forma hanesan iha sorin rua iha tempu hanesan."
   },
   "level": "Nivel",
   "levels": ["Fasil", "Médiu", "Difísil"],
@@ -47,11 +49,12 @@
   "medical": "Ezersísiu sira-ne’e kompleta reabilitasaun profisionál, la substitui nia. Konsulta espesialista reabilitasaun kona-ba ezersísiu no nivel apropriadu.",
   "about": "Draw Again mak projetu grátis ba koordinasaun liman. Família no profisionál bele imprime tuir nesesidade. La presiza rejistu. Dadus hela iha navegadór.",
   "rights": "Materiál tuir CC BY-NC-SA 4.0. Profisionál saúde bele uza ho pasiente iha sesaun selu. Fa’an fali ba komérsiu ka distribui atu hetan lukru presiza lisensa ketak. Software tuir PolyForm Noncommercial 1.0.0.",
-  "contrib": "Kria kópia iha GitHub. Aumenta ezersísiu iha geometry.ts ka tradús kópia en.json. Hala’o npm test no npm run build depois loke pull request.",
+  "contrib": "Kria kópia iha GitHub. Aumenta ezersísiu iha pictures.ts / geometry.ts ka tradús kópia en.json. Hala’o npm test no npm run build depois loke pull request. Teste sira haree dezeñu ida-idak tuir regra susar nian iha rules.ts.",
   "repo": "Projetu iha GitHub",
   "license": "Lisensa materiál",
   "code": "Lisensa software",
   "single": "Hili ezersísiu atu haree no hatún pájina.",
   "choose": "Hili pelumenus tipu ezersísiu ida.",
-  "close": "Fila ba ezersísiu"
+  "close": "Fila ba ezersísiu",
+  "hands": "Liman karuk iha sorin karuk, liman los iha sorin los."
 }

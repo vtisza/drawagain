@@ -14,19 +14,21 @@
     "hearts": "Speilvendte hjerter",
     "circles": "Sirkler",
     "dots": "Forbind prikker",
-    "pictures": "Bilder",
+    "lines": "Linjer",
+    "shapes": "Former",
     "animals": "Dyr",
     "nature": "Natur",
     "objects": "Ting"
   },
   "tips": {
-    "waves": "Følg begge bølgene samtidig fra kantene mot midten.",
-    "spirals": "Følg begge spiralene fra midten og utover.",
-    "peaks": "Følg begge fjellinjene fra kantene mot midten.",
-    "hearts": "Følg begge hjertene fra hakket øverst.",
-    "circles": "Start øverst, gå innover og fullfør begge sirklene.",
+    "waves": "Følg begge bølgene samtidig fra kantene mot midten. Følg pilene.",
+    "spirals": "Følg begge spiralene fra midten og utover. Følg pilene.",
+    "peaks": "Følg begge fjellinjene fra kantene mot midten. Følg pilene.",
+    "hearts": "Følg begge hjertene fra hakket øverst. Følg pilene.",
+    "circles": "Start øverst, gå innover og fullfør begge sirklene. Følg pilene.",
     "dots": "Forbind prikkene i rekkefølge med begge hender fra kantene mot midten.",
-    "pictures": "Start ved prikkene. Følg begge bildene samtidig, én linje om gangen."
+    "pictures": "Start ved prikkene. Følg pilene. Tegn begge halvdelene av bildet samtidig. Tegn omrisset først.",
+    "twins": "Start ved prikkene. Følg pilene. Tegn den samme formen på begge sider samtidig."
   },
   "level": "Nivå",
   "levels": ["Nybegynner", "Middels", "Avansert"],
@@ -43,15 +45,16 @@
   "working": "Lager PDF…",
   "error": "Prøv igjen.",
   "help": "Slik øver du",
-  "guide": "Sitt godt. Fest arket på bordet. Hold en blyant i hver hånd. Tegn samtidig med venstre hånd til venstre og høyre til høyre, rad for rad. Ta pauser ved behov.",
+  "guide": "Sitt godt. Fest arket på bordet. Hold en blyant i hver hånd. Tegn samtidig med venstre hånd til venstre og høyre til høyre, strek for strek. Ta pauser ved behov.",
   "medical": "Øvelsene supplerer og erstatter ikke profesjonell rehabilitering. Spør behandleren om passende øvelser og nivå.",
   "about": "Draw Again er et gratis prosjekt for håndkoordinasjon. Pårørende og fagfolk kan skrive ut så mange ark de trenger. Ingen konto. Data blir i nettleseren.",
   "rights": "Materiale under CC BY-NC-SA 4.0. Helsepersonell kan bruke det med pasienter i betalte timer. Kommersielt videresalg og videreformidling med fortjeneste krever egen tillatelse. Programvare under PolyForm Noncommercial 1.0.0.",
-  "contrib": "Lag en fork på GitHub. Legg til øvelser i geometry.ts eller oversett en kopi av en.json. Test med npm test og npm run build og åpne en pull request.",
+  "contrib": "Lag en fork på GitHub. Legg til øvelser i pictures.ts / geometry.ts eller oversett en kopi av en.json. Test med npm test og npm run build og åpne en pull request. Testene kontrollerer hver tegning mot vanskelighetsreglene i rules.ts.",
   "repo": "Prosjekt på GitHub",
   "license": "Materiallisens",
   "code": "Programvarelisens",
   "single": "Velg en øvelse for å se og laste ned arket.",
   "choose": "Velg minst én øvelsestype.",
-  "close": "Tilbake til øvelser"
+  "close": "Tilbake til øvelser",
+  "hands": "Venstre hånd på venstre side, høyre hånd på høyre side."
 }

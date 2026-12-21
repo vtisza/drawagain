@@ -14,19 +14,21 @@
     "hearts": "Corazones en espejo",
     "circles": "Círculos",
     "dots": "Unir puntos",
-    "pictures": "Dibujos",
+    "lines": "Líneas",
+    "shapes": "Formas",
     "animals": "Animales",
     "nature": "Naturaleza",
     "objects": "Objetos"
   },
   "tips": {
-    "waves": "Sigue ambas ondas a la vez desde los puntos exteriores hacia el medio.",
-    "spirals": "Traza ambas espirales desde el centro hacia fuera.",
-    "peaks": "Sigue ambas líneas de cumbres desde los extremos hacia el medio.",
-    "hearts": "Repasa ambos corazones desde la hendidura superior.",
-    "circles": "Desde los puntos superiores, ve hacia dentro y completa ambos círculos.",
+    "waves": "Sigue ambas ondas a la vez desde los puntos exteriores hacia el medio. Siga las flechas.",
+    "spirals": "Traza ambas espirales desde el centro hacia fuera. Siga las flechas.",
+    "peaks": "Sigue ambas líneas de cumbres desde los extremos hacia el medio. Siga las flechas.",
+    "hearts": "Repasa ambos corazones desde la hendidura superior. Siga las flechas.",
+    "circles": "Desde los puntos superiores, ve hacia dentro y completa ambos círculos. Siga las flechas.",
     "dots": "Une los puntos contiguos con ambas manos desde los extremos hacia el medio.",
-    "pictures": "Empieza en los puntos. Repasa ambos dibujos a la vez, línea por línea."
+    "pictures": "Empieza en los puntos. Siga las flechas. Dibuja las dos mitades del dibujo a la vez. Dibuje primero el contorno.",
+    "twins": "Empieza en los puntos. Siga las flechas. Dibuje la misma forma en ambos lados a la vez."
   },
   "level": "Dificultad",
   "levels": ["Inicial", "Intermedio", "Avanzado"],
@@ -43,15 +45,16 @@
   "working": "Preparando el PDF…",
   "error": "Inténtalo de nuevo.",
   "help": "Cómo practicar",
-  "guide": "Siéntate cómodamente y fija la hoja a la mesa. Usa un lápiz en cada mano. Dibuja a la izquierda con la mano izquierda y a la derecha con la derecha, a la vez, fila por fila. Descansa cuando lo necesites.",
+  "guide": "Siéntate cómodamente y fija la hoja a la mesa. Usa un lápiz en cada mano. Dibuja a la izquierda con la mano izquierda y a la derecha con la derecha, a la vez, línea por línea. Descansa cuando lo necesites.",
   "medical": "Estos ejercicios complementan la rehabilitación profesional y no la sustituyen. Consulta a tu especialista qué ejercicios y nivel te convienen.",
   "about": "Draw Again es un proyecto gratuito para practicar la coordinación manual. Familias y profesionales pueden imprimir todas las fichas que necesiten. Sin registro. Tus datos se quedan en el navegador.",
   "rights": "Materiales bajo CC BY-NC-SA 4.0. El personal sanitario puede usarlos con pacientes en sesiones de pago. La reventa comercial y la redistribución monetizada requieren permiso aparte. Software bajo PolyForm Noncommercial 1.0.0.",
-  "contrib": "Bifurca el repositorio en GitHub. Añade ejercicios en geometry.ts o traduce una copia de en.json. Comprueba el código con npm test y npm run build y abre una solicitud de incorporación de cambios.",
+  "contrib": "Bifurca el repositorio en GitHub. Añade ejercicios en pictures.ts / geometry.ts o traduce una copia de en.json. Comprueba el código con npm test y npm run build y abre una solicitud de incorporación de cambios. Las pruebas comprueban cada dibujo con las reglas de dificultad de rules.ts.",
   "repo": "Proyecto en GitHub",
   "license": "Licencia del material",
   "code": "Licencia del software",
   "single": "Elige un ejercicio para ver y descargar la ficha.",
   "choose": "Elige al menos un tipo de ejercicio.",
-  "close": "Volver a los ejercicios"
+  "close": "Volver a los ejercicios",
+  "hands": "Mano izquierda en el lado izquierdo, mano derecha en el lado derecho."
 }

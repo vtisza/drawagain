@@ -14,19 +14,21 @@
     "hearts": "Spieëlbeeldharte",
     "circles": "Sirkels",
     "dots": "Verbind die kolletjies",
-    "pictures": "Prente",
+    "lines": "Lyne",
+    "shapes": "Vorms",
     "animals": "Diere",
     "nature": "Natuur",
     "objects": "Voorwerpe"
   },
   "tips": {
-    "waves": "Volg albei golwe gelyk van die buitenste kolletjies na die middel.",
-    "spirals": "Volg albei spirale van die middel na buite.",
-    "peaks": "Volg albei rye bergpieke van die kante na die middel.",
-    "hearts": "Trek albei harte vanaf die keep bo na.",
-    "circles": "Begin bo, beweeg na binne en voltooi albei sirkels.",
+    "waves": "Volg albei golwe gelyk van die buitenste kolletjies na die middel. Volg die pyle.",
+    "spirals": "Volg albei spirale van die middel na buite. Volg die pyle.",
+    "peaks": "Volg albei rye bergpieke van die kante na die middel. Volg die pyle.",
+    "hearts": "Trek albei harte vanaf die keep bo na. Volg die pyle.",
+    "circles": "Begin bo, beweeg na binne en voltooi albei sirkels. Volg die pyle.",
     "dots": "Verbind die opeenvolgende kolletjies met albei hande van die kante na die middel.",
-    "pictures": "Begin by die kolletjies. Volg albei prente gelyk, een lyn op ’n slag."
+    "pictures": "Begin by die kolletjies. Volg die pyle. Teken albei helftes van die prent gelyk. Teken eers die buitelyn.",
+    "twins": "Begin by die kolletjies. Volg die pyle. Teken dieselfde vorm gelyktydig aan albei kante."
   },
   "level": "Moeilikheidsgraad",
   "levels": ["Beginner", "Gemiddeld", "Gevorderd"],
@@ -43,15 +45,16 @@
   "working": "PDF word geskep…",
   "error": "Probeer weer.",
   "help": "Hoe om te oefen",
-  "guide": "Sit gemaklik. Heg die vel aan die tafel vas. Hou ’n potlood in elke hand. Teken gelyk met jou linkerhand links en jou regterhand regs, een ry op ’n slag. Rus wanneer nodig.",
+  "guide": "Sit gemaklik. Heg die vel aan die tafel vas. Hou ’n potlood in elke hand. Teken gelyk met jou linkerhand links en jou regterhand regs, een lyn op ’n slag. Rus wanneer nodig.",
   "medical": "Hierdie oefeninge vul professionele rehabilitasie aan en vervang dit nie. Vra jou rehabilitasiespesialis watter oefeninge en vlak geskik is.",
   "about": "Draw Again is ’n gratis projek om handkoördinasie te oefen. Gesinne en gesondheidswerkers kan soveel velle druk as wat nodig is. Geen registrasie nie. Data bly in jou blaaier.",
   "rights": "Materiaal onder CC BY-NC-SA 4.0. Gesondheidswerkers mag dit met pasiënte tydens betaalde sessies gebruik. Kommersiële herverkoop en verspreiding vir wins vereis afsonderlike toestemming. Sagteware onder PolyForm Noncommercial 1.0.0.",
-  "contrib": "Maak ’n kopie op GitHub. Voeg oefeninge by geometry.ts of vertaal ’n kopie van locales/en.json. Voer npm test en npm run build uit en open ’n trekversoek.",
+  "contrib": "Maak ’n kopie op GitHub. Voeg oefeninge by pictures.ts / geometry.ts of vertaal ’n kopie van locales/en.json. Voer npm test en npm run build uit en open ’n trekversoek. Die toetse kontroleer elke tekening teen die moeilikheidsreëls in rules.ts.",
   "repo": "Projek op GitHub",
   "license": "Materiaallisensie",
   "code": "Sagtewarelisensie",
   "single": "Kies ’n oefening om die vel te sien en af te laai.",
   "choose": "Kies minstens een soort oefening.",
-  "close": "Terug na oefeninge"
+  "close": "Terug na oefeninge",
+  "hands": "Linkerhand aan die linkerkant, regterhand aan die regterkant."
 }

@@ -20,19 +20,21 @@
     "hearts": "Tükrözött szívek",
     "circles": "Körök",
     "dots": "Pontösszekötő",
-    "pictures": "Képek",
+    "lines": "Vonalak",
+    "shapes": "Formák",
     "animals": "Állatok",
     "nature": "Természet",
     "objects": "Tárgyak"
   },
   "tips": {
-    "waves": "Indulj a két szélső ponttól. Kövesd egyszerre a két hullámvonalat középre.",
-    "spirals": "Indulj a középső pontokból. Mindkét kézzel egyszerre haladj lassan kifelé a spirálokon.",
-    "peaks": "Indulj a szélső pontoktól. Mindkét kézzel egyszerre haladj fel és le a hegyeken középre.",
-    "hearts": "Kezdd a felső mélyedésnél. Egyszerre rajzold körbe a két szívet a kiindulópontig.",
-    "circles": "Kezdd a felső pontoknál. Először befelé indulj, majd rajzold körbe mindkét kört.",
+    "waves": "Indulj a két szélső ponttól. Kövesd egyszerre a két hullámvonalat középre. Kövesd a nyilakat.",
+    "spirals": "Indulj a középső pontokból. Mindkét kézzel egyszerre haladj lassan kifelé a spirálokon. Kövesd a nyilakat.",
+    "peaks": "Indulj a szélső pontoktól. Mindkét kézzel egyszerre haladj fel és le a hegyeken középre. Kövesd a nyilakat.",
+    "hearts": "Kezdd a felső mélyedésnél. Egyszerre rajzold körbe a két szívet a kiindulópontig. Kövesd a nyilakat.",
+    "circles": "Kezdd a felső pontoknál. Először befelé indulj, majd rajzold körbe mindkét kört. Kövesd a nyilakat.",
     "dots": "Indulj a szélső pontoktól. Mindkét kézzel kösd össze a szomszédos pontokat középre haladva.",
-    "pictures": "Indulj a pontoktól. Rajzold át egyszerre a két képet, vonalról vonalra."
+    "pictures": "Indulj a pontoktól. Kövesd a nyilakat. Rajzold egyszerre a kép két felét. Először a körvonalat rajzold meg.",
+    "twins": "Indulj a pontoktól. Kövesd a nyilakat. Rajzold meg ugyanazt a formát egyszerre mindkét oldalon."
   },
   "level": "Nehézség",
   "levels": ["Kezdő", "Középhaladó", "Haladó"],
@@ -49,15 +51,16 @@
   "working": "PDF készítése…",
   "error": "Nem sikerült elkészíteni a PDF-et. Próbáld újra.",
   "help": "Hogyan gyakorolj?",
-  "guide": "Ülj kényelmesen, rögzítsd a lapot egy sima felületen. Fogj egy-egy ceruzát mindkét kezedbe. A bal kezeddel a bal oldalon, a jobbal a jobb oldalon dolgozz. Haladj egyszerre két kézzel, soronként. Nem baj, ha nem sikerül pontosan. Pihenj, amikor szükséged van rá.",
+  "guide": "Ülj kényelmesen, rögzítsd a lapot egy sima felületen. Fogj egy-egy ceruzát mindkét kezedbe. A bal kezeddel a bal oldalon, a jobbal a jobb oldalon dolgozz. Haladj egyszerre két kézzel, vonalanként. Nem baj, ha nem sikerül pontosan. Pihenj, amikor szükséged van rá.",
   "medical": "A feladatok kiegészítő gyakorlásra szolgálnak, nem helyettesítik a szakszerű rehabilitációt. A megfelelő gyakorlatokról és nehézségi szintről kérdezd meg rehabilitációs szakemberedet.",
   "about": "A Draw Again ingyenes közösségi kezdeményezés azoknak, akik stroke után vagy más okból szeretnék gyakorolni a kézmozgások összehangolását. A családtagok, gondozók és szakemberek tetszőleges számú lapot nyomtathatnak. Nincs regisztráció vagy fizetés. A beállítások és a PDF-ek a böngésződben maradnak.",
   "rights": "A feladatlapok licence CC BY-NC-SA 4.0. Egészségügyi szakemberek fizetős foglalkozáson is használhatják a lapokat betegeikkel. Kereskedelmi továbbértékesítéshez vagy bevételszerző terjesztéshez külön engedély kell. A szoftver külön licence PolyForm Noncommercial 1.0.0.",
-  "contrib": "Készíts másolatot a GitHub-tárolóról. Új mintához bővítsd a geometry.ts fájlt és írj tesztet. Fordításhoz másold le az en.json fájlt és fordíts le minden bejegyzést. Kódmódosításkor ellenőrizd a billentyűzetes használatot és mindkét papírméretet. Futtasd az npm test és az npm run build parancsot, majd küldj be egy pull requestet a változtatások leírásával.",
+  "contrib": "Készíts másolatot a GitHub-tárolóról. Új mintához bővítsd a pictures.ts / geometry.ts fájlt és írj tesztet. Fordításhoz másold le az en.json fájlt és fordíts le minden bejegyzést. Kódmódosításkor ellenőrizd a billentyűzetes használatot és mindkét papírméretet. Futtasd az npm test és az npm run build parancsot, majd küldj be egy pull requestet a változtatások leírásával. A tesztek minden rajzot ellenőriznek a rules.ts nehézségi szabályai szerint.",
   "repo": "Projekt a GitHubon",
   "license": "Feladatlapok licence",
   "code": "Szoftverlicenc",
   "single": "Válassz gyakorlatot az előnézethez és egy feladatlap letöltéséhez.",
   "choose": "Válassz legalább egy feladattípust.",
-  "close": "Vissza a gyakorlatokhoz"
+  "close": "Vissza a gyakorlatokhoz",
+  "hands": "Bal kéz a bal oldalon, jobb kéz a jobb oldalon."
 }
