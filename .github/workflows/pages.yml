@@ -20,6 +20,7 @@ jobs:
       - run: npm run build
         env:
           VITE_REPO: https://github.com/${{ github.repository }}
+          VITE_GA_ID: G-PRD7H3W13R
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
