@@ -1,5 +1,5 @@
 import { direction, normalize } from "./language.ts";
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect, useRef } from "react";
 import { createRoot } from "react-dom/client";
 import {
   ArrowRight,
@@ -36,11 +36,13 @@ import "@fontsource/lora/600.css";
 import { printScript } from "./scripts";
 import {
   enabled as analytics,
+  initializeConsent,
   setConsent,
   setLanguage as analyticsLanguage,
   start as startAnalytics,
   storedConsent,
   track,
+  watchConsent,
 } from "./analytics.ts";
 import "./style.css";
 const localNames: Record<string, string> = {
@@ -251,7 +253,16 @@ function App() {
     [hash, route] = useState(location.hash),
     [open, toggle] = useState(false),
     [consent, decide] = useState(storedConsent),
-    [asking, ask] = useState(analytics && !storedConsent());
+    [asking, ask] = useState(analytics && !storedConsent()),
+    [privacy, showPrivacy] = useState(false);
+  useEffect(
+    () =>
+      watchConsent((choice) => {
+        decide(choice);
+        ask(!choice);
+      }),
+    [],
+  );
   useEffect(() => {
     let active = true;
     setFailed(false);
@@ -298,7 +309,7 @@ function App() {
       section: routes[page],
       item: single ? id : undefined,
     });
-  }, [page, single ? id : ""]);
+  }, [page, single ? id : "", consent, Boolean(loaded)]);
   useEffect(() => {
     window.onpopstate = () => setLang(initialLanguage());
     window.onhashchange = () => {
@@ -748,15 +759,21 @@ function App() {
         <p>{t.medical}</p>
         <a href="#about">CC BY-NC-SA 4.0</a>
         {analytics && (
-          <button className="link" onClick={() => ask(true)}>
-            {t.cookies}
-          </button>
+          <>
+            <button className="link" onClick={() => ask(true)}>
+              {t.cookies}
+            </button>
+            <button className="link" onClick={() => showPrivacy(true)}>
+              {t.privacyDetails}
+            </button>
+          </>
         )}
       </footer>
       {asking && (
         <ConsentBanner
           t={t}
           choice={consent}
+          onDetails={() => showPrivacy(true)}
           onChoose={(value) => {
             setConsent(value);
             decide(value);
@@ -764,16 +781,21 @@ function App() {
           }}
         />
       )}
+      {privacy && (
+        <PrivacyDetails t={t} lang={lang} onClose={() => showPrivacy(false)} />
+      )}
     </>
   );
 }
 function ConsentBanner({
   t,
   choice,
+  onDetails,
   onChoose,
 }: {
   t: Awaited<ReturnType<typeof translation>>["t"];
   choice: "granted" | "denied" | undefined;
+  onDetails: () => void;
   onChoose: (value: "granted" | "denied") => void;
 }) {
   return (
@@ -782,7 +804,7 @@ function ConsentBanner({
       role="dialog"
       aria-modal="false"
       aria-labelledby="consent-title"
-      aria-describedby="consent-text"
+      aria-describedby="consent-text consent-choice"
     >
       <svg
         className="consent-art"
@@ -805,9 +827,10 @@ function ConsentBanner({
       <div className="consent-body">
         <h2 id="consent-title">{t.consentTitle}</h2>
         <p id="consent-text">{t.consentText}</p>
+        <p id="consent-choice">{t.consentChoice}</p>
         <div className="consent-actions">
           <button
-            className="primary"
+            className="secondary"
             aria-pressed={choice === "granted" || undefined}
             onClick={() => onChoose("granted")}
           >
@@ -821,8 +844,79 @@ function ConsentBanner({
             {t.decline}
           </button>
         </div>
+        <button className="link" onClick={onDetails}>
+          {t.privacyDetails}
+        </button>
       </div>
     </div>
   );
 }
+function PrivacyDetails({
+  t,
+  lang,
+  onClose,
+}: {
+  t: Awaited<ReturnType<typeof translation>>["t"];
+  lang: string;
+  onClose: () => void;
+}) {
+  const dialog = useRef<HTMLDialogElement>(null);
+  useEffect(() => {
+    dialog.current?.showModal();
+  }, []);
+  const operator = import.meta.env.VITE_PRIVACY_OPERATOR || "Draw Again";
+  const contact =
+    import.meta.env.VITE_PRIVACY_CONTACT_URL ||
+    import.meta.env.VITE_REPO ||
+    "https://github.com/vtisza/drawagain";
+  const retention = Number(import.meta.env.VITE_GA_RETENTION_MONTHS);
+  return (
+    <dialog
+      className="privacy-details"
+      ref={dialog}
+      aria-labelledby="privacy-title"
+      onClose={onClose}
+    >
+      <h2 id="privacy-title">{t.privacyDetails}</h2>
+      <p>{t.consentText}</p>
+      <p>{t.privacyActivity}</p>
+      <p>{t.privacyStorage}</p>
+      <p>{t.privacyChoice}</p>
+      <p>{t.privacyGoogle}</p>
+      <dl>
+        <dt>{t.privacyOperator}</dt>
+        <dd>
+          <bdi>{operator}</bdi>
+        </dd>
+        {Number.isInteger(retention) && retention > 0 && (
+          <>
+            <dt>{t.privacyRetentionMonths}</dt>
+            <dd>{new Intl.NumberFormat(lang).format(retention)}</dd>
+          </>
+        )}
+      </dl>
+      <ul>
+        <li>
+          <a href="https://policies.google.com/technologies/partner-sites">
+            {t.privacyGoogleLink}
+          </a>
+        </li>
+        <li>
+          <a href="https://support.google.com/analytics/answer/7667196">
+            {t.privacyRetention}
+          </a>
+        </li>
+        <li>
+          <a href={contact}>{t.privacyContact}</a>
+        </li>
+      </ul>
+      <form method="dialog">
+        <button className="secondary" autoFocus>
+          {t.privacyClose}
+        </button>
+      </form>
+    </dialog>
+  );
+}
+initializeConsent();
 createRoot(document.getElementById("root")!).render(<App />);

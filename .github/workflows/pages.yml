@@ -21,6 +21,9 @@ jobs:
         env:
           VITE_REPO: https://github.com/${{ github.repository }}
           VITE_GA_ID: G-1G2C4ZM47K
+          VITE_PRIVACY_OPERATOR: ${{ vars.VITE_PRIVACY_OPERATOR }}
+          VITE_PRIVACY_CONTACT_URL: ${{ vars.VITE_PRIVACY_CONTACT_URL }}
+          VITE_GA_RETENTION_MONTHS: ${{ vars.VITE_GA_RETENTION_MONTHS }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

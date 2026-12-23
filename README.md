@@ -22,6 +22,16 @@ Use `?lang=zh-Hant` for Traditional Chinese or `?lang=yue` for Cantonese. Chines
 
 Put the contents of this folder at the root of a public GitHub repository. Select GitHub Actions under Settings → Pages → Build and deployment. Push to main or run the workflow manually on main. Pull requests build and test without deploying. The workflow supplies VITE_REPO for the contribution link. Set this variable to your repository URL when building elsewhere. The link is omitted when unset. VITE_GA_ID sets the Google Analytics measurement ID; without it there is no banner and no tracking. All paths are relative and routes use URL fragments.
 
+## Analytics and privacy notice
+
+The analytics banner and cookie and privacy notice use the selected site language. The new consent notice asks returning visitors who accepted the previous version to choose again. Existing refusals carry over. The browser remembers the choice for 180 days. GA4 cookies are configured for up to 180 days without renewal on each visit.
+
+Set the following GitHub repository variables for the Pages build, or pass them in the environment when building locally:
+
+- `VITE_PRIVACY_OPERATOR` gives the name of the person or organization operating the site. The notice shows Draw Again if this is unset.
+- `VITE_PRIVACY_CONTACT_URL` supplies the privacy contact, such as a contact page or a `mailto:` URL. The notice links to the project repository if this is unset.
+- `VITE_GA_RETENTION_MONTHS` displays the verified GA4 user and event data retention in months when both periods are the same. This only changes the notice. Set the retention period in the GA4 property and check its data sharing, linked products and international transfer disclosures against the notice before publishing.
+
 ## Contributing
 
 Fork the repository, use a topic branch and submit a pull request with your test results. Read [the design decision](ARCHITECTURE.md). Exercises are grouped in `exercises.ts`: Lines, Shapes, Animals, Nature and Objects. Add a generated pattern in geometry.ts, assign it to a group in `exercises.ts`, add its name and short tip to each dictionary, and add coverage in test.ts. The shared difficulty test checks every pattern against `rules.ts` automatically, so size and spacing must follow from those limits. Group cards in the library are drawn from the exercises themselves.

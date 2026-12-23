@@ -283,6 +283,13 @@ test("every language states the language count through one placeholder", () => {
   for (const t of dictionaries)
     assert.equal(t.available.split("{n}").length, 2, t.available);
 });
+test("all consent translations distinguish accepting and rejecting analytics", () => {
+  for (const t of dictionaries) {
+    assert.notEqual(t.accept.trim(), t.decline.trim(), t.consentTitle);
+    assert.match(t.privacyStorage, /_ga\b/);
+    assert.ok(t.privacyStorage.includes("_ga_*"), t.consentTitle);
+  }
+});
 import { normalize, direction } from "./language.ts";
 test("language variants select the matching script and direction", () => {
   for (const [tag, lang, dir] of [

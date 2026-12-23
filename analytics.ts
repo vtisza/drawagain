@@ -1,7 +1,9 @@
-// Google Analytics 4. Loads only after the visitor accepts the consent
-// banner, and only in builds where VITE_GA_ID is set.
+// Google Analytics 4 is loaded only after an affirmative analytics choice.
 const id = import.meta.env.VITE_GA_ID as string | undefined;
-const key = "draw-again-analytics";
+const legacyKey = "draw-again-analytics";
+const key = "draw-again-analytics-v2";
+const analyticsDays = 180;
+const choiceLifetime = analyticsDays * 86400 * 1000;
 
 declare global {
   interface Window {
@@ -11,67 +13,147 @@ declare global {
 }
 
 export type Consent = "granted" | "denied" | undefined;
+type Choice = { value: NonNullable<Consent>; expires: number };
 export const enabled = !!id && /^G-[A-Z0-9]+$/.test(id);
 
-export function storedConsent(): Consent {
+let sessionChoice: Choice | undefined;
+let started = false;
+let expirationTimer: number | undefined;
+
+function readChoice(): Choice | undefined {
   try {
-    const value = localStorage.getItem(key);
-    return value === "granted" || value === "denied" ? value : undefined;
+    const raw = localStorage.getItem(key);
+    if (raw) {
+      const choice = JSON.parse(raw) as Choice;
+      if (
+        (choice.value === "granted" || choice.value === "denied") &&
+        Number.isFinite(choice.expires)
+      )
+        return choice;
+    }
   } catch {
-    return undefined;
+    // The current page can still honor a choice when storage is unavailable.
   }
 }
 
-let started = false;
-let pending: [string, Record<string, unknown>][] = [];
+function activeChoice() {
+  const choice = sessionChoice ?? readChoice();
+  return choice && choice.expires > Date.now() ? choice : undefined;
+}
 
-export function setConsent(value: "granted" | "denied") {
-  try {
-    localStorage.setItem(key, value);
-  } catch {}
-  if (value === "denied" && started) {
-    // Withdrawal: remove the Analytics cookies and stop the loaded tag.
-    for (const c of document.cookie.split(";")) {
-      const name = c.split("=")[0].trim();
-      if (name === "_ga" || name.startsWith("_ga_"))
-        for (const domain of [
-          "",
-          "; domain=" + location.hostname.replace(/^www\./, ""),
-        ])
-          document.cookie = `${name}=; Max-Age=0; path=/${domain}`;
+export function storedConsent(): Consent {
+  return activeChoice()?.value;
+}
+
+function removeCookies() {
+  for (const cookie of document.cookie.split(";")) {
+    const name = cookie.split("=")[0].trim();
+    if (name === "_ga" || /^_ga_[A-Z0-9]+$/i.test(name)) {
+      for (const domain of new Set([
+        "",
+        "; domain=" + location.hostname,
+        "; domain=" + location.hostname.replace(/^www\./, ""),
+      ]))
+        document.cookie = `${name}=; Max-Age=0; path=/${domain}`;
     }
-    location.reload();
   }
+}
+
+function stop() {
+  if (!id) return;
+  Object.assign(window, { ["ga-disable-" + id]: true });
+  const wasStarted = started;
+  started = false;
+  window.clearTimeout(expirationTimer);
+  removeCookies();
+  if (wasStarted) location.reload();
+}
+
+export function initializeConsent() {
+  if (!enabled) return;
+  try {
+    // Previously accepted choices did not cover the updated notice.
+    // Preserve an existing refusal when moving to the updated notice.
+    const legacy = localStorage.getItem(legacyKey);
+    if (legacy === "denied" && !localStorage.getItem(key)) setConsent("denied");
+    if (legacy !== null) localStorage.removeItem(legacyKey);
+    const choice = readChoice();
+    if (choice && choice.expires <= Date.now()) localStorage.removeItem(key);
+  } catch {}
+  if (storedConsent() !== "granted") removeCookies();
+}
+
+export function setConsent(value: NonNullable<Consent>) {
+  sessionChoice = { value, expires: Date.now() + choiceLifetime };
+  try {
+    localStorage.setItem(key, JSON.stringify(sessionChoice));
+  } catch {}
+  if (value === "denied") stop();
+}
+
+function checkExpiration() {
+  const choice = activeChoice();
+  if (choice?.value !== "granted") {
+    stop();
+    return;
+  }
+  window.clearTimeout(expirationTimer);
+  // A browser timeout cannot represent the full consent lifetime.
+  expirationTimer = window.setTimeout(
+    checkExpiration,
+    Math.min(choice.expires - Date.now(), 2_147_483_647),
+  );
+}
+
+export function watchConsent(onChange: (choice: Consent) => void) {
+  if (!enabled) return;
+  const synchronize = (event: StorageEvent) => {
+    if (
+      event.storageArea !== localStorage ||
+      (event.key !== key && event.key !== null)
+    )
+      return;
+    sessionChoice = undefined;
+    const choice = storedConsent();
+    if (started && choice !== "granted") stop();
+    else if (started) checkExpiration();
+    onChange(choice);
+  };
+  window.addEventListener("storage", synchronize);
+  return () => window.removeEventListener("storage", synchronize);
 }
 
 export function start(language: string) {
-  if (!enabled || started) return;
+  if (!enabled || started || storedConsent() !== "granted") return;
   started = true;
+  Object.assign(window, { ["ga-disable-" + id]: false });
+  checkExpiration();
   window.dataLayer = window.dataLayer || [];
   window.gtag = function gtag() {
-    // gtag.js expects the arguments object itself, not an array.
+    // gtag.js expects the arguments object itself.
     window.dataLayer.push(arguments);
   };
   window.gtag("js", new Date());
   window.gtag("set", { site_language: language });
-  window.gtag("config", id);
+  window.gtag("config", id, {
+    allow_google_signals: false,
+    allow_ad_personalization_signals: false,
+    cookie_domain: "none",
+    cookie_expires: analyticsDays * 86400,
+    cookie_update: false,
+  });
   const script = document.createElement("script");
   script.async = true;
   script.src = `https://www.googletagmanager.com/gtag/js?id=${id}`;
   document.head.appendChild(script);
-  for (const [name, params] of pending) window.gtag("event", name, params);
-  pending = [];
 }
 
 export function setLanguage(language: string) {
-  if (started) window.gtag("set", { site_language: language });
+  if (started && storedConsent() === "granted")
+    window.gtag("set", { site_language: language });
 }
 
-// Events before consent are held in memory for this page only and sent
-// if the visitor accepts; they are discarded otherwise.
 export function track(name: string, params: Record<string, unknown> = {}) {
-  if (!enabled) return;
-  if (started) window.gtag("event", name, params);
-  else if (storedConsent() !== "denied" && pending.length < 50)
-    pending.push([name, params]);
+  if (started && storedConsent() === "granted")
+    window.gtag("event", name, params);
 }
