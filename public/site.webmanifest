@@ -1,0 +1,17 @@
+{
+  "name": "Draw Again",
+  "short_name": "Draw Again",
+  "description": "Free printable bilateral drawing exercises for stroke survivors and anyone rebuilding fine motor skills, in 137 languages.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fffdf7",
+  "theme_color": "#006f63",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

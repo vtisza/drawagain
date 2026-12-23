@@ -325,7 +325,24 @@ function App() {
     const { lang, t } = current;
     document.documentElement.lang = lang;
     document.documentElement.dir = direction(lang);
-    document.title = t.nav[page] + " · Draw Again";
+    const pageTitle =
+      page === 0 ? "Draw Again — " + t.intro.split(".")[0] : t.nav[page] + " · Draw Again";
+    document.title = pageTitle;
+    const canonicalUrl =
+      lang === "en" ? "https://drawagain.com/" : "https://drawagain.com/?lang=" + lang;
+    const setMeta = (selector: string, content: string) => {
+      document.querySelector(selector)?.setAttribute("content", content);
+    };
+    setMeta('meta[name="description"]', t.intro);
+    setMeta('meta[property="og:title"]', pageTitle);
+    setMeta('meta[property="og:description"]', t.intro);
+    setMeta('meta[property="og:locale"]', lang.replace("-", "_"));
+    setMeta('meta[property="og:url"]', canonicalUrl);
+    setMeta('meta[name="twitter:title"]', pageTitle);
+    setMeta('meta[name="twitter:description"]', t.intro);
+    document
+      .querySelector('link[rel="canonical"]')
+      ?.setAttribute("href", canonicalUrl);
   }, [current, page]);
   if (failed)
     return (
@@ -523,7 +540,14 @@ function App() {
                   </a>
                 </div>
               </div>
-              <img src="./hands.png" alt="" />
+              <img
+                src="./hands.png"
+                alt={t.hands}
+                width={1536}
+                height={1024}
+                loading="eager"
+                decoding="async"
+              />
             </div>
             <section>
               <div className="wrap">

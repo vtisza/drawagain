@@ -1,0 +1,53 @@
+# Draw Again
+
+> Free printable bilateral drawing practice sheets and workbooks for stroke survivors and anyone rebuilding fine motor skills, available in 137 languages with no account or backend required.
+
+Canonical site: https://drawagain.com/
+
+Draw Again runs entirely in the browser. Visitors select a language, difficulty level, exercise groups, paper format (A4 or US Letter), and optional accessibility settings (larger instructions, thicker lines) to preview SVG sheets and download crisp vector PDF workbooks or single sheets.
+
+## Key Pages
+
+- [Home](https://drawagain.com/#home): Overview of Draw Again, language selector, and quick access to workbook creation and the exercise library.
+- [Create a workbook](https://drawagain.com/#create): Build a seeded, reproducible PDF workbook of 1 to 40 exercise pages across selected groups.
+- [Exercise library](https://drawagain.com/#library): Browse individual exercise groups (`#library/lines`, `#library/shapes`, `#library/animals`, `#library/nature`, `#library/objects`) and print a single sheet.
+- [About](https://drawagain.com/#about): Project purpose, how to practice safely, and licensing summary.
+- [Contribute](https://drawagain.com/#contribute): How to add drawings, patterns, or translations via pull request.
+
+## Exercise Catalog (33 Exercises in 5 Groups)
+
+- **Lines** (4 at all levels): Gentle waves, mountain peaks, spirals, and connect the dots.
+- **Shapes** (3 beginner, 5 intermediate, 6 advanced): Circles, mirrored hearts, and repeated shape rows (cross, square, triangle, diamond).
+- **Animals** (3 beginner, 8 intermediate, 8 advanced): Symmetric half-drawings and twin mirrored animals.
+- **Nature** (4 beginner, 6 intermediate, 7 advanced): Symmetric half-drawings and twin mirrored nature subjects.
+- **Objects** (4 beginner, 6 intermediate, 8 advanced): Symmetric half-drawings and twin mirrored everyday objects.
+
+## Difficulty Rules
+
+Every generated and drawn exercise is automatically tested against shared rules in `rules.ts`:
+
+| Level | Corners per stroke | Sharp turns back | Space between lines |
+| --- | --- | --- | --- |
+| Beginner | 2 | none | 12 mm |
+| Intermediate | 4 | 2 | 8 mm |
+| Advanced | 8 | any | 6 mm |
+
+A corner is a turn of more than 60 degrees within about 4 mm. A sharp turn back is more than 140 degrees. Start dots stay at least 5 mm clear of other lines and line ends, with arrowheads indicating drawing direction.
+
+## Languages and Accessibility
+
+- 137 language options selectable via the UI or `?lang=<code>` query parameter (for example, `https://drawagain.com/?lang=fr#create`, `https://drawagain.com/?lang=hu`, `https://drawagain.com/?lang=zh-Hant`, `https://drawagain.com/?lang=ar`).
+- Right-to-left (RTL) UI support for Arabic, Persian, Dari, Hebrew, Sorani Kurdish, Pashto, Urdu, Sindhi, and Uyghur while exercise paths keep their original orientation.
+- Bundled Noto fonts for complex scripts and non-Latin writing systems.
+- Print options: A4 and US Letter, larger instructions, thicker lines.
+
+## Privacy and Medical Notice
+
+- No registration, no backend, and no patient data collection. Settings and generated PDFs remain in the visitor's browser.
+- Optional Google Analytics loads only after explicit consent via the cookie banner.
+- Materials are for supplementary practice and do not replace professional rehabilitation. Ask a rehabilitation specialist which exercises and difficulty suit you.
+
+## Licensing
+
+- Exercise materials: CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/). Healthcare professionals may use them with patients in paid sessions. Commercial resale or monetized redistribution requires separate permission.
+- Software: PolyForm Noncommercial 1.0.0 (https://drawagain.com/software.txt).
